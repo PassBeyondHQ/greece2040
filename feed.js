@@ -215,3 +215,9 @@ window.G40_fmtDate = (d) => {
   const [y, mo, da] = d.split('-');
   return da ? (+da) + ' ' + m[+mo - 1] : m[+mo - 1] + ' ' + y;
 };
+/* Story page name: date + title, cut at a whole word after 60 characters. Must match news_slug() in build.py. */
+window.G40_slug = (f) => {
+  let t = f.t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  if (t.length > 60) { t = t.slice(0, 61); t = t.slice(0, t.lastIndexOf('-')); }
+  return f.d + '-' + t;
+};

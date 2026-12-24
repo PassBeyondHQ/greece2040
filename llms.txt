@@ -21,3 +21,4 @@
 
 - [Homepage](https://greece2040.com/): the headline numbers and the daily feed
 - [Resource hub](https://greece2040.com/hub.html): every topic and news item, searchable
+- [News](https://greece2040.com/news/index.html): every news story, summarised, with its original source
