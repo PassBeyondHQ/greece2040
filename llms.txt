@@ -1,6 +1,6 @@
 # Greece 2040
 
-> An independent, non-profit site that tracks Greece's economic transformation with official data: public debt, growth, investment, markets, credit, jobs, talent, tech, energy, tourism, infrastructure and health. Every figure is sourced to Eurostat, the Bank of Greece, ELSTAT, the IMF, the European Commission, rating agencies, index providers and other primary sources.
+> An independent, free site that tracks Greece's economic transformation with official data: public debt, growth, investment, markets, credit, jobs, talent, tech, energy, tourism, infrastructure and health. Every figure is sourced to Eurostat, the Bank of Greece, ELSTAT, the IMF, the European Commission, rating agencies, index providers and other primary sources.
 
 ## Topics
 
@@ -16,6 +16,15 @@
 - [Tourism](https://greece2040.com/pillars/tourism.html): Foreign visitors spent a record €23.6bn in Greece in 2025, more than double the 2010 figure, and 38m of them came, also a record, according to the Bank of Greece. Receipts rose another 9.7% in January–September 2026. 
 - [Infrastructure and big projects](https://greece2040.com/pillars/infrastructure.html): Greece opened the full 182 km E65 motorway on 23 Jul 2026 and now runs 18 Thessaloniki Metro stations, a project that cost over €3bn. At Ellinikon, €8bn of investment is planned over about 25 years (EBRD). The EU Recovery Fund, worth €35.95bn to Greece, paid for much of the build-out. 
 - [Health and life expectancy](https://greece2040.com/pillars/health.html): Greeks now live longer than the average European: life expectancy at birth reached a record 81.9 years in 2024, against 81.5 for the EU (Eurostat). Avoidable deaths are below the EU rate. The health system is being modernised: free cancer and heart screening has reached more than 6 million people, the government says, every adult is enrolled with a personal doctor, and €1.5bn of EU recovery money is going into health.
+
+## Data
+
+- [Scorecard](https://greece2040.com/scorecard/): Greece against every EU country on 50 official indicators, with top findings, weak spots and a source link on every row; CSV and JSON downloads.
+- [Open Greece Investment Pipeline](https://greece2040.com/pipeline/): Deals, investment projects and public contracts in Greece from official records and news, each with its source; weekly "Who Bought Greece" digest; CSV and JSON downloads.
+- [Who Bought Greece (weekly)](https://greece2040.com/pipeline/weekly/): Archive of the weekly digest of deals and investment projects in Greece.
+- [Plans tracker](https://greece2040.com/plans/): 21 numeric targets from official Greek government plans, each with its status against the latest official data and the quote it comes from.
+- [Open data](https://greece2040.com/data/): CSV and JSON downloads of the Scorecard, the Investment Pipeline and the Plans tracker, under CC BY 4.0.
+- [About](https://greece2040.com/about.html): What Greece 2040 is, its independence and editorial policy (no payment for coverage), methods and AI policy, corrections and the editor.
 
 ## Other pages
 

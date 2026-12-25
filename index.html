@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Greece 2040</title>
-<meta name="description" content="Greece 2040 follows Greece's transformation with data: debt, growth, investment, markets, jobs, talent, tech and energy. Independent and non-profit.">
+<meta name="description" content="Greece 2040 follows Greece's transformation with data: debt, growth, investment, markets, jobs, talent, tech and energy. Independent and free.">
 <meta property="og:title" content="Greece 2040">
 <meta property="og:description" content="Greece's transformation, in numbers.">
 <meta property="og:type" content="website">
@@ -16,8 +16,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <!--BUILD:seo--><link rel="canonical" href="https://greece2040.com/">
 <meta property="og:site_name" content="Greece 2040">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Greece 2040", "url": "https://greece2040.com/", "inLanguage": "en", "description": "Greece's transformation, in numbers.", "potentialAction": {"@type": "SearchAction", "target": "https://greece2040.com/hub.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "Greece 2040", "url": "https://greece2040.com/", "description": "An independent, non-profit platform about Greece's future.", "nonprofitStatus": "Nonprofit"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Greece 2040", "url": "https://greece2040.com/", "inLanguage": "en", "description": "Greece's transformation, in numbers.", "potentialAction": {"@type": "SearchAction", "target": "https://greece2040.com/hub.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "Greece 2040", "url": "https://greece2040.com/", "description": "An independent, free platform about Greece's future.", "publishingPrinciples": "https://greece2040.com/about.html#editorial", "correctionsPolicy": "https://greece2040.com/about.html#corrections", "nonprofitStatus": "Nonprofit"}]}</script>
 <!--/BUILD:seo-->
+<!--BUILD:navcss--><style>.topbar .nav{gap:16px;font-size:13.5px;white-space:nowrap}@media (max-width: 1180px){.topbar .nav{display:none}.topbar .menu-btn{display:inline-flex}.topbar.menu-open .nav{display:flex;flex-direction:column;gap:0;position:absolute;top:calc(100% + 10px);left:0;right:0;background:rgba(5,9,13,.94);backdrop-filter:blur(10px);padding:4px max(20px, env(safe-area-inset-left, 0px)) 10px}.topbar.menu-open .nav a{opacity:1;padding:14px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,.14)}.topbar.menu-open .nav a:last-child{border-bottom:0}}</style><!--/BUILD:navcss-->
 </head>
 <body>
 <style>
@@ -223,8 +224,12 @@ a.era-cell:hover .v { color: var(--accent); }
     <nav class="nav" id="site-nav" aria-label="Sections" onclick="if(event.target.closest('a')){this.parentNode.classList.remove('menu-open');this.previousElementSibling.setAttribute('aria-expanded','false')}">
       <a href="#numbers">The transformation</a>
       <a href="#picture">The whole picture</a>
+      <a href="scorecard/">Scorecard</a>
+      <a href="pipeline/">Pipeline</a>
+      <a href="plans/">Plans</a>
       <a href="hub.html">Resource hub</a>
       <a href="news/index.html">News</a>
+      <a href="about.html">About</a>
       <a href="#signup">Newsletter</a>
     </nav>
   </div>
@@ -520,17 +525,17 @@ a.era-cell:hover .v { color: var(--accent); }
 
 <!-- ============ SIGN-UP ============ -->
 <section class="signup" id="signup">
-  <div class="wrap">
+  <div class="wrap"><!--BUILD:signup-->
     <h2>Greece, in numbers, every week.</h2>
     <p>The week's biggest moves, one chart that explains them, and the long reads as they come out. Free.</p>
     <p class="ok">The newsletter is launching soon.</p>
-  </div>
+  <!--/BUILD:signup--></div>
 </section>
 
 <footer>
   <div class="wrap row">
     <span class="mark" style="color:var(--ink)">GREECE <b style="background:var(--ink);color:var(--bg)">2040</b></span>
-    <span>An independent, non-profit platform about Greece's future.</span>
+    <span>An independent, free platform about Greece's future.<!--BUILD:footlinks--> · <a href="about.html">About</a> · <a href="data/">Open data</a> · <a href="privacy.html">Privacy</a><!--/BUILD:footlinks--></span>
   </div>
 </footer>
 

@@ -1,0 +1,785 @@
+{
+ "licence": "Greece 2040 compilation, CC BY 4.0: free to use with credit to Greece 2040 (greece2040.com).",
+ "source_terms": "Targets are quoted from official Greek government documents (linked on every target). The data are Eurostat's, re-used with the source acknowledged.",
+ "about": "Greek government targets tracked by the Greece 2040 Plans tracker. Every target is quoted from the official document with its page; every indicator is a free official series. Edit this file to add or correct targets, then run python3 run.py. Never add a target that is not in an official document.",
+ "updated": "2026-12-25",
+ "documents": [
+  {
+   "id": "extroversion",
+   "short": "Strategic Extroversion Plan 2026–2030",
+   "title": "Strategic Extroversion Plan 2026–2030",
+   "issuer": "Ministry of Foreign Affairs (Deputy Ministry for Economic Diplomacy and Extroversion)",
+   "date": "June 2026 (approved 19 May 2026)",
+   "url": "https://www.mfa.gr/media/2026/06/ΣΤΡΑΤΗΓΙΚΟ-ΣΧΕΔΙΟ-ΕΞΩΣΤΡΕΦΕΙΑΣ-STRATEGIC-EXTROVERSION-PLAN-2026-2030_June2026.pdf",
+   "landing_url": "https://www.mfa.gr/exoteriki-politiki/oikonomiki-diplomatia/proselkysi-ependyseon/stratigiko-schedio-exostrefeias/",
+   "language": "English original; pages refer to the printed English edition"
+  },
+  {
+   "id": "necp",
+   "short": "NECP (revised 2024)",
+   "title": "National Energy and Climate Plan, revised edition (final updated NECP 2021–2030)",
+   "issuer": "Ministry of Environment and Energy",
+   "date": "August 2024; submitted to the European Commission, published 7 Jan 2025",
+   "url": "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf",
+   "landing_url": "https://commission.europa.eu/publications/greece-final-updated-necp-2021-2030-submitted-2025_en",
+   "language": "Greek original (the English file is a machine translation); pages refer to the Greek PDF"
+  },
+  {
+   "id": "digital_decade",
+   "short": "Digital Decade roadmap",
+   "title": "The Greek National Digital Decade Strategic Roadmap",
+   "issuer": "Ministry of Digital Governance",
+   "date": "April 2024",
+   "url": "https://digitalstrategy.gov.gr/website/static/website/assets/uploads/digital_decade_national_roadmap.pdf",
+   "landing_url": "https://digitalstrategy.gov.gr/",
+   "language": "English; printed page numbers"
+  },
+  {
+   "id": "mtfsp",
+   "short": "Medium-term fiscal plan 2025–2028",
+   "title": "Medium-term fiscal-structural plan 2025–2028, Greece",
+   "issuer": "Ministry of National Economy and Finance",
+   "date": "October 2024 (endorsed by the EU Council, January 2025)",
+   "url": "https://economy-finance.ec.europa.eu/document/download/213c9529-ad9b-4bea-ba99-f33b0700e615_en?filename=national_medium-term_fiscal-structural_plan_greece.pdf",
+   "landing_url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/greece/fiscal-surveillance-greece_en",
+   "language": "English"
+  },
+  {
+   "id": "budget2027",
+   "short": "State Budget 2027",
+   "title": "Explanatory Report of the 2027 State Budget (Εισηγητική Έκθεση Προϋπολογισμού 2027)",
+   "issuer": "Ministry of National Economy and Finance",
+   "date": "November 2026",
+   "url": "https://minfin.gov.gr/wp-content/uploads/2026/11/Εισηγητική-Έκθεση-Προϋπολογισμού-2027.pdf",
+   "landing_url": "https://minfin.gov.gr/kratikos-proypologismos-2027/",
+   "language": "Greek"
+  }
+ ],
+ "targets": [
+  {
+   "id": "goods_exports_2030",
+   "document": "extroversion",
+   "area": "Trade",
+   "title": "Goods exports",
+   "target": 70.0,
+   "unit": "EUR bn",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 50.0,
+    "year": 2024,
+    "source": "document"
+   },
+   "quote": "The strategic objective is to increase the value of goods exports by 40% and foreign direct investment inflows by 40% by 2030 [...] Exports of goods to increase by around 45% by 2030 compared to the 2024 baseline (reaching approximately €70 billion), subject to global economic conditions.",
+   "page": "4 and 96",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "ext_lt_intratrd",
+    "params": {
+     "indic_et": "MIO_EXP_VAL",
+     "sitc06": "TOTAL",
+     "partner": "WORLD"
+    },
+    "scale": 0.001,
+    "source_label": "Eurostat, international trade in goods (ext_lt_intratrd), exports to the world",
+    "context": [
+     {
+      "label": "of which mineral fuels",
+      "provider": "eurostat",
+      "dataset": "ext_lt_intratrd",
+      "params": {
+       "indic_et": "MIO_EXP_VAL",
+       "sitc06": "SITC3",
+       "partner": "WORLD"
+      },
+      "scale": 0.001
+     }
+    ]
+   },
+   "notes": "The plan states +40% in its objective (s.1.2) and 'around 45%' in s.5.3.1; €50bn to €70bn is +40%, which we use. Eurostat's 2024 figure (€50.0bn) matches the plan's baseline."
+  },
+  {
+   "id": "fdi_inflows_2030",
+   "document": "extroversion",
+   "area": "Investment",
+   "title": "Foreign direct investment inflows",
+   "target_rule": {
+    "pct_vs_baseline": 40
+   },
+   "target": null,
+   "unit": "EUR bn",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "year": 2024,
+    "source": "series"
+   },
+   "quote": "The strategic objective is to increase the value of goods exports by 40% and foreign direct investment inflows by 40% by 2030 [...] FDI inflows to increase by around 40–45% by 2030 (reaching approximately €10 billion), with a higher share of greenfield and high-value projects.",
+   "page": "4 and 96",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "bop_fdi6_flow",
+    "params": {
+     "currency": "MIO_EUR",
+     "partner": "WRL_REST",
+     "fdi_item": "DI__D__F",
+     "stk_flow": "NI",
+     "entity": "TOTAL",
+     "nace_r2": "TOTAL"
+    },
+    "scale": 0.001,
+    "source_label": "Eurostat, FDI flows, directional principle (bop_fdi6_flow), net inward"
+   },
+   "notes": "The plan's baseline is the Bank of Greece figure of €7.0bn for 2024, which has no free API. We apply the plan's +40% to Eurostat's 2024 figure for the same flow (€6.6bn), so the yardstick and the data come from one source."
+  },
+  {
+   "document": "necp",
+   "id": "res_share_2030",
+   "area": "Energy",
+   "title": "Renewables share of energy",
+   "target": 43.0,
+   "unit": "%",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 22.7,
+    "year": 2022,
+    "source": "document"
+   },
+   "path": {
+    "2022": 22.7,
+    "2025": 30.9,
+    "2026": 34.1,
+    "2027": 36.3,
+    "2028": 38.9,
+    "2029": 41.4,
+    "2030": 43.0
+   },
+   "quote": "The target set for RES as a share of gross final energy consumption for 2030 is 43.0%.",
+   "page": "135–137",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "nrg_ind_ren",
+    "params": {
+     "nrg_bal": "REN",
+     "unit": "PC"
+    },
+    "source_label": "Eurostat, SHARES (nrg_ind_ren), renewables share of gross final energy consumption"
+   },
+   "quote_original": "Ο στόχος που τίθεται για τις ΑΠΕ ως μερίδιο στην ακαθάριστη τελική κατανάλωση ενέργειας για το έτος 2030 είναι 43,0%.",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  },
+  {
+   "document": "necp",
+   "id": "res_electricity_2030",
+   "area": "Energy",
+   "title": "Renewables share of electricity",
+   "target": 75.7,
+   "unit": "%",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 42.4,
+    "year": 2022,
+    "source": "document"
+   },
+   "path": {
+    "2022": 42.4,
+    "2025": 58.6,
+    "2026": 64.5,
+    "2027": 67.8,
+    "2028": 71.8,
+    "2029": 75.3,
+    "2030": 75.7
+   },
+   "quote": "...for which we aim for the share of RES generating units in gross electricity consumption to reach 75.7% in 2030.",
+   "page": "135–137",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "nrg_ind_ren",
+    "params": {
+     "nrg_bal": "REN_ELC",
+     "unit": "PC"
+    },
+    "source_label": "Eurostat, SHARES (nrg_ind_ren), renewables share of electricity"
+   },
+   "quote_original": "στοχεύουμε το μερίδιο συμμετοχής των μονάδων παραγωγής από ΑΠΕ στην ακαθάριστη κατανάλωση ηλεκτρικής ενέργειας να φτάνει το 75,7% το έτος 2030.",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  },
+  {
+   "document": "necp",
+   "id": "res_heating_2030",
+   "area": "Energy",
+   "title": "Renewables share of heating and cooling",
+   "target": 52.6,
+   "unit": "%",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 30.6,
+    "year": 2022,
+    "source": "document"
+   },
+   "path": {
+    "2022": 30.6,
+    "2025": 39.8,
+    "2026": 43.4,
+    "2027": 46.2,
+    "2028": 49.7,
+    "2029": 52.1,
+    "2030": 52.6
+   },
+   "quote": "The binding target for RES development specifically for heating and cooling is set at 52.6% for 2030.",
+   "page": "136–137",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "nrg_ind_ren",
+    "params": {
+     "nrg_bal": "REN_HEAT_CL",
+     "unit": "PC"
+    },
+    "source_label": "Eurostat, SHARES (nrg_ind_ren), renewables share of heating and cooling"
+   },
+   "quote_original": "Ο δεσμευτικός στόχος ανάπτυξης των ΑΠΕ ειδικά για θέρμανση και ψύξη τίθεται στο 52,6% για το έτος 2030.",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  },
+  {
+   "document": "necp",
+   "id": "res_transport_2030",
+   "area": "Energy",
+   "title": "Renewables share of transport energy",
+   "target": 13.4,
+   "unit": "%",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 4.1,
+    "year": 2022,
+    "source": "document"
+   },
+   "path": {
+    "2022": 4.1,
+    "2025": 4.4,
+    "2026": 5.0,
+    "2027": 5.9,
+    "2028": 7.1,
+    "2029": 9.5,
+    "2030": 13.4
+   },
+   "quote": "The binding target for RES participation in final energy consumption of the transport sector is set at 13.4% for 2030, which reflects a realistic target given the current pace of transport electrification.",
+   "page": "135–137",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "nrg_ind_ren",
+    "params": {
+     "nrg_bal": "REN_TRA",
+     "unit": "PC"
+    },
+    "source_label": "Eurostat, SHARES (nrg_ind_ren), renewables share of transport"
+   },
+   "notes": "Table ΕΣ-2 of the plan lists a different EU-method figure (29.0%); we use the plan's own 13.4% target and its Table 6 path.",
+   "quote_original": "Ο δεσμευτικός στόχος για την συμμετοχή των ΑΠΕ στην τελική κατανάλωση ενέργειας του τομέα των μεταφορών τίθεται στο 13,4% για το έτος 2030, ο οποίος αντανακλά ένα ρεαλιστικό στόχο, δεδομένου του σημερινού ρυθμού εξηλεκτρισμού των μεταφορών.",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  },
+  {
+   "document": "necp",
+   "id": "final_energy_2030",
+   "area": "Energy",
+   "title": "Final energy consumption",
+   "target": 15.2,
+   "unit": "Mtoe",
+   "deadline": 2030,
+   "comparison": "at_most",
+   "baseline": {
+    "year": 2022,
+    "source": "series"
+   },
+   "quote": "...the target is set for final energy consumption not to exceed 15.2 Mtoe in 2030, a reduction of around 8% compared with the previous NECP's target for the same year (16.5 Mtoe).",
+   "page": "161",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "sdg_07_11",
+    "params": {
+     "unit": "MTOE"
+    },
+    "source_label": "Eurostat, final energy consumption, Europe 2020-2030 definition (sdg_07_11)"
+   },
+   "notes": "The plan gives no 2022 value for this measure, so the line starts from Eurostat's 2022 figure, the plan's base year.",
+   "quote_original": "τίθεται ως στόχος ... η τελική κατανάλωση ενέργειας να μην ξεπεράσει τα 15,2 Mtoe το έτος 2030 εμφανίζοντας μείωση της τάξεως του 8% συγκριτικά με τον στόχο του προηγούμενου ΕΣΕΚ για το ίδιο έτος (16,5 Mtoe).",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  },
+  {
+   "document": "necp",
+   "id": "ghg_2030",
+   "area": "Climate",
+   "title": "Net greenhouse gas emissions vs 1990",
+   "target": -55.0,
+   "unit": "% vs 1990",
+   "deadline": 2030,
+   "comparison": "at_most",
+   "baseline": {
+    "year": 2022,
+    "source": "series"
+   },
+   "quote": "The target has been set to reduce net greenhouse gas emissions in 2030 to -55% compared with 1990 emissions at European level. The revised NECP foresees that this 2030 target will be achieved (~51%) without counting CO2 removals from LULUCF, and that the reduction can reach -58% if a larger LULUCF contribution is achieved.",
+   "page": "101",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "sdg_13_10",
+    "params": {
+     "unit": "I90",
+     "src_crf": "TOTXMEMO"
+    },
+    "offset": -100,
+    "source_label": "Eurostat, net greenhouse gas emissions including LULUCF, index 1990 = 100 (sdg_13_10)"
+   },
+   "notes": "The plan cites -26.2% for 2022 from an older inventory; Eurostat's current figure for 2022 is used as the start of the line so that both points come from one source. National climate law 4936/2022 also sets -80% by 2040.",
+   "quote_original": "έχει τεθεί ως στόχος η μείωση των καθαρών εκπομπών αερίων του θερμοκηπίου που το έτος 2030 θα ανέλθει στο -55% συγκριτικά με τις εκπομπές του έτους 1990 σε ευρωπαϊκό επίπεδο. Το αναθεωρημένο ΕΣΕΚ προβλέπει ότι ο στόχος αυτός για το έτος 2030 θα επιτευχθεί – (~51%) χωρίς να συνυπολογιστεί η απορρόφηση CO2 από τον τομέα χρήσης γης, αλλαγής χρήσης γης και δασοπονίας (...LULUCF) και ότι η μείωση μπορεί να φθάσει το -58% αν επιτευχθεί μεγαλύτερη συνεισφορά από το LULUCF.",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  },
+  {
+   "document": "necp",
+   "id": "solar_capacity_2030",
+   "area": "Energy",
+   "title": "Installed solar PV capacity",
+   "target": 13.5,
+   "unit": "GW",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 5.43,
+    "year": 2022,
+    "source": "document"
+   },
+   "path": {
+    "2022": 5.43,
+    "2025": 8.5,
+    "2030": 13.5
+   },
+   "quote": "Table-ES 3 Installed capacity of power generation units by technology (MW): Photovoltaics 5,430 (2022), 8,500 (2025), 13,500 (2030), 18,500 (2035), 26,000 (2040)",
+   "page": "41",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "nrg_inf_epcrw",
+    "params": {
+     "unit": "MW",
+     "siec": "RA420",
+     "plant_tec": "CAP_NET_ELC"
+    },
+    "scale": 0.001,
+    "source_label": "Eurostat, electricity capacity (nrg_inf_epcrw), solar photovoltaic"
+   },
+   "quote_original": "Πίνακας-ΕΣ 3 Εγκατεστημένη ισχύς μονάδων ηλεκτροπαραγωγής ανά τεχνολογία (ΜW). Φωτοβολταϊκά 5.430 / 8.500 / 13.500 / 18.500 / 26.000 / 30.619 / 35.051",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  },
+  {
+   "document": "necp",
+   "id": "onshore_wind_2030",
+   "area": "Energy",
+   "title": "Installed onshore wind capacity",
+   "target": 8.9,
+   "unit": "GW",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 4.702,
+    "year": 2022,
+    "source": "document"
+   },
+   "path": {
+    "2022": 4.702,
+    "2025": 7.0,
+    "2030": 8.9
+   },
+   "quote": "Table-ES 3: Onshore wind 4,702 (2022), 7,000 (2025), 8,900 (2030), 9,500 (2035), 11,000 (2040) MW",
+   "page": "41",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "nrg_inf_epcrw",
+    "params": {
+     "unit": "MW",
+     "siec": "RA310",
+     "plant_tec": "CAP_NET_ELC"
+    },
+    "scale": 0.001,
+    "source_label": "Eurostat, electricity capacity (nrg_inf_epcrw), onshore wind"
+   },
+   "quote_original": "Αιολικά χερσαία 4.702 / 7.000 / 8.900 / 9.500 / 11.000 / 13.000 / 13.000",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  },
+  {
+   "document": "necp",
+   "id": "offshore_wind_2030",
+   "area": "Energy",
+   "title": "Installed offshore wind capacity",
+   "target": 1.9,
+   "unit": "GW",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 0.0,
+    "year": 2022,
+    "source": "document"
+   },
+   "path": {
+    "2022": 0.0,
+    "2025": 0.0,
+    "2030": 1.9
+   },
+   "tolerance": 0.19,
+   "quote": "Table-ES 3: Offshore wind 0 (2022), 0 (2025), 1,900 (2030), 3,900 (2035), 5,787 (2040) MW",
+   "page": "41",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "nrg_inf_epcrw",
+    "params": {
+     "unit": "MW",
+     "siec": "RA320",
+     "plant_tec": "CAP_NET_ELC"
+    },
+    "scale": 0.001,
+    "source_label": "Eurostat, electricity capacity (nrg_inf_epcrw), offshore wind"
+   },
+   "notes": "The plan expects no offshore capacity before 2026, so the path is flat until 2025.",
+   "quote_original": "Αιολικά υπεράκτια 0 / 0 / 1.900 / 3.900 / 5.787 / 8.230 / 11.805",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  },
+  {
+   "document": "necp",
+   "id": "lignite_exit",
+   "area": "Energy",
+   "title": "Lignite power generation",
+   "target": 0.0,
+   "unit": "TWh",
+   "deadline": 2029,
+   "comparison": "at_most",
+   "baseline": {
+    "year": 2022,
+    "source": "series"
+   },
+   "tolerance": null,
+   "quote": "By the end of 2028, as expressly provided for in Article 11 of the National Climate Law (Law 4936/2022, A' 105), the use of lignite for electricity generation is terminated.",
+   "page": "28",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "nrg_bal_peh",
+    "params": {
+     "unit": "GWH",
+     "nrg_bal": "GEP",
+     "siec": "C0220"
+    },
+    "scale": 0.001,
+    "source_label": "Eurostat, gross electricity production from lignite (nrg_bal_peh)"
+   },
+   "notes": "End-2028 means no lignite generation in 2029, the first full year after the deadline, so the line runs to zero in 2029. The plan states its baseline as lignite capacity (1,625 MW in 2022); we track generation, which Eurostat publishes.",
+   "quote_original": "Μέχρι το τέλος του έτους 2028, όπως ρητά προβλέπεται στο άρθρο 11 του Εθνικού Κλιματικού Νόμου (ν. 4936/2022, Α΄ 105) τερματίζεται η χρήση λιγνίτη για ηλεκτροπαραγωγή.",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  },
+  {
+   "document": "necp",
+   "id": "import_dependency_2030",
+   "area": "Energy",
+   "title": "Energy import dependency",
+   "target": 66.0,
+   "unit": "%",
+   "deadline": 2030,
+   "comparison": "at_most",
+   "baseline": {
+    "year": 2022,
+    "source": "series"
+   },
+   "quote": "Quantitatively, this target translates into reducing energy dependency from the high average rates observed in recent years, around 75-78%. The initial target is to stabilise it at 77% and then by 2030 reduce it to around 66%.",
+   "page": "170",
+   "indicator": {
+    "provider": "scorecard",
+    "id": "energy_import_dependency",
+    "source_label": "Eurostat, energy import dependency (nrg_ind_id)"
+   },
+   "notes": "The plan first aims to hold the rate at 77% and cut it later, so a straight line from 2022 is a demanding yardstick in the early years.",
+   "quote_original": "Ποσοτικά, ο στόχος αυτός ανάγεται σε μείωση της ενεργειακής εξάρτησης από τα υψηλά μέσα ποσοστά που παρατηρούνται τα τελευταία χρόνια, περίπου 75-78%. Ο αρχικός στόχος είναι να σταθεροποιηθεί ως ποσοστό στο επίπεδο του 77% και στη συνέχεια μέχρι το έτος 2030 να μειωθεί στην περιοχή του 66%.",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  },
+  {
+   "document": "digital_decade",
+   "area": "Digital",
+   "id": "digital_skills_2030",
+   "title": "Adults with at least basic digital skills",
+   "target": 70.0,
+   "unit": "%",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 52.48,
+    "year": 2021,
+    "source": "document"
+   },
+   "quote": "The baseline value of Greece is 52.48% for the year 2021, according to the Digital Decade report 2023. The proposed target for Greece is to achieve 70% by the year 2030.",
+   "page": "38",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "isoc_sk_dskl_i21",
+    "params": {
+     "ind_type": "IND_TOTAL",
+     "indic_is": "I_DSK2_BAB",
+     "unit": "PC_IND"
+    },
+    "source_label": "Eurostat, digital skills (isoc_sk_dskl_i21), ages 16-74"
+   },
+   "notes": "Greece's national target (70%) is below the EU-wide goal of 80%."
+  },
+  {
+   "document": "digital_decade",
+   "area": "Digital",
+   "id": "ict_specialists_2030",
+   "title": "ICT specialists in employment",
+   "target": 180.0,
+   "unit": "thousand",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 93.4,
+    "year": 2021,
+    "source": "document"
+   },
+   "quote": "The baseline value of Greece is 93.4 thousand of Employed ICT Specialists (2.4% of total Employment) for the year 2021 [...] The proposed target for Greece is to reach 180 000 ICT specialists by the year 2030.",
+   "page": "40",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "isoc_sks_itspt",
+    "params": {
+     "unit": "THS_PER"
+    },
+    "source_label": "Eurostat, employed ICT specialists (isoc_sks_itspt), thousands"
+   }
+  },
+  {
+   "document": "digital_decade",
+   "area": "Digital",
+   "id": "cloud_2030",
+   "title": "Firms using sophisticated or intermediate cloud services",
+   "target": 56.0,
+   "unit": "%",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 15.2,
+    "year": 2021,
+    "source": "document"
+   },
+   "quote": "The baseline value of Greece is 15.20% for the year 2021, according to the Digital Decade report 2023. The target percentage of enterprises using Cloud Computing in Greece is 56%.",
+   "page": "44",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "isoc_cicce_use",
+    "params": {
+     "indic_is": "E_CC1_SI",
+     "size_emp": "GE10",
+     "nace_r2": "C10-S951_X_K",
+     "unit": "PC_ENT"
+    },
+    "source_label": "Eurostat, cloud computing (isoc_cicce_use), firms with 10+ staff, sophisticated or intermediate services"
+   },
+   "notes": "Eurostat's 2021 value (15.22%) matches the roadmap's baseline, which identifies the measure."
+  },
+  {
+   "document": "digital_decade",
+   "area": "Digital",
+   "id": "ai_2030",
+   "title": "Firms using artificial intelligence",
+   "target": 32.0,
+   "unit": "%",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 2.6,
+    "year": 2021,
+    "source": "document"
+   },
+   "quote": "The baseline value of Greece is 2.60% for the year 2021, according to the Digital Decade report 2023. The target percentage of enterprises using AI to perform data analytics is 32%.",
+   "page": "47",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "isoc_eb_ai",
+    "params": {
+     "indic_is": "E_AI_TANY",
+     "size_emp": "GE10",
+     "nace_r2": "C10-S951_X_K",
+     "unit": "PC_ENT"
+    },
+    "source_label": "Eurostat, artificial intelligence (isoc_eb_ai), firms with 10+ staff using at least one AI technology"
+   },
+   "notes": "Eurostat's 2021 value (2.61%) matches the roadmap's baseline."
+  },
+  {
+   "document": "digital_decade",
+   "area": "Digital",
+   "id": "sme_digital_2030",
+   "title": "Small and medium firms with basic digital intensity",
+   "target": 80.0,
+   "unit": "%",
+   "deadline": 2030,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 37.6,
+    "year": 2021,
+    "source": "document"
+   },
+   "quote": "The baseline value of Greece is 37.60% for the year 2021. The target percentage for SMEs with at least a basic level of digital intensity is 80%.",
+   "page": "49",
+   "indicator": {
+    "provider": "eurostat",
+    "dataset": "isoc_e_dii",
+    "params": {
+     "indic_is": "E_DI3_GELO",
+     "size_emp": "10-249",
+     "nace_r2": "C10-S951_X_K",
+     "unit": "PC_ENT"
+    },
+    "source_label": "Eurostat, digital intensity index version 3 (isoc_e_dii), firms with 10-249 staff"
+   },
+   "notes": "Eurostat publishes version 3 of the index in odd years (2021, 2023, 2025) and version 4 in even years. Version 3 matches the roadmap's baseline (37.66% in 2021)."
+  },
+  {
+   "id": "debt_path_2028",
+   "document": "mtfsp",
+   "area": "Public finances",
+   "title": "Government debt",
+   "target": 133.4,
+   "unit": "% of GDP",
+   "deadline": 2028,
+   "comparison": "at_most",
+   "annual_path": true,
+   "tolerance": 1.0,
+   "baseline": {
+    "value": 153.7,
+    "year": 2024,
+    "source": "document"
+   },
+   "path": {
+    "2024": 153.7,
+    "2025": 149.1,
+    "2026": 143.1,
+    "2027": 138.0,
+    "2028": 133.4
+   },
+   "quote": "Table 2 | Main variables [...] Gross debt 161.9 (2023), 153.7 (2024), 149.1 (2025), 143.1 (2026), 138.0 (2027), 133.4 (2028).",
+   "page": "7",
+   "indicator": {
+    "provider": "scorecard",
+    "id": "gov_debt",
+    "source_label": "Eurostat, EDP notification (gov_10dd_edpt1)"
+   },
+   "notes": "Plan figures date from October 2024, before later GDP revisions. They are projections; the plan's binding commitment is net expenditure growth (see gaps). The 2027 Budget (November 2026) projects 135.8% for 2026 and 128.5% for 2027."
+  },
+  {
+   "id": "primary_balance_path_2028",
+   "document": "mtfsp",
+   "area": "Public finances",
+   "title": "Primary budget balance",
+   "target": 2.4,
+   "unit": "% of GDP",
+   "deadline": 2028,
+   "comparison": "at_least",
+   "annual_path": true,
+   "tolerance": 0.3,
+   "baseline": {
+    "value": 2.4,
+    "year": 2024,
+    "source": "document"
+   },
+   "path": {
+    "2024": 2.4,
+    "2025": 2.5,
+    "2026": 2.4,
+    "2027": 2.4,
+    "2028": 2.4
+   },
+   "quote": "Table 5 Budgetary projections, line 32 Primary balance (= 31-14) B.9-D.41p: 1.9 (2023), 2.4 (2024), 2.5 (2025), 2.4 (2026), 2.4 (2027), 2.4 (2028), % of GDP.",
+   "page": "14",
+   "indicator": {
+    "provider": "eurostat_sum",
+    "parts": [
+     {
+      "dataset": "gov_10dd_edpt1",
+      "params": {
+       "na_item": "B9",
+       "sector": "S13",
+       "unit": "PC_GDP"
+      }
+     },
+     {
+      "dataset": "gov_10dd_edpt1",
+      "params": {
+       "na_item": "D41PAY",
+       "sector": "S13",
+       "unit": "PC_GDP"
+      }
+     }
+    ],
+    "source_label": "Eurostat, EDP notification (gov_10dd_edpt1): net lending plus interest payable, Greece 2040 calculation"
+   },
+   "notes": "Primary balance = headline balance (B.9) plus interest payable (D.41), the plan's own definition. Plan figures are projections from October 2024; the 2027 Budget estimates 3.6% for 2026 and 3.2% for 2027."
+  },
+  {
+   "id": "minimum_wage_2028",
+   "document": "budget2027",
+   "area": "Labour",
+   "title": "Statutory minimum wage",
+   "target": 1000.0,
+   "unit": "EUR a month",
+   "deadline": 2028,
+   "comparison": "at_least",
+   "baseline": {
+    "value": 920.0,
+    "year": 2026,
+    "source": "document"
+   },
+   "quote": "In addition to the above measures, a target is set to raise the minimum wage to EUR 1,000 (EUR 1,300 with seniority increments) by 2028 from EUR 920 today, through two increases in April 2027 and January 2028.",
+   "page": "203",
+   "indicator": {
+    "provider": "scorecard",
+    "id": "min_wage",
+    "semester": "S2",
+    "scale": 0.857142857142857,
+    "source_label": "Eurostat, minimum wages (earn_mw_cur), July value, converted from 12 to 14 payments a year",
+    "unit_note": "Greece pays 14 salaries a year; Eurostat's 12-month figure is multiplied by 12/14."
+   },
+   "quote_original": "τίθεται στόχος για αύξηση του κατώτατου μισθού σε 1.000 ευρώ (1.300 ευρώ με τις τριετίες) έως το 2028 από 920 ευρώ σήμερα, μέσω δύο αυξήσεων που θα λάβουν χώρα τον Απρίλιο 2027 και τον Ιανουάριο 2028.",
+   "quote_note": "English translation of the Greek original (quote_original)."
+  }
+ ],
+ "gaps": [
+  {
+   "item": "Tourism strategy",
+   "reason": "No official numeric target found. A 2030-2035 tourism white paper was announced for the first half of 2026; we could not confirm it has been published, and the ministry's website blocked automated access. Industry projections (e.g. SETE) are not government targets and are left out."
+  },
+  {
+   "item": "Housing programmes",
+   "reason": "'Spiti mou II' has recovery-fund milestones (loan contracts for 50% of the funds by Q4 2025 and 100% by Q2 2026) but no free statistical series to check them. 'Spiti mou III' (€2bn of loans, 2027 Budget) has no deadline or number of homes. Unit numbers for social antiparochi appear only in press reports."
+  },
+  {
+   "item": "Extroversion plan: FDI projects facilitated (≥100 a year) and firms in extroversion programmes (2,000 a year)",
+   "reason": "Counted only in the ministry's and Enterprise Greece's own reporting; no independent official statistic."
+  },
+  {
+   "item": "Fiscal plan: net expenditure growth",
+   "reason": "This is the plan's binding commitment (3.7%, 3.6%, 3.1% and 3.0% a year for 2025-2028). It is not published as a statistic; the European Commission assesses it. The 2027 Budget reports 8.9% for 2026 against the 3.6% ceiling and states that the EU flexibility for defence and energy spending covers the difference."
+  },
+  {
+   "item": "NECP: storage (6.2 GW), energy poverty (-75% vs 2016), building renovations (68,000 a year), buildings' energy use, biomethane (2.1 TWh), renewable hydrogen fuels, cumulative energy savings, electricity imports (3%)",
+   "reason": "No free official series, or the plan does not define the indicator. Primary energy consumption (17.8 Mtoe) is stated as an expected outcome, not a target."
+  },
+  {
+   "item": "Digital Decade: data analytics (40%), unicorns (20), edge nodes (95), eID notification (end-2027), gigabit and 5G coverage, online public services",
+   "reason": "Eurostat replaced its 'big data' survey question with 'data analytics' in 2023, so there is no comparable series from the 2020 baseline; the other indicators have no Eurostat series or their 2030 values appear only in charts. The January 2025 roadmap update was not found."
+  },
+  {
+   "item": "Digital Transformation Bible 2020-2025: 100 Mbps coverage (70% by 2023)",
+   "reason": "Past deadline; coverage data come from the Commission's broadband coverage study, which has no free API."
+  },
+  {
+   "item": "FDI 2025",
+   "reason": "The plan's baseline uses Bank of Greece figures, which have no free API. Eurostat's comparable series ends in 2024 for now."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+indicator,title,group,unit,period,greece,eu,eu_kind,rank,of,position,change_vs_2019,rank_2019_change,change_vs_2010,rank_2010_change,source,dataset
+gov_debt,Government debt,Public finances,% of GDP,2025,145.4,81.5,EU,27,27,highest,-37.8,2,-2.4,11,Eurostat,gov_10dd_edpt1
+gov_balance,Government budget balance,Public finances,% of GDP,2025,2.0,-3.1,EU,3,27,third-highest,1.2,3,13.4,2,Eurostat,gov_10dd_edpt1
+gov_interest,Interest paid on government debt,Public finances,% of GDP,2025,3.1,1.9,EU,25,27,third-highest,0.1,10,-3.0,1,Eurostat,gov_10a_main
+bond_yield,10-year government bond yield,Public finances,%,2026-11,4.19,4.20093,EU,18,27,tenth-highest,2.83,2,-7.33,1,Eurostat,irt_lt_mcby_m
+spread_de,10-year spread over Germany,Public finances,percentage points,2026-11,0.897,0.9079,EU,,26,,-0.81,2,-8.09,1,derived,irt_lt_mcby_m
+spread_it,10-year spread over Italy,Public finances,percentage points,2026-11,-0.307,,,,1,,,,,,derived,irt_lt_mcby_m
+gdp_growth,Real GDP growth,Growth,%,2025,2.1,1.4,EU,12,27,12th-highest,,,,,Eurostat,nama_10_gdp
+real_gdp,Real GDP (volume index),Growth,"index, 2020 = 100",2025,121.987,113.865,EU,,27,,10.77,12,-4.77,27,Eurostat,nama_10_gdp
+gdp_pc_pps,GDP per person in purchasing power,Growth,EU = 100,2025,69.6,100.0,EU,26,27,second-lowest,3.6,15,-14.4,24,Eurostat,nama_10_pc
+aic_pc_pps,Consumption per person in purchasing power,Growth,EU = 100,2024,81.0,100.0,EU,21,27,seventh-lowest,4.0,9,-12.0,25,Eurostat,prc_ppp_ind
+gfcf_gdp,Investment (gross fixed capital formation),Growth,% of GDP,2025,18.0,21.5,EU,25,27,third-lowest,7.0,1,1.2,12,Eurostat,nama_10_gdp
+exports_gdp,Exports of goods and services,Growth,% of GDP,2025,39.3,49.6,EU,23,27,fifth-lowest,-0.3,12,17.6,6,Eurostat,nama_10_gdp
+fdi_inflows,"Foreign direct investment, net inflows",Growth,% of GDP,2025,5.27775144128862,1.40218162483615,EU,4,27,fourth-highest,2.87,4,5.1,2,World Bank,BX.KLT.DINV.WD.GD.ZS
+industrial_production,Industrial production,Growth,"index, 2021 = 100",2025,112.6,100.4,EU,,27,,21.6,5,15.96,15,Eurostat,sts_inpr_a
+unemployment,Unemployment rate,Labour,% of labour force,2026-10,7.7,6.2,EU,21,26,sixth-highest,-9.7,1,-6.6,9,Eurostat,une_rt_m
+youth_unemployment,Youth unemployment rate,Labour,% of under-25 labour force,2026-10,14.7,15.9,EU,10,21,tenth-lowest,-23.3,1,-22.6,1,Eurostat,une_rt_m
+employment_rate,"Employment rate, ages 20-64",Labour,% of population,2025,71.0,76.1,EU,25,27,third-lowest,10.2,1,7.5,16,Eurostat,lfsi_emp_a
+female_employment,"Employment rate of women, ages 20-64",Labour,% of population,2025,62.3,71.3,EU,25,27,third-lowest,11.8,2,11.1,15,Eurostat,lfsi_emp_a
+ltu_rate,Long-term unemployment,Labour,% of labour force,2025,5.0,1.9,EU,27,27,highest,-6.3,1,-0.2,23,Eurostat,une_ltu_a
+avg_salary,Average full-time salary,Labour,EUR per year,2025,18772.0,41464.0,EU,25,26,second-lowest,17.57,22,-9.41,26,Eurostat,nama_10_fte
+comp_pps,Pay per employee in purchasing power,Labour,PPS per year,2025,27889.9,47679.2,EU,27,27,lowest,18.3,27,3.03,27,Eurostat,nama_10_lp_ulc
+real_comp,Real pay per employee,Labour,"national currency, 2025 prices",2025,23088.1,47679.2,EU,,27,,-1.72,25,-27.69,27,derived,nama_10_lp_ulc / prc_hicp_ainr
+min_wage,Statutory minimum wage,Labour,EUR per month,2026-S2,1073.0,1080.5,EU median,12,22,tenth-lowest,41.56,16,24.33,20,Eurostat,earn_mw_cur
+productivity_pps,Labour productivity per hour,Labour,EU = 100,2025,54.1,100.0,EU,27,27,lowest,-1.6,25,-17.8,27,Eurostat,nama_10_lp_ulc
+real_productivity,Real output per hour worked,Labour,"index, 2015 = 100",2025,98.949,107.386,EU,,27,,1.8,21,-12.7,27,Eurostat,nama_10_lp_ulc
+hicp,Inflation (HICP),Inflation,%,2026-11,4.4,3.7,EU,21,27,seventh-highest,,,,,Eurostat,prc_hicp_minr
+hicp_index,Consumer price level (HICP),Inflation,"index, 2025 = 100",2025,100.0,100.0,EU,,27,,19.8,6,23.66,1,Eurostat,prc_hicp_ainr
+house_prices,House prices,Real estate,"index, 2015 = 100",2025,178.704750001472,154.491749999923,Euro area,,25,,69.42,9,16.89,23,OECD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES
+house_prices_yoy,House price growth,Real estate,% change on a year earlier,2026-Q2,5.9019,3.9913,Euro area,15,25,11th-lowest,,,,,derived,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES
+real_house_prices,Real house prices,Real estate,"index, 2015 = 100",2025,153.661622922231,120.725636624198,Euro area,,25,,45.07,2,2.02,20,OECD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES
+price_to_income,House price-to-income ratio,Real estate,"index, 2015 = 100",2025,117.906108915965,108.104373661676,Euro area,,25,,23.15,24,,,OECD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES
+housing_overburden,Housing cost overburden,Real estate,% of population,2025,26.4,7.6,EU,27,27,highest,-9.8,1,8.3,27,Eurostat,ilc_lvho07a
+building_permits,Residential building permits,Real estate,"index, 2021 = 100",2025,127.3,72.2,EU,,27,,148.63,1,-29.47,20,Eurostat,sts_cobp_a
+construction_output,Construction output,Real estate,"index, 2021 = 100",2025,151.7,105.4,EU,,26,,46.57,5,-56.18,26,Eurostat,sts_copr_a
+nights_total,Nights spent in tourist accommodation,Tourism,nights,2025,156347283.0,3144708974.0,EU,5,27,fifth-highest,8.88,11,86.04,7,Eurostat,tour_occ_ninat
+nights_foreign,Nights spent by foreign visitors,Tourism,nights,2025,131051335.0,1538747693.0,EU,4,27,fourth-highest,9.24,12,125.38,6,Eurostat,tour_occ_ninat
+travel_receipts,Travel receipts,Tourism,EUR million,2025,23626.8,499687.5,EU,7,27,seventh-highest,29.97,15,145.82,7,Eurostat,bop_its6_det
+travel_receipts_gdp,Travel receipts,Tourism,% of GDP,2025,9.4611,2.6459,EU,4,27,fourth-highest,-0.36,13,5.16,2,derived,bop_its6_det / nama_10_gdp
+renewables_share,Renewables share of energy,Energy,%,2025,23.671,26.596,EU,15,27,13th-lowest,4.04,19,13.59,11,Eurostat,nrg_ind_ren
+renewables_electricity,Renewables share of electricity,Energy,%,2025,54.642,49.933,EU,12,27,12th-highest,23.35,3,42.34,4,Eurostat,nrg_ind_ren
+energy_import_dependency,Energy import dependency,Energy,% of gross available energy,2025,76.891,56.711,EU,22,27,sixth-highest,2.06,21,8.28,21,Eurostat,nrg_ind_id
+egov_users,Online contact with public authorities,Digital and innovation,% of individuals,2026,70.19,57.58,EU,11,27,11th-highest,,,,,Eurostat,isoc_ciegi_ac
+digital_skills,At least basic digital skills,Digital and innovation,% of individuals,2026,52.5,62.26,EU,24,27,fourth-lowest,,,,,Eurostat,isoc_sk_dskl_i21
+rd_intensity,Research and development spending,Digital and innovation,% of GDP,2025,1.63,2.23,EU,13,27,13th-highest,0.37,4,1.03,2,Eurostat,rd_e_gerdtot
+npl_ratio,Non-performing loans,Banks,% of gross loans,2026-Q2,2.691596899813665,1.8625358402064431,EU median,25,27,third-highest,-36.89,1,,,ECB,CBD2
+current_account,Current account balance,External balance,% of GDP,2025,-5.5,0.7,EU median,24,27,fourth-lowest,-4.0,22,4.6,7,Eurostat,bop_gdp6_q
+niip,Net international investment position,External balance,% of GDP,2025,-138.4,-4.0,EU median,27,27,lowest,18.5,15,-38.4,27,Eurostat,tipsii10
+hh_income_pps,Household income per person,Living standards,PPS per person,2025,21524.0,31029.0,EU,25,26,second-lowest,35.44,15,,,Eurostat,tec00113
+arope,At risk of poverty or social exclusion,Living standards,% of population,2025,27.5,20.9,EU,26,27,second-highest,-1.5,12,,,Eurostat,ilc_peps01n
+deprivation,Severe material and social deprivation,Living standards,% of population,2025,14.9,6.3,EU,25,27,third-highest,-0.9,12,,,Eurostat,ilc_mdsd11
