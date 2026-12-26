@@ -33,9 +33,12 @@
     var picked = Array.prototype.map.call(f.querySelectorAll('[data-interest]:checked'), function (c) { return c.value; });
     var hid = f.querySelector('[name="fields[interests]"]'); if (hid) hid.value = picked.join(',');
     var show = function (t) { if (msg) { msg.textContent = t; msg.hidden = false; } };
+    var el = (f.closest('[lang]') || document.documentElement).getAttribute('lang') === 'el';
+    var T = el ? { off: 'Ευχαριστούμε. Οι εγγραφές ανοίγουν σε λίγες ημέρες· τίποτα δεν στάλθηκε ούτε αποθηκεύτηκε.', ok: 'Σχεδόν έτοιμο: ελέγξτε το email σας και πατήστε τον σύνδεσμο επιβεβαίωσης.', bad: 'Ελέγξτε τη διεύθυνση email.' }
+               : { off: 'Thank you. Sign-up opens in the next few days; nothing was sent or stored. Until then, the RSS feeds at greece2040.com/feeds/ carry every update.', ok: 'Nearly done: check your inbox and click the link to confirm.', bad: 'Please check your email address.' };
     if (f.hasAttribute('data-g40-off') || f.getAttribute('action') === '#') {        // no Kit form id yet: nothing is sent or stored
       evt.preventDefault(); ev('signup-intent-' + kind, 'Sign-up before Kit was connected');
-      show('Thank you. Sign-up opens in the next few days; nothing was sent or stored. Until then, the RSS feeds at greece2040.com/feeds/ carry every update.');
+      show(T.off);
       return;
     }
     ev('signup-' + kind, 'Newsletter sign-up');
@@ -44,7 +47,8 @@
     var btn = f.querySelector('button'); if (btn) btn.disabled = true;
     fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json().catch(function () { return {}; }); })
-      .then(function () { show('Nearly done: check your inbox and click the link to confirm.'); if (btn) btn.hidden = true;
+      .then(function (j) { if (j && j.status === 'failed') { show((j.errors && j.errors.messages && !el) ? j.errors.messages.join(' ') : T.bad); if (btn) btn.disabled = false; return; }
+        ev('signup-ok-' + kind, 'Kit accepted the sign-up'); show(T.ok); if (btn) btn.hidden = true;
         var next = f.getAttribute('data-after'); if (next) setTimeout(function () { location.href = next; }, 1800); })
       .catch(function () { if (btn) btn.disabled = false; f.submit(); });             // fall back to Kit's own page
   }, true);

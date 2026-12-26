@@ -1,0 +1,53 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040: investment",
+ "home_page_url": "https://greece2040.com/wire/",
+ "feed_url": "https://greece2040.com/wire/feeds/el/topic/investment.json",
+ "language": "el",
+ "authors": [
+  {
+   "name": "Greece 2040",
+   "url": "https://greece2040.com"
+  }
+ ],
+ "items": [
+  {
+   "id": "g40-20261226-002",
+   "url": "https://greece2040.com/wire/g40-20261226-002/el/",
+   "title": "Who Bought Greece: εβδομάδα έως 26 Δεκεμβρίου 2026",
+   "content_text": "7 συναλλαγές, 5 ιδιωτικά επενδυτικά σχέδια και εγκρίσεις, 10 δημόσιες συμβάσεις, ΣΔΙΤ και παραχωρήσεις· 16 δηλώνουν αξία, συνολικά 7,17 δισ. ευρώ. Την εβδομάδα αυτή: 7 συναλλαγές, 5 ιδιωτικά επενδυτικά σχέδια και εγκρίσεις, 10 δημόσιες συμβάσεις, ΣΔΙΤ και παραχωρήσεις· 16 δηλώνουν αξία, συνολικά 7,17 δισ. ευρώ. Η ION θα αποκτήσει από τη LAMDA γη του Ελληνικού έναντι 450 εκατ. ευρώ, βάσει δεσμευτικής προσφοράς που έγινε δεκτή: 450 εκατ. ευρώ. Η AKTOR αποκτά το 50% της εταιρείας της πλωτής μονάδας LNG Dioryga Gas της Motor Oil: 56 εκατ. ευρώ.",
+   "image": "https://greece2040.com/wire/g40-20261226-002/chart-img1-en.png",
+   "date_published": "2026-12-26T00:00:00+00:00",
+   "date_modified": "2026-12-26T10:21:39+00:00",
+   "tags": [
+    "topic:investment",
+    "topic:fdi"
+   ],
+   "_greece2040": {
+    "revision": 1,
+    "status": "live",
+    "licence": "CC BY 4.0",
+    "attribution": "Πηγή: Greece 2040 (greece2040.com), «Who Bought Greece: εβδομάδα έως 26 Δεκεμβρίου 2026», https://greece2040.com/pipeline/, στοιχεία: Greece 2040 Investment Pipeline: Who Bought Greece weekly. Άδεια CC BY 4.0."
+   }
+  },
+  {
+   "id": "g40-20261226-001",
+   "url": "https://greece2040.com/wire/g40-20261226-001/el/",
+   "title": "Who Bought Greece: εβδομάδα έως 25 Δεκεμβρίου 2026",
+   "content_text": "6 συναλλαγές, 5 ιδιωτικά επενδυτικά σχέδια και εγκρίσεις, 12 δημόσιες συμβάσεις, ΣΔΙΤ και παραχωρήσεις· 18 αναφέρουν αξία, συνολικά 7,28 δισ. ευρώ. Αυτή την εβδομάδα: 6 συναλλαγές, 5 ιδιωτικά επενδυτικά σχέδια και εγκρίσεις, 12 δημόσιες συμβάσεις, ΣΔΙΤ και παραχωρήσεις· 18 αναφέρουν αξία, συνολικά 7,28 δισ. ευρώ. Η ION θα αποκτήσει από τη LAMDA γη στο Ελληνικό έναντι 450 εκατ. ευρώ, βάσει δεσμευτικής προσφοράς που έγινε δεκτή: 450 εκατ. ευρώ. Η AKTOR αποκτά το 50% της εταιρείας του πλωτού τερματικού LNG Dioryga Gas της Motor Oil: 56 εκατ. ευρώ.",
+   "image": "https://greece2040.com/wire/g40-20261226-001/chart-img1-en.png",
+   "date_published": "2026-12-26T00:00:00+00:00",
+   "date_modified": "2026-12-26T10:21:31+00:00",
+   "tags": [
+    "topic:investment",
+    "topic:fdi"
+   ],
+   "_greece2040": {
+    "revision": 1,
+    "status": "live",
+    "licence": "CC BY 4.0",
+    "attribution": "Πηγή: Greece 2040 (greece2040.com), «Who Bought Greece: εβδομάδα έως 25 Δεκεμβρίου 2026», https://greece2040.com/pipeline/, στοιχεία: Greece 2040 Investment Pipeline: Who Bought Greece weekly. Άδεια CC BY 4.0."
+   }
+  }
+ ]
+}

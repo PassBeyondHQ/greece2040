@@ -1,0 +1,104 @@
+{
+ "asset_id": "g40-20261226-002",
+ "revision": 1,
+ "status": "live",
+ "kind": "weekly_digest",
+ "headline": "Who Bought Greece: εβδομάδα έως 26 Δεκεμβρίου 2026",
+ "intro": "7 συναλλαγές, 5 ιδιωτικά επενδυτικά σχέδια και εγκρίσεις, 10 δημόσιες συμβάσεις, ΣΔΙΤ και παραχωρήσεις· 16 δηλώνουν αξία, συνολικά 7,17 δισ. ευρώ.",
+ "findings": [
+  {
+   "text": "Την εβδομάδα αυτή: 7 συναλλαγές, 5 ιδιωτικά επενδυτικά σχέδια και εγκρίσεις, 10 δημόσιες συμβάσεις, ΣΔΙΤ και παραχωρήσεις· 16 δηλώνουν αξία, συνολικά 7,17 δισ. ευρώ.",
+   "source": {
+    "name": "Greece 2040 Investment Pipeline: Who Bought Greece weekly",
+    "url": "https://greece2040.com/pipeline/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η ION θα αποκτήσει από τη LAMDA γη του Ελληνικού έναντι 450 εκατ. ευρώ, βάσει δεσμευτικής προσφοράς που έγινε δεκτή: 450 εκατ. ευρώ.",
+   "source": {
+    "name": "Naftemporiki English",
+    "url": "https://www.naftemporiki.gr/english/2207731/lamda-development-welcomes-2027-with-investments-totaling-e1-6bn/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η AKTOR αποκτά το 50% της εταιρείας της πλωτής μονάδας LNG Dioryga Gas της Motor Oil: 56 εκατ. ευρώ.",
+   "source": {
+    "name": "Naftemporiki English",
+    "url": "https://www.naftemporiki.gr/english/2206611/aktor-group-acquires-50-stake-in-dioryga-gas/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η Trade Estates αγοράζει από την Hellinikon της Lamda Development ακίνητα του εμπορικού πάρκου στο Ελληνικό: 31 εκατ. ευρώ.",
+   "source": {
+    "name": "Naftemporiki English",
+    "url": "https://www.naftemporiki.gr/english/2206755/lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "HELLENiQ ENERGY Holdings S.A.: πλήρης έλεγχος της παραχώρησης «Νοτιοδυτική Κρήτη».",
+   "source": {
+    "name": "Euronext Athens (issuer announcement)",
+    "url": "https://athens.euronext.com/en/node/971575"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "method": "Οι συναλλαγές και τα σχέδια που καταγράφηκαν μέσα στην εβδομάδα προέρχονται από επίσημα μητρώα (Diavgeia, TED, Euronext Athens, Επιτροπή Ανταγωνισμού, γνωστοποιήσεις συγκεντρώσεων της ΕΕ) και από δημοσιεύματα· αξίες και προέλευση επενδυτών αναφέρονται μόνο όταν τις δηλώνει η πηγή.",
+ "charts": [
+  {
+   "id": "img1",
+   "title": "Who Bought Greece: εβδομάδα έως 26 Δεκεμβρίου 2026",
+   "png": "chart-img1-en.png"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Greece 2040 Καταγραφή επενδύσεων (pipeline): Who Bought Greece, εβδομαδιαία έκδοση",
+   "url": "https://greece2040.com/pipeline/"
+  }
+ ],
+ "canonical": "https://greece2040.com/pipeline/",
+ "pack_url": "https://greece2040.com/wire/g40-20261226-002/",
+ "published": "2026-12-26",
+ "updated": "2026-12-26T10:21:39+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Πηγή: Greece 2040 (greece2040.com), «Who Bought Greece: εβδομάδα έως 26 Δεκεμβρίου 2026», https://greece2040.com/pipeline/, στοιχεία: Greece 2040 Investment Pipeline: Who Bought Greece weekly. Άδεια CC BY 4.0.",
+ "tags": {
+  "topics": [
+   "investment",
+   "fdi"
+  ],
+  "regions": [],
+  "sectors": [],
+  "countries": []
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20261226-002",
+   "rev": 1,
+   "ts": "2026-12-26T10:21:39+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "14d6fd2e09049997"
+  }
+ ],
+ "lang": "el",
+ "source_item": "pipeline_weekly:2026-12-26",
+ "data_table": "deals",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261226-002/el/\" title=\"Who Bought Greece: εβδομάδα έως 26 Δεκεμβρίου 2026 (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261226-002/\">Greece 2040</a>, Who Bought Greece: εβδομάδα έως 26 Δεκεμβρίου 2026. Στοιχεία: Greece 2040 Investment Pipeline: Who Bought Greece weekly. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261226-002/\"><img src=\"https://greece2040.com/wire/g40-20261226-002/chart-img1-el.png\" alt=\"Who Bought Greece: εβδομάδα έως 26 Δεκεμβρίου 2026\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261226-002/\">Greece 2040</a>, Who Bought Greece: εβδομάδα έως 26 Δεκεμβρίου 2026. Στοιχεία: Greece 2040 Investment Pipeline: Who Bought Greece weekly. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ }
+}

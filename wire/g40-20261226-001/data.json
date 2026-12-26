@@ -1,0 +1,153 @@
+{
+ "asset_id": "g40-20261226-001",
+ "headline": "Who Bought Greece: Week to 25 December 2026",
+ "licence": "CC BY 4.0",
+ "attribution": "Source: Greece 2040 (greece2040.com), \"Who Bought Greece: Week to 25 December 2026\", https://greece2040.com/pipeline/, data: Greece 2040 Investment Pipeline: Who Bought Greece weekly. Licence: CC BY 4.0.",
+ "findings": [
+  {
+   "text": "This week: 6 deals, 5 private investment projects and approvals, 12 public contracts, PPPs and concessions; 18 state a value, together €7.28bn.",
+   "source": {
+    "name": "Greece 2040 Investment Pipeline: Who Bought Greece weekly",
+    "url": "https://greece2040.com/pipeline/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "ION to acquire Ellinikon land from LAMDA for €450 million under accepted binding offer: €450m.",
+   "source": {
+    "name": "Naftemporiki English",
+    "url": "https://www.naftemporiki.gr/english/2207731/lamda-development-welcomes-2027-with-investments-totaling-e1-6bn/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "AKTOR acquires 50% of Motor Oil's Dioryga Gas floating LNG terminal company: €56m.",
+   "source": {
+    "name": "Naftemporiki English",
+    "url": "https://www.naftemporiki.gr/english/2206611/aktor-group-acquires-50-stake-in-dioryga-gas/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Trade Estates buys Ellinikon retail park properties from Lamda Development's Hellinikon: €31m.",
+   "source": {
+    "name": "Naftemporiki English",
+    "url": "https://www.naftemporiki.gr/english/2206755/lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "LAMDA and Brook Lane Capital partner on mixed-use tower at the Ellinikon.",
+   "source": {
+    "name": "Naftemporiki English",
+    "url": "https://www.naftemporiki.gr/english/2207731/lamda-development-welcomes-2027-with-investments-totaling-e1-6bn/"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "table": "deals",
+ "rows": [
+  [
+   "deal",
+   "source"
+  ],
+  [
+   "ION to acquire Ellinikon land from LAMDA for €450 million under accepted binding offer: €450m.",
+   "https://www.naftemporiki.gr/english/2207731/lamda-development-welcomes-2027-with-investments-totaling-e1-6bn/"
+  ],
+  [
+   "AKTOR acquires 50% of Motor Oil's Dioryga Gas floating LNG terminal company: €56m.",
+   "https://www.naftemporiki.gr/english/2206611/aktor-group-acquires-50-stake-in-dioryga-gas/"
+  ],
+  [
+   "Trade Estates buys Ellinikon retail park properties from Lamda Development's Hellinikon: €31m.",
+   "https://www.naftemporiki.gr/english/2206755/lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million/"
+  ],
+  [
+   "LAMDA and Brook Lane Capital partner on mixed-use tower at the Ellinikon.",
+   "https://www.naftemporiki.gr/english/2207731/lamda-development-welcomes-2027-with-investments-totaling-e1-6bn/"
+  ],
+  [
+   "LAMDA and TEMES partner on two luxury hotels with residential units at the Ellinikon.",
+   "https://www.naftemporiki.gr/english/2207731/lamda-development-welcomes-2027-with-investments-totaling-e1-6bn/"
+  ],
+  [
+   "Nomad Yachting signs final agreement to acquire Vernicos Yachts.",
+   "https://www.naftemporiki.gr/english/2206033/nomad-yachting-completes-acquisition-of-vernicos-yachts/"
+  ],
+  [
+   "Lamda Development plans €1.6 billion of investment spending at the Ellinikon in 2027: €1.60bn.",
+   "https://www.naftemporiki.gr/english/2207731/lamda-development-welcomes-2027-with-investments-totaling-e1-6bn/"
+  ],
+  [
+   "Piraeus Port Authority raises mandatory Phase I port investments to €699 million: €699m.",
+   "https://www.naftemporiki.gr/english/2205903/piraeus-port-authority-cost-of-mandatory-phase-i-investments-rises-to-e699-million/"
+  ],
+  [
+   "Trade Estates to develop €75 million retail park at The Ellinikon: €75m.",
+   "https://www.naftemporiki.gr/english/2206755/lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million/"
+  ],
+  [
+   "Ella Resorts to open five-star adults-only Ella Elýra resort on Corfu in 2027.",
+   "https://news.gtp.gr/2026/12/23/ella-resorts-sets-the-scene-for-summer-2027-with-new-resort-and-experiences/"
+  ],
+  [
+   "Orilina Properties develops residential complex with private club at Ellinikon marina.",
+   "https://www.naftemporiki.gr/english/2207731/lamda-development-welcomes-2027-with-investments-totaling-e1-6bn/"
+  ],
+  [
+   "Exclusive right to operate urban and intercity bus services in Western Greece Region: €652.5m.",
+   "https://ted.europa.eu/en/notice/-/detail/884932-2026"
+  ],
+  [
+   "Exclusive rights for intercity and urban bus services in Central Macedonia Region: €619.5m.",
+   "https://ted.europa.eu/en/notice/-/detail/899852-2026"
+  ],
+  [
+   "Exclusive rights for intercity and urban bus services in East Macedonia and Thrace Region: €575.2m.",
+   "https://ted.europa.eu/en/notice/-/detail/896167-2026"
+  ],
+  [
+   "Supply of offshore patrol vessels over 80 metres with helicopter deck: €492.8m.",
+   "https://ted.europa.eu/en/notice/-/detail/886878-2026"
+  ],
+  [
+   "Exclusive rights for intercity bus services in Peloponnese Region: €487.5m.",
+   "https://ted.europa.eu/en/notice/-/detail/885764-2026"
+  ],
+  [
+   "Concession contract for commercial railway station and Thriasio Field marshalling station: €453.8m.",
+   "https://ted.europa.eu/en/notice/-/detail/896937-2026"
+  ],
+  [
+   "Exclusive rights for intercity and urban bus services in Epirus Region: €390m.",
+   "https://ted.europa.eu/en/notice/-/detail/901039-2026"
+  ],
+  [
+   "Exclusive right to operate urban and intercity bus services in Ionian Islands Region: €333m.",
+   "https://ted.europa.eu/en/notice/-/detail/897026-2026"
+  ],
+  [
+   "Exclusive rights for intercity bus services in Western Macedonia Region: €177.8m.",
+   "https://ted.europa.eu/en/notice/-/detail/897578-2026"
+  ],
+  [
+   "Aqua Montis: torrent control in mountain basins across Larissa, Lamia, Trikala, Mouzaki and Agia, Thessaly: €78.2m.",
+   "https://ted.europa.eu/en/notice/-/detail/902176-2026"
+  ],
+  [
+   "Greece tenders three thermal imaging satellites under HELLAS-SPACE 2.0 via ESA: €68m.",
+   "https://greekcitytimes.com/2026/12/19/greece-tenders-thermal-satellites-in-orbit-servicing-hellas-space/"
+  ],
+  [
+   "Greece tenders in-orbit satellite inspection and servicing demonstration mission under HELLAS-SPACE 2.0: €42m.",
+   "https://greekcitytimes.com/2026/12/19/greece-tenders-thermal-satellites-in-orbit-servicing-hellas-space/"
+  ]
+ ],
+ "charts": []
+}

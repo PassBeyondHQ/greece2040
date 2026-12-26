@@ -1,0 +1,69 @@
+{
+ "generated": "2026-12-26T10:21:47+00:00",
+ "feeds": [
+  {
+   "facet": "all",
+   "value": "all",
+   "label": "Greece 2040 data wire",
+   "lang": "en",
+   "items": 2,
+   "rss": "https://greece2040.com/wire/feeds/all.xml",
+   "atom": "https://greece2040.com/wire/feeds/all.atom",
+   "json": "https://greece2040.com/wire/feeds/all.json"
+  },
+  {
+   "facet": "topic",
+   "value": "fdi",
+   "label": "fdi",
+   "lang": "en",
+   "items": 2,
+   "latest": "2026-12-26",
+   "rss": "https://greece2040.com/wire/feeds/topic/fdi.xml",
+   "atom": "https://greece2040.com/wire/feeds/topic/fdi.atom",
+   "json": "https://greece2040.com/wire/feeds/topic/fdi.json"
+  },
+  {
+   "facet": "topic",
+   "value": "investment",
+   "label": "investment",
+   "lang": "en",
+   "items": 2,
+   "latest": "2026-12-26",
+   "rss": "https://greece2040.com/wire/feeds/topic/investment.xml",
+   "atom": "https://greece2040.com/wire/feeds/topic/investment.atom",
+   "json": "https://greece2040.com/wire/feeds/topic/investment.json"
+  },
+  {
+   "facet": "all",
+   "value": "all",
+   "label": "Greece 2040: δελτίο στοιχείων",
+   "lang": "el",
+   "items": 2,
+   "rss": "https://greece2040.com/wire/feeds/el/all.xml",
+   "atom": "https://greece2040.com/wire/feeds/el/all.atom",
+   "json": "https://greece2040.com/wire/feeds/el/all.json"
+  },
+  {
+   "facet": "topic",
+   "value": "fdi",
+   "label": "fdi",
+   "lang": "el",
+   "items": 2,
+   "latest": "2026-12-26",
+   "rss": "https://greece2040.com/wire/feeds/el/topic/fdi.xml",
+   "atom": "https://greece2040.com/wire/feeds/el/topic/fdi.atom",
+   "json": "https://greece2040.com/wire/feeds/el/topic/fdi.json"
+  },
+  {
+   "facet": "topic",
+   "value": "investment",
+   "label": "investment",
+   "lang": "el",
+   "items": 2,
+   "latest": "2026-12-26",
+   "rss": "https://greece2040.com/wire/feeds/el/topic/investment.xml",
+   "atom": "https://greece2040.com/wire/feeds/el/topic/investment.atom",
+   "json": "https://greece2040.com/wire/feeds/el/topic/investment.json"
+  }
+ ]
+}
