@@ -1492,7 +1492,7 @@
    "slug": "talent-flows",
    "src": "pillar",
    "title": "Greek citizens leaving and arriving each year",
-   "sub": "Greek citizens emigrating from and immigrating to Greece, persons per year · 2010–2024",
+   "sub": "Greek citizens leaving and moving to Greece, persons per year · 2010–2024",
    "source": "Eurostat migr_emi1ctz and migr_imm1ctz, citizenship: reporting country; ELSTAT estimates",
    "source_urls": [
     "https://ec.europa.eu/eurostat/databrowser/view/migr_emi1ctz/default/table",
@@ -1509,7 +1509,7 @@
    "png": "https://greece2040.com/charts/img/talent-flows.png",
    "csv": "https://greece2040.com/charts/data/talent-flows.csv",
    "first_seen": "2026-12-26",
-   "version": "6a79c0214926",
+   "version": "ec5acec1d795",
    "updated": "2026-12-26",
    "embed_h": 534,
    "png_w": 2000,
