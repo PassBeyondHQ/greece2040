@@ -1,6 +1,34 @@
 # Greece 2040
 
-> An independent, free site that tracks Greece's economic transformation with official data: public debt, growth, investment, markets, credit, jobs, talent, tech, energy, tourism, infrastructure and health. Every figure is sourced to Eurostat, the Bank of Greece, ELSTAT, the IMF, the European Commission, rating agencies, index providers and other primary sources.
+> Independent, free data site on Greece's economic transformation, built from official statistics (Eurostat, Bank of Greece, ELSTAT, OECD, IMF, World Bank, European Commission, PDMA). Every figure links to its source. Charts and datasets are free to reuse under CC BY 4.0 with credit to "Greece 2040 (greece2040.com)". Rebuilt daily; this file: 2026-12-26.
+
+## How to cite
+
+Greece 2040, <page title>, <URL>, data: <official source>, accessed <date>. Every chart page gives the exact citation line.
+
+## Answers (short, sourced, updated daily)
+
+- [What is Greece's debt-to-GDP ratio?](https://greece2040.com/answers/greece-debt-to-gdp-ratio/): Greece's government debt was 145.4% of GDP in 2025, according to Eurostat. The EU figure was 81.5% of GDP. That is the highest of 27 EU countries.
+- [Does Greece have a budget surplus?](https://greece2040.com/answers/greece-budget-surplus/): Greece's government budget balance was 2.0% of GDP in 2025, according to Eurostat. The EU figure was −3.1% of GDP. Greece ranks 3rd of 27 EU countries, where 1st is the highest.
+- [What is Greece's 10-year bond yield?](https://greece2040.com/answers/greece-10-year-bond-yield/): Greece's 10-year government bond yield was 4.19% in November 2026, according to Eurostat. The EU figure was 4.20%. Greece ranks 18th of 27 EU countries, where 1st is the lowest.
+- [How fast is Greece's economy growing?](https://greece2040.com/answers/greece-economic-growth/): Greece's real GDP growth was 2.1% in 2025, according to Eurostat. The EU figure was 1.4%. Greece ranks 12th of 27 EU countries, where 1st is the highest.
+- [What is the unemployment rate in Greece?](https://greece2040.com/answers/greece-unemployment-rate/): Greece's unemployment rate was 7.7% in October 2026, according to Eurostat. The EU figure was 6.2%. Greece ranks 21st of 26 EU countries, where 1st is the lowest.
+- [What is the average salary in Greece?](https://greece2040.com/answers/greece-average-salary/): Greece's average full-time salary was €18,772 a year in 2025, according to Eurostat. The EU figure was €41,464 a year. Greece ranks 25th of 26 EU countries, where 1st is the highest.
+- [What is the minimum wage in Greece?](https://greece2040.com/answers/greece-minimum-wage/): Greece's statutory minimum wage was €1,073 a month in the second half of 2026, according to Eurostat. The EU median figure was €1,080 a month. Greece ranks 12th of 22 EU countries, where 1st is the highest.
+- [What is Greece's inflation rate?](https://greece2040.com/answers/greece-inflation-rate/): Greece's inflation (HICP) was 4.4% in November 2026, according to Eurostat. The EU figure was 3.7%.
+- [How much have house prices risen in Greece?](https://greece2040.com/answers/greece-house-prices/): Greece's house prices were 178.7 (2015 = 100) in 2025, according to OECD. The Euro area figure was 154.5 (2015 = 100).
+- [How much money does tourism bring to Greece?](https://greece2040.com/answers/greece-tourism-revenue/): Greece's travel receipts were €23.6 billion in 2025, according to Eurostat. The EU figure was €499.7 billion. Greece ranks 7th of 27 EU countries, where 1st is the highest.
+- [How much of Greece's electricity comes from renewables?](https://greece2040.com/answers/greece-renewable-electricity/): Greece's renewables share of electricity was 54.6% in 2025, according to Eurostat. The EU figure was 49.9%. Greece ranks 12th of 27 EU countries, where 1st is the highest.
+- [How rich is Greece compared with the rest of the EU?](https://greece2040.com/answers/greece-gdp-per-person-vs-eu/): Greece's GDP per person in purchasing power was 69.6 (EU average = 100) in 2025, according to Eurostat. The EU figure was 100.0 (EU average = 100). Greece ranks 26th of 27 EU countries, where 1st is the highest.
+- [How much foreign direct investment does Greece attract?](https://greece2040.com/answers/greece-foreign-direct-investment/): Greece's foreign direct investment, net inflows were 5.3% of GDP in 2025, according to World Bank. The EU figure was 1.4% of GDP. Greece ranks 4th of 27 EU countries, where 1st is the highest.
+- [What is Greece's credit rating?](https://greece2040.com/answers/greece-credit-rating/): Greece has an investment-grade credit rating from all 6 agencies listed by the Public Debt Management Agency: S&P Global Ratings BBB (stable outlook); Moody's Baa3 (positive outlook); Fitch Ratings BBB (stable outlook)…
+- [How much foreign investment does Greece get, by country?](https://greece2040.com/answers/greece-foreign-investment-by-country/): Net foreign direct investment into Greece was €12.6bn in 2025 (provisional), according to the Bank of Greece. The largest sources were United Kingdom (€5.4bn), United States (€1.5bn) and Switzerland (€1.0bn), together…
+- [Greece vs Portugal: how do the two economies compare?](https://greece2040.com/answers/greece-vs-portugal/): In 2025 Greece's economy grew 2.1% and Portugal's 1.9%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 89.7% of GDP in Portugal.
+- [Greece vs Italy: how do the two economies compare?](https://greece2040.com/answers/greece-vs-italy/): In 2025 Greece's economy grew 2.1% and Italy's 0.5%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 137.1% of GDP in Italy.
+- [Greece vs Spain: how do the two economies compare?](https://greece2040.com/answers/greece-vs-spain/): In 2025 Greece's economy grew 2.1% and Spain's 2.6%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 100.5% of GDP in Spain.
+- [Greece vs France: how do the two economies compare?](https://greece2040.com/answers/greece-vs-france/): In 2025 Greece's economy grew 2.1% and France's 0.9%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 115.5% of GDP in France.
+- [Greece vs Cyprus: how do the two economies compare?](https://greece2040.com/answers/greece-vs-cyprus/): In 2025 Greece's economy grew 2.1% and Cyprus's 3.8%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 55.0% of GDP in Cyprus.
+- [Greece vs Ireland: how do the two economies compare?](https://greece2040.com/answers/greece-vs-ireland/): In 2025 Greece's economy grew 2.1% and Ireland's 8.0%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 34.8% of GDP in Ireland.
 
 ## Topics
 
@@ -17,7 +45,7 @@
 - [Infrastructure and big projects](https://greece2040.com/pillars/infrastructure.html): Greece opened the full 182 km E65 motorway on 23 Jul 2026 and now runs 18 Thessaloniki Metro stations, a project that cost over €3bn. At Ellinikon, €8bn of investment is planned over about 25 years (EBRD). The EU Recovery Fund, worth €35.95bn to Greece, paid for much of the build-out. 
 - [Health and life expectancy](https://greece2040.com/pillars/health.html): Greeks now live longer than the average European: life expectancy at birth reached a record 81.9 years in 2024, against 81.5 for the EU (Eurostat). Avoidable deaths are below the EU rate. The health system is being modernised: free cancer and heart screening has reached more than 6 million people, the government says, every adult is enrolled with a personal doctor, and €1.5bn of EU recovery money is going into health.
 
-## Data
+## Data, tools and methods
 
 - [Scorecard](https://greece2040.com/scorecard/): Greece against every EU country on 50 official indicators, with top findings, weak spots and a source link on every row; CSV and JSON downloads.
 - [Open Greece Investment Pipeline](https://greece2040.com/pipeline/): Deals, investment projects and public contracts in Greece from official records and news, each with its source; weekly "Who Bought Greece" digest; CSV and JSON downloads.
@@ -30,10 +58,15 @@
 - [Made for you](https://greece2040.com/for/): Ready-made data pages for each Greek region, Greece's partner countries and its key sectors, with embeddable charts, CSVs and PDFs (CC BY 4.0).
 - [Greece 2040 Investment 100](https://greece2040.com/lists/investment-100/): The largest private investments disclosed in Greece in 2026, ranked by stated value, each with its source.
 - [Greece vs your country](https://greece2040.com/compare/): Greece compared with 60 countries on 15 IMF and World Bank indicators.
+- [Answers](https://greece2040.com/answers/): Sourced answers, rebuilt daily: What is Greece's debt-to-GDP ratio?; Does Greece have a budget surplus?; What is Greece's 10-year bond yield?; How fast is Greece's economy growing?; What is the unemployment rate in Greece?; What is the average salary in Greece?; What is the minimum wage in Greece?; What is Greece's inflation rate?; and more.
 - [Greece 2040 Index: method](https://greece2040.com/method/index/): One yearly 0-100 number from 10 official indicators, Greece against its own past since 2008. 2025: 75.1 (highest); low 24.0 in 2013.
 
 ## Other pages
 
-- [Homepage](https://greece2040.com/): the headline numbers and the daily feed
+- [Homepage](https://greece2040.com/): headline numbers and the daily feed
+- [Greek home / Ελληνικά](https://greece2040.com/el/)
 - [Resource hub](https://greece2040.com/hub.html): every topic and news item, searchable
-- [News](https://greece2040.com/news/index.html): every news story, summarised, with its original source
+- [News](https://greece2040.com/news/index.html): daily stories summarised, with the original source
+- [About, editorial policy and AI policy](https://greece2040.com/about.html)
+- [Full version of this file](https://greece2040.com/llms-full.txt)
+- [Sitemap](https://greece2040.com/sitemap.xml)

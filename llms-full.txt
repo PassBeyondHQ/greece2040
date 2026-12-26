@@ -1,0 +1,574 @@
+# Greece 2040
+
+> Independent, free data site on Greece's economic transformation, built from official statistics (Eurostat, Bank of Greece, ELSTAT, OECD, IMF, World Bank, European Commission, PDMA). Every figure links to its source. Charts and datasets are free to reuse under CC BY 4.0 with credit to "Greece 2040 (greece2040.com)". Rebuilt daily; this file: 2026-12-26.
+
+## How to cite
+
+Greece 2040, <page title>, <URL>, data: <official source>, accessed <date>. Every chart page gives the exact citation line.
+
+## Answers
+
+### What is Greece's debt-to-GDP ratio?
+
+Greece's government debt was 145.4% of GDP in 2025, according to Eurostat. The EU figure was 81.5% of GDP. That is the highest of 27 EU countries.
+
+Source page: https://greece2040.com/answers/greece-debt-to-gdp-ratio/
+
+### Does Greece have a budget surplus?
+
+Greece's government budget balance was 2.0% of GDP in 2025, according to Eurostat. The EU figure was −3.1% of GDP. Greece ranks 3rd of 27 EU countries, where 1st is the highest.
+
+Source page: https://greece2040.com/answers/greece-budget-surplus/
+
+### What is Greece's 10-year bond yield?
+
+Greece's 10-year government bond yield was 4.19% in November 2026, according to Eurostat. The EU figure was 4.20%. Greece ranks 18th of 27 EU countries, where 1st is the lowest.
+
+Source page: https://greece2040.com/answers/greece-10-year-bond-yield/
+
+### How fast is Greece's economy growing?
+
+Greece's real GDP growth was 2.1% in 2025, according to Eurostat. The EU figure was 1.4%. Greece ranks 12th of 27 EU countries, where 1st is the highest.
+
+Source page: https://greece2040.com/answers/greece-economic-growth/
+
+### What is the unemployment rate in Greece?
+
+Greece's unemployment rate was 7.7% in October 2026, according to Eurostat. The EU figure was 6.2%. Greece ranks 21st of 26 EU countries, where 1st is the lowest.
+
+Source page: https://greece2040.com/answers/greece-unemployment-rate/
+
+### What is the average salary in Greece?
+
+Greece's average full-time salary was €18,772 a year in 2025, according to Eurostat. The EU figure was €41,464 a year. Greece ranks 25th of 26 EU countries, where 1st is the highest.
+
+Source page: https://greece2040.com/answers/greece-average-salary/
+
+### What is the minimum wage in Greece?
+
+Greece's statutory minimum wage was €1,073 a month in the second half of 2026, according to Eurostat. The EU median figure was €1,080 a month. Greece ranks 12th of 22 EU countries, where 1st is the highest.
+
+Source page: https://greece2040.com/answers/greece-minimum-wage/
+
+### What is Greece's inflation rate?
+
+Greece's inflation (HICP) was 4.4% in November 2026, according to Eurostat. The EU figure was 3.7%.
+
+Source page: https://greece2040.com/answers/greece-inflation-rate/
+
+### How much have house prices risen in Greece?
+
+Greece's house prices were 178.7 (2015 = 100) in 2025, according to OECD. The Euro area figure was 154.5 (2015 = 100).
+
+Source page: https://greece2040.com/answers/greece-house-prices/
+
+### How much money does tourism bring to Greece?
+
+Greece's travel receipts were €23.6 billion in 2025, according to Eurostat. The EU figure was €499.7 billion. Greece ranks 7th of 27 EU countries, where 1st is the highest.
+
+Source page: https://greece2040.com/answers/greece-tourism-revenue/
+
+### How much of Greece's electricity comes from renewables?
+
+Greece's renewables share of electricity was 54.6% in 2025, according to Eurostat. The EU figure was 49.9%. Greece ranks 12th of 27 EU countries, where 1st is the highest.
+
+Source page: https://greece2040.com/answers/greece-renewable-electricity/
+
+### How rich is Greece compared with the rest of the EU?
+
+Greece's GDP per person in purchasing power was 69.6 (EU average = 100) in 2025, according to Eurostat. The EU figure was 100.0 (EU average = 100). Greece ranks 26th of 27 EU countries, where 1st is the highest.
+
+Source page: https://greece2040.com/answers/greece-gdp-per-person-vs-eu/
+
+### How much foreign direct investment does Greece attract?
+
+Greece's foreign direct investment, net inflows were 5.3% of GDP in 2025, according to World Bank. The EU figure was 1.4% of GDP. Greece ranks 4th of 27 EU countries, where 1st is the highest.
+
+Source page: https://greece2040.com/answers/greece-foreign-direct-investment/
+
+### What is Greece's credit rating?
+
+Greece has an investment-grade credit rating from all 6 agencies listed by the Public Debt Management Agency: S&P Global Ratings BBB (stable outlook); Moody's Baa3 (positive outlook); Fitch Ratings BBB (stable outlook); DBRS Morningstar BBB (positive outlook); Scope Ratings BBB+ (stable outlook); Rating and Investment Information (R&I) BBB (positive outlook). Checked 25 Dec 2026.
+
+Source page: https://greece2040.com/answers/greece-credit-rating/
+
+### How much foreign investment does Greece get, by country?
+
+Net foreign direct investment into Greece was €12.6bn in 2025 (provisional), according to the Bank of Greece. The largest sources were United Kingdom (€5.4bn), United States (€1.5bn) and Switzerland (€1.0bn), together 63% of the total.
+
+Source page: https://greece2040.com/answers/greece-foreign-investment-by-country/
+
+### Greece vs Portugal: how do the two economies compare?
+
+In 2025 Greece's economy grew 2.1% and Portugal's 1.9%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 89.7% of GDP in Portugal. The table below compares the two countries on 15 official indicators.
+
+Source page: https://greece2040.com/answers/greece-vs-portugal/
+
+### Greece vs Italy: how do the two economies compare?
+
+In 2025 Greece's economy grew 2.1% and Italy's 0.5%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 137.1% of GDP in Italy. The table below compares the two countries on 15 official indicators.
+
+Source page: https://greece2040.com/answers/greece-vs-italy/
+
+### Greece vs Spain: how do the two economies compare?
+
+In 2025 Greece's economy grew 2.1% and Spain's 2.6%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 100.5% of GDP in Spain. The table below compares the two countries on 15 official indicators.
+
+Source page: https://greece2040.com/answers/greece-vs-spain/
+
+### Greece vs France: how do the two economies compare?
+
+In 2025 Greece's economy grew 2.1% and France's 0.9%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 115.5% of GDP in France. The table below compares the two countries on 15 official indicators.
+
+Source page: https://greece2040.com/answers/greece-vs-france/
+
+### Greece vs Cyprus: how do the two economies compare?
+
+In 2025 Greece's economy grew 2.1% and Cyprus's 3.8%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 55.0% of GDP in Cyprus. The table below compares the two countries on 15 official indicators.
+
+Source page: https://greece2040.com/answers/greece-vs-cyprus/
+
+### Greece vs Ireland: how do the two economies compare?
+
+In 2025 Greece's economy grew 2.1% and Ireland's 8.0%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 34.8% of GDP in Ireland. The table below compares the two countries on 15 official indicators.
+
+Source page: https://greece2040.com/answers/greece-vs-ireland/
+
+## Notable findings (Greece 2040 Scorecard, data as of 2026-12-26)
+
+- Greece's 10-year government bond yield has been below France's since June 2026: 4.19% against 4.81% in November 2026; it first moved below in August 2025, the first time in data going back to September 1992. (Source: Eurostat irt_lt_mcby_m, https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table)
+- Greece's unemployment rate fell from 17.4% in October 2019 to 7.7% in October 2026, the largest fall among 26 EU countries (EU: -0.5 percentage points). (Source: Eurostat une_rt_m, https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table)
+- Greece's non-performing loan ratio fell from 39.6% in Q2 2019 to 2.7% in Q2 2026, the largest fall among 27 EU countries. (Source: ECB CBD2, https://data.ecb.europa.eu/data/datasets/CBD2)
+- Greece's investment rose from 11.0% of GDP in 2019 to 18.0% of GDP in 2025, the largest rise among 27 EU countries (EU: -0.5 percentage points). (Source: Eurostat nama_10_gdp, https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table)
+- Greece's employment rate (ages 20-64) rose from 60.8% in 2019 to 71.0% in 2025, the largest rise among 27 EU countries (EU: +3.4 percentage points). (Source: Eurostat lfsi_emp_a, https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table)
+- Greece's share of people spending over 40% of disposable income on housing fell from 36.2% in 2019 to 26.4% in 2025, the largest fall among 27 EU countries (EU: -1.8 percentage points). (Source: Eurostat ilc_lvho07a, https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table)
+- Greece's government budget balance was +2.0% of GDP in 2025, the highest in data going back to 1995. (Source: Eurostat gov_10dd_edpt1, https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table)
+- The gap between Greece's government debt and Italy's, the next highest in the EU, narrowed from 54.7 percentage points in 2020 to 8.7 percentage points in 2025. (Source: Eurostat gov_10dd_edpt1, https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table)
+- Greece's real GDP in 2025 was the highest since 2010, 10.8% above 2019. (Source: Eurostat nama_10_gdp, https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table)
+- Greece's residential building permits (floor area) rose by 148.6% between 2019 and 2025, the largest rise among 27 EU countries (EU: -19.3%). (Source: Eurostat sts_cobp_a, https://ec.europa.eu/eurostat/databrowser/view/sts_cobp_a/default/table)
+- Greece's net FDI inflows were +5.3% of GDP in 2025, the highest in data going back to 1995. (Source: World Bank BX.KLT.DINV.WD.GD.ZS, https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS)
+- Greece's nights spent in tourist accommodation were 156.3 million in 2025, the highest in data going back to 1995. (Source: Eurostat tour_occ_ninat, https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table)
+- Greece's renewables share of electricity was 54.6% in 2025, the highest in data going back to 2004. (Source: Eurostat nrg_ind_ren, https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table)
+- Greece's R&D spending was 1.63% of GDP in 2025, the highest in data going back to 1995. (Source: Eurostat rd_e_gerdtot, https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table)
+- Greece's GDP per person in purchasing power standards was 69.6% of the EU average in 2025, the highest since 2014. (Source: Eurostat nama_10_pc, https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table)
+- Greece's government interest bill fell from 6.1% of GDP in 2010 to 3.1% of GDP in 2025, the largest fall among 27 EU countries (EU: -0.8 percentage points). (Source: Eurostat gov_10a_main, https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table)
+- Greece's 10-year spread over Germany fell from 899 basis points in November 2010 to 90 basis points in November 2026, the largest fall among 25 EU countries (EU: -55 basis points). (Source: derived irt_lt_mcby_m, https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table)
+- All 6 agencies listed by Greece's Public Debt Management Agency rate Greece investment grade: S&P BBB, Moody's Baa3, Fitch BBB, DBRS Morningstar BBB, Scope BBB+ and R&I BBB (last reviews August 2026 to November 2026). (Source: Public Debt Management Agency (PDMA), Hellenic Republic, Credit Rating page ratings.json (kept by hand), https://www.pdma.gr/en/investor-relations/credit-rating)
+- Greece no longer has the EU's lowest current account balance: at -5.5% of GDP in 2025 it is the fourth-lowest of 27, having had the lowest as recently as 2022. (Source: Eurostat bop_gdp6_q, https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table)
+- Greece's youth unemployment rate fell from 38.0% in October 2019 to 14.7% in October 2026, the largest fall among 21 EU countries (EU: +0.3 percentage points). (Source: Eurostat une_rt_m, https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table)
+- Greece's real GDP growth has been above the EU average since 2021: +2.1% against +1.4% in 2025. (Source: Eurostat nama_10_gdp, https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table)
+- Greece's industrial production in 2025 was the highest since 2008, 21.6% above 2019. (Source: Eurostat sts_inpr_a, https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_a/default/table)
+- Greece's house prices in 2025 were the highest in data going back to 1997, 69.4% above 2019. (Source: OECD DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES, https://data-explorer.oecd.org/vis?df[ag]=OECD.ECO.MPD&df[id]=DSD_AN_HOUSE_PRICES%40DF_HOUSE_PRICES)
+- Greece's nights spent by foreign visitors were 131.1 million in 2025, the highest in data going back to 1995. (Source: Eurostat tour_occ_ninat, https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table)
+- Greece's share of people who dealt with public authorities online has been above the EU average since 2025: 70.2% against 57.6% in 2026. (Source: Eurostat isoc_ciegi_ac, https://ec.europa.eu/eurostat/databrowser/view/isoc_ciegi_ac/default/table)
+
+## Greece vs the EU: 50 indicators (latest values, Scorecard 2026-12-26)
+
+- Government debt: 145.4 % of GDP (2025); EU 81.5, rank 27 of 27 (lowest = 1). Source: Eurostat gov_10dd_edpt1 https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table
+- Government budget balance: 2.0 % of GDP (2025); EU -3.1, rank 3 of 27 (highest = 1). Source: Eurostat gov_10dd_edpt1 https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table
+- Interest paid on government debt: 3.1 % of GDP (2025); EU 1.9, rank 25 of 27 (lowest = 1). Source: Eurostat gov_10a_main https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table
+- 10-year government bond yield: 4.19 % (November 2026); EU 4.2, rank 18 of 27 (lowest = 1). Source: Eurostat irt_lt_mcby_m https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table
+- 10-year spread over Germany: 0.9 percentage points (November 2026); EU 0.91. Source: derived irt_lt_mcby_m https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table
+- 10-year spread over Italy: -0.31 percentage points (November 2026). Source: derived irt_lt_mcby_m https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table
+- Real GDP growth: 2.1 % (2025); EU 1.4, rank 12 of 27 (highest = 1). Source: Eurostat nama_10_gdp https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table
+- Real GDP (volume index): 121.99 index, 2020 = 100 (2025); EU 113.86. Source: Eurostat nama_10_gdp https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table
+- GDP per person in purchasing power: 69.6 EU = 100 (2025); EU 100.0, rank 26 of 27 (highest = 1). Source: Eurostat nama_10_pc https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table
+- Consumption per person in purchasing power: 81.0 EU = 100 (2024); EU 100.0, rank 21 of 27 (highest = 1). Source: Eurostat prc_ppp_ind https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table
+- Investment (gross fixed capital formation): 18.0 % of GDP (2025); EU 21.5, rank 25 of 27 (highest = 1). Source: Eurostat nama_10_gdp https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table
+- Exports of goods and services: 39.3 % of GDP (2025); EU 49.6, rank 23 of 27 (highest = 1). Source: Eurostat nama_10_gdp https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table
+- Foreign direct investment, net inflows: 5.28 % of GDP (2025); EU 1.4, rank 4 of 27 (highest = 1). Source: World Bank BX.KLT.DINV.WD.GD.ZS https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS
+- Industrial production: 112.6 index, 2021 = 100 (2025); EU 100.4. Source: Eurostat sts_inpr_a https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_a/default/table
+- Unemployment rate: 7.7 % of labour force (October 2026); EU 6.2, rank 21 of 26 (lowest = 1). Source: Eurostat une_rt_m https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table
+- Youth unemployment rate: 14.7 % of under-25 labour force (October 2026); EU 15.9, rank 10 of 21 (lowest = 1). Source: Eurostat une_rt_m https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table
+- Employment rate, ages 20-64: 71.0 % of population (2025); EU 76.1, rank 25 of 27 (highest = 1). Source: Eurostat lfsi_emp_a https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table
+- Employment rate of women, ages 20-64: 62.3 % of population (2025); EU 71.3, rank 25 of 27 (highest = 1). Source: Eurostat lfsi_emp_a https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table
+- Long-term unemployment: 5.0 % of labour force (2025); EU 1.9, rank 27 of 27 (lowest = 1). Source: Eurostat une_ltu_a https://ec.europa.eu/eurostat/databrowser/view/une_ltu_a/default/table
+- Average full-time salary: 18772.0 EUR per year (2025); EU 41464.0, rank 25 of 26 (highest = 1). Source: Eurostat nama_10_fte https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table
+- Pay per employee in purchasing power: 27889.9 PPS per year (2025); EU 47679.2, rank 27 of 27 (highest = 1). Source: Eurostat nama_10_lp_ulc https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table
+- Real pay per employee: 23088.1 national currency, 2025 prices (2025); EU 47679.2. Source: derived nama_10_lp_ulc / prc_hicp_ainr https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table | https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_ainr/default/table
+- Statutory minimum wage: 1073.0 EUR per month (the second half of 2026); EU median 1080.5, rank 12 of 22 (highest = 1). Source: Eurostat earn_mw_cur https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table
+- Labour productivity per hour: 54.1 EU = 100 (2025); EU 100.0, rank 27 of 27 (highest = 1). Source: Eurostat nama_10_lp_ulc https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table
+- Real output per hour worked: 98.95 index, 2015 = 100 (2025); EU 107.39. Source: Eurostat nama_10_lp_ulc https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table
+- Inflation (HICP): 4.4 % (November 2026); EU 3.7. Source: Eurostat prc_hicp_minr https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table
+- Consumer price level (HICP): 100.0 index, 2025 = 100 (2025); EU 100.0. Source: Eurostat prc_hicp_ainr https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_ainr/default/table
+- House prices: 178.7 index, 2015 = 100 (2025); Euro area 154.49. Source: OECD DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES https://data-explorer.oecd.org/vis?df[ag]=OECD.ECO.MPD&df[id]=DSD_AN_HOUSE_PRICES%40DF_HOUSE_PRICES
+- House price growth: 4.79 % change on a year earlier (Q3 2026); Euro area 3.99. Source: derived DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES https://data-explorer.oecd.org/vis?df[ag]=OECD.ECO.MPD&df[id]=DSD_AN_HOUSE_PRICES%40DF_HOUSE_PRICES
+- Real house prices: 153.66 index, 2015 = 100 (2025); Euro area 120.73. Source: OECD DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES https://data-explorer.oecd.org/vis?df[ag]=OECD.ECO.MPD&df[id]=DSD_AN_HOUSE_PRICES%40DF_HOUSE_PRICES
+- House price-to-income ratio: 117.91 index, 2015 = 100 (2025); Euro area 108.1. Source: OECD DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES https://data-explorer.oecd.org/vis?df[ag]=OECD.ECO.MPD&df[id]=DSD_AN_HOUSE_PRICES%40DF_HOUSE_PRICES
+- Housing cost overburden: 26.4 % of population (2025); EU 7.6, rank 27 of 27 (lowest = 1). Source: Eurostat ilc_lvho07a https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table
+- Residential building permits: 127.3 index, 2021 = 100 (2025); EU 72.2. Source: Eurostat sts_cobp_a https://ec.europa.eu/eurostat/databrowser/view/sts_cobp_a/default/table
+- Construction output: 151.7 index, 2021 = 100 (2025); EU 105.4. Source: Eurostat sts_copr_a https://ec.europa.eu/eurostat/databrowser/view/sts_copr_a/default/table
+- Nights spent in tourist accommodation: 156347283.0 nights (2025); EU 3144708974.0, rank 5 of 27 (highest = 1). Source: Eurostat tour_occ_ninat https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table
+- Nights spent by foreign visitors: 131051335.0 nights (2025); EU 1538747693.0, rank 4 of 27 (highest = 1). Source: Eurostat tour_occ_ninat https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table
+- Travel receipts: 23626.8 EUR million (2025); EU 499687.5, rank 7 of 27 (highest = 1). Source: Eurostat bop_its6_det https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table
+- Travel receipts: 9.46 % of GDP (2025); EU 2.65. Source: derived bop_its6_det / nama_10_gdp https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table | https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table
+- Renewables share of energy: 23.67 % (2025); EU 26.6, rank 15 of 27 (highest = 1). Source: Eurostat nrg_ind_ren https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table
+- Renewables share of electricity: 54.64 % (2025); EU 49.93, rank 12 of 27 (highest = 1). Source: Eurostat nrg_ind_ren https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table
+- Energy import dependency: 76.89 % of gross available energy (2025); EU 56.71, rank 22 of 27 (lowest = 1). Source: Eurostat nrg_ind_id https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table
+- Online contact with public authorities: 70.19 % of individuals (2026); EU 57.58, rank 11 of 27 (highest = 1). Source: Eurostat isoc_ciegi_ac https://ec.europa.eu/eurostat/databrowser/view/isoc_ciegi_ac/default/table
+- At least basic digital skills: 52.5 % of individuals (2026); EU 62.26, rank 24 of 27 (highest = 1). Source: Eurostat isoc_sk_dskl_i21 https://ec.europa.eu/eurostat/databrowser/view/isoc_sk_dskl_i21/default/table
+- Research and development spending: 1.63 % of GDP (2025); EU 2.23, rank 13 of 27 (highest = 1). Source: Eurostat rd_e_gerdtot https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table
+- Non-performing loans: 2.69 % of gross loans (Q2 2026); EU median 1.86, rank 25 of 27 (lowest = 1). Source: ECB CBD2 https://data.ecb.europa.eu/data/datasets/CBD2
+- Current account balance: -5.5 % of GDP (2025); EU median 0.7, rank 24 of 27 (highest = 1). Source: Eurostat bop_gdp6_q https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table
+- Net international investment position: -138.4 % of GDP (2025); EU median -4.0, rank 27 of 27 (highest = 1). Source: Eurostat tipsii10 https://ec.europa.eu/eurostat/databrowser/view/tipsii10/default/table
+- Household income per person: 21524.0 PPS per person (2025); EU 31029.0, rank 25 of 26 (highest = 1). Source: Eurostat tec00113 https://ec.europa.eu/eurostat/databrowser/view/tec00113/default/table
+- At risk of poverty or social exclusion: 27.5 % of population (2025); EU 20.9, rank 26 of 27 (lowest = 1). Source: Eurostat ilc_peps01n https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table
+- Severe material and social deprivation: 14.9 % of population (2025); EU 6.3, rank 25 of 27 (lowest = 1). Source: Eurostat ilc_mdsd11 https://ec.europa.eu/eurostat/databrowser/view/ilc_mdsd11/default/table
+
+Full table: https://greece2040.com/scorecard/ · CSV/JSON: https://greece2040.com/data/
+
+## Topic pages and their headline numbers
+
+### Greek public debt and the budget (https://greece2040.com/pillars/public-finances.html, updated 2026-11-23)
+
+Greece's public debt fell from a peak of 209.4% of GDP in 2020 to 145.4% in 2025, and the budget swung from a deficit of 9.9% of GDP to a surplus of 2.0% (Eurostat, Oct 2026). Debt in euros barely changed: the ratio fell because nominal GDP grew by about half. The IMF projects 115.3% by 2030.
+
+- −64 pts: Debt down 64 points of GDP in five years (https://greece2040.com/pillars/public-finances.html#debt)
+- +3.5%: Why did the ratio fall when the debt itself did not? (https://greece2040.com/pillars/public-finances.html#euros)
+- +2.0%: From deficit to surplus (https://greece2040.com/pillars/public-finances.html#surplus)
+- 15.4%: How did Greek debt get so high? (https://greece2040.com/pillars/public-finances.html#crisis)
+- 53.5%: Three bailouts and the biggest haircut in history (https://greece2040.com/pillars/public-finances.html#bailouts)
+- 3.1%: Greek debt is cheap and long (https://greece2040.com/pillars/public-finances.html#structure)
+- −64.0 pts: The largest fall in debt in the euro area (https://greece2040.com/pillars/public-finances.html#compare)
+- 115.3%: Where is the debt ratio heading? (https://greece2040.com/pillars/public-finances.html#forecasts)
+
+### Greece is growing faster than the euro area (https://greece2040.com/pillars/growth.html, updated 2026-11-23)
+
+Greece's real GDP grew 2.1% in 2025 against 1.2% for the euro area (Eurostat), the fifth straight year of faster growth. Household spending, investment backed by EU recovery funds, and exports drove it.
+
+- 2.1% vs 1.2%: Growing faster than the euro area (https://greece2040.com/pillars/growth.html#growth)
+- +18.0%: Output has climbed 18% from its 2013 low (https://greece2040.com/pillars/growth.html#depression)
+- +20.5 pts: What has driven growth since 2021 (https://greece2040.com/pillars/growth.html#drivers)
+- 69.6%: GDP per head has risen to 69.6% of the EU average (https://greece2040.com/pillars/growth.html#income)
+- 18.0% of GDP: Investment has nearly closed the gap with the euro area (https://greece2040.com/pillars/growth.html#investment)
+- 39.3% of GDP: Exports have nearly doubled as a share of GDP since 2010 (https://greece2040.com/pillars/growth.html#exports)
+- +16.1%: Manufacturing output is up 16% since 2021 (https://greece2040.com/pillars/growth.html#industry)
+- 1.5% (EC, 2027): Forecasts: faster than the euro area to 2028 (https://greece2040.com/pillars/growth.html#outlook)
+
+### Foreign direct investment in Greece (https://greece2040.com/pillars/investment.html, updated 2026-11-23)
+
+Foreign companies and investors put a net €12.6bn into Greece in 2025, the most in the Bank of Greece's series since 2002 and 68.9% more than in 2024. A third went into electricity. Another €8.3bn arrived in January–September 2026 (provisional). 
+
+- €12.6bn: Foreign investment reached a record €12.6bn in 2025 (https://greece2040.com/pillars/investment.html#fdi-record)
+- 10% stake: What counts as foreign direct investment? (https://greece2040.com/pillars/investment.html#what-counts)
+- €8.3bn: €8.3bn already this year (https://greece2040.com/pillars/investment.html#fdi-2026)
+- €4.2bn: A third of 2025's money went into electricity (https://greece2040.com/pillars/investment.html#sectors)
+- €5.4bn UK: Where the money comes from depends on how you count (https://greece2040.com/pillars/investment.html#countries)
+- €3.2bn: The deals behind the numbers (https://greece2040.com/pillars/investment.html#deals)
+- 37.1% of GDP: Foreign capital has nearly tripled as a share of GDP since 2015 (https://greece2040.com/pillars/investment.html#stock)
+- €3.2bn closed: Gulf money: Masdar's €3.2bn deal for Terna Energy (https://greece2040.com/pillars/investment.html#gulf)
+- May 2027: What to watch (https://greece2040.com/pillars/investment.html#watch)
+
+### The Athens stock market and developed-market status (https://greece2040.com/pillars/stock-market.html, updated 2026-11-23)
+
+The Athens General Index closed at 2,552.70 on 20 Nov 2026, up 479% from its closing low of 440.88 on 11 Feb 2016. It rose 44% in 2025, a fifth positive year in a row, and listed companies were worth €147bn at end-2025. FTSE Russell, S&P Dow Jones Indices and STOXX moved Greece to developed-market status on 21 Sep 2026, and MSCI follows in May 2027.
+
+- +479%: Athens shares are up almost six times from their 2016 low (https://greece2040.com/pillars/stock-market.html#athex)
+- −92%: Why the market lost 92% between 2007 and 2016 (https://greece2040.com/pillars/stock-market.html#crash)
+- +44%: 2025 brought a 44% gain, the fifth positive year in a row (https://greece2040.com/pillars/stock-market.html#five-years-up)
+- 68.5% foreign-owned: What drove the recovery: bank profits, investment grade and foreign money (https://greece2040.com/pillars/stock-market.html#drivers)
+- €147bn: Listed companies were worth €147bn at end-2025, the most since June 2008 (https://greece2040.com/pillars/stock-market.html#market-value)
+- 33.6%: Banks are a third of the market's value and two-thirds of its trading (https://greece2040.com/pillars/stock-market.html#banks-weight)
+- 21 Sep 2026: Greece is a developed market again at three of the four big index providers (https://greece2040.com/pillars/stock-market.html#developed-market)
+- 74.25%: New listings are back, and Euronext now owns the exchange (https://greece2040.com/pillars/stock-market.html#listings)
+- 9.1x P/E: What to watch (https://greece2040.com/pillars/stock-market.html#risks)
+
+### Credit ratings, bond yields and the banks (https://greece2040.com/pillars/credit.html, updated 2026-11-23)
+
+Greece is rated BBB, investment grade, after more than a decade as junk. Scope and DBRS restored investment grade in 2023, S&P and Fitch followed that year and Moody's in March 2025. Markets moved first: the 10-year spread over Germany averaged 0.78 points in 2025, against 21 points in 2012 (Eurostat), and bad loans fell to 3.4% of bank loans in June 2026, from 46% in 2017.
+
+- BBB: Greece is investment grade again, at every major agency (https://greece2040.com/pillars/credit.html#ratings)
+- 13–15 years as junk: From A to default and back: the rating history since 2009 (https://greece2040.com/pillars/credit.html#rating-timeline)
+- 0.78 pts: Borrowing almost like Germany (https://greece2040.com/pillars/credit.html#bond-spread)
+- 29.24%: 29% in 2012: what the crisis did to Greek borrowing costs (https://greece2040.com/pillars/credit.html#yield-history)
+- 145.4% debt in 2025: What sets the spread now (https://greece2040.com/pillars/credit.html#spread-drivers)
+- 3.4%: Banks cleaned up: bad loans from 46% to 3.4% (https://greece2040.com/pillars/credit.html#bad-loans)
+- €4.7bn profit in 2025: The four big banks: from bailouts to dividends (https://greece2040.com/pillars/credit.html#banks)
+- Moody's outlook positive: What to watch (https://greece2040.com/pillars/credit.html#what-to-watch)
+
+### Jobs, unemployment and wages (https://greece2040.com/pillars/jobs.html, updated 2026-11-23)
+
+Greek unemployment fell from 27.8% in 2013 to 8.9% in 2025, and the monthly rate reached 7.4% in August 2026, the lowest since May 2008 (Eurostat). A record 71.0% of 20–64 year-olds are in work and the minimum wage is €920.
+
+- 27.8% → 8.9%: Unemployment is down by two thirds since 2013 (https://greece2040.com/pillars/jobs.html#unemployment)
+- 7.4%: August 2026 brought the lowest monthly rate since May 2008 (https://greece2040.com/pillars/jobs.html#lowest-since-2008)
+- 5.0%: Long-term unemployment is down from 17.5% to 5.0% (https://greece2040.com/pillars/jobs.html#long-term)
+- 71.0%: A record share of adults is in work (https://greece2040.com/pillars/jobs.html#employment-rate)
+- 42.9% → 62.3%: Women account for most of the gain in jobs (https://greece2040.com/pillars/jobs.html#women)
+- 19.1%: Youth unemployment has fallen from 59.2% to 19.1% (https://greece2040.com/pillars/jobs.html#youth)
+- €920: The minimum wage is €920, up from €586 after the 2012 cut (https://greece2040.com/pillars/jobs.html#minimum-wage)
+- 41,912: Job vacancies have more than tripled since 2019 (https://greece2040.com/pillars/jobs.html#shortages)
+- 54.1%: What to watch (https://greece2040.com/pillars/jobs.html#wages-productivity)
+
+### Brain drain and brain regain (https://greece2040.com/pillars/talent.html, updated 2026-11-23)
+
+In 2024, 51,993 Greek citizens settled in Greece and 32,141 left, a net gain of 19,852 and the second positive year in a row, according to ELSTAT estimates published by Eurostat. Departures have more than halved since the 2012 peak of 70,696.
+
+- 51,993 vs 32,141: More Greeks now arrive than leave (https://greece2040.com/pillars/talent.html#arrivals-vs-departures)
+- +19,852: The balance turned positive in 2023 (https://greece2040.com/pillars/talent.html#net-balance)
+- 49% highly educated: Who left, and where they went (https://greece2040.com/pillars/talent.html#who-left)
+- 60% hold a degree: Who is coming back, and why (https://greece2040.com/pillars/talent.html#why-return)
+- 50% income-tax cut: What the state offers returnees (https://greece2040.com/pillars/talent.html#incentives)
+- 19.1%: The push that drove people out has eased (https://greece2040.com/pillars/talent.html#push-factors)
+- 30.6% → 42.8%: Degrees: ahead of the EU for a decade (https://greece2040.com/pillars/talent.html#education)
+
+### Startups and the tech sector (https://greece2040.com/pillars/tech.html, updated 2026-11-23)
+
+Greek startups raised more than €732m in 2025, about six times the €120m of 2019, according to Found.ation. Microsoft, Google and Data4 are building data centres near Athens, and Greeks now use online public services more than the EU average (61% against 58% in 2025, Eurostat).
+
+- €732m (2025): Startup funding is six times its 2019 level (https://greece2040.com/pillars/tech.html#startup-funding)
+- $360m Instashop: The exits that showed it could be done (https://greece2040.com/pillars/tech.html#exits)
+- 137 companies (EquiFund): Public money built the venture market (https://greece2040.com/pillars/tech.html#funding-system)
+- early 2028 (Microsoft): Big tech is building in Greece (https://greece2040.com/pillars/tech.html#big-tech)
+- 61% vs 58%: Greeks now use online public services more than the EU average (https://greece2040.com/pillars/tech.html#digital-government)
+- 3.5%: The tech sector has grown since 2019 (https://greece2040.com/pillars/tech.html#ict-gap)
+- 44.1% vs 32.7%: AI and data centres: Greeks use generative AI more than the EU average (https://greece2040.com/pillars/tech.html#ai-data-centres)
+
+### Greece is almost out of lignite, and now exports electricity (https://greece2040.com/pillars/energy.html, updated 2026-11-23)
+
+Lignite made 54% of Greek electricity in 2010 and 4.7% in 2025 (Ember). The largest lignite plant, Agios Dimitrios, closed on 15 May 2026, and the last unit is due to stop burning lignite by end-2026. Wind and solar made 40.6% of generation in 2025, against 30.2% in the EU.
+
+- 4.7%: Lignite went from more than half of Greek power to under 5% in 15 years (https://greece2040.com/pillars/energy.html#lignite)
+- 40.6%: Sun and wind replaced lignite (https://greece2040.com/pillars/energy.html#mix)
+- 3.0 TWh: Greece now sells more electricity abroad than it buys (https://greece2040.com/pillars/energy.html#exports)
+- 1,000 MW: Cables to the islands, and bigger plans across the sea (https://greece2040.com/pillars/energy.html#interconnections)
+- 5.5 bcm: Greece has become a gas gateway for the Balkans and Ukraine (https://greece2040.com/pillars/energy.html#gas)
+- €3.2bn: Who is paying for it: Masdar, PPC and the grid operator (https://greece2040.com/pillars/energy.html#investors)
+- €103.9/MWh: Is Greek electricity expensive? (https://greece2040.com/pillars/energy.html#prices)
+- 13.5 GW: What to watch (https://greece2040.com/pillars/energy.html#watch)
+
+### Tourism (https://greece2040.com/pillars/tourism.html, updated 2026-11-23)
+
+Foreign visitors spent a record €23.6bn in Greece in 2025, more than double the 2010 figure, and 38m of them came, also a record, according to the Bank of Greece. Receipts rose another 9.7% in January–September 2026. 
+
+- €23.6bn: Tourism earns more every year (https://greece2040.com/pillars/tourism.html#receipts)
+- 38m: A record year for visitors (https://greece2040.com/pillars/tourism.html#visitors)
+- €96.6 per night: Visitors spend more per night (https://greece2040.com/pillars/tourism.html#spending)
+- 13.0% of GDP (direct): How big is tourism in the Greek economy? (https://greece2040.com/pillars/tourism.html#economy)
+- 57.5% of nights outside July–August: The season is longer than in 2010 (https://greece2040.com/pillars/tourism.html#season)
+- +18.9% Peloponnese nights since 2019: Beyond the islands: where the growth is fastest (https://greece2040.com/pillars/tourism.html#regions)
+- €1.55bn hotel investment: Hotels are investing more and international brands are arriving (https://greece2040.com/pillars/tourism.html#hotels)
+- €20 cruise fee: From more visitors to more value: what the state is doing (https://greece2040.com/pillars/tourism.html#policy)
+- Nov 2028 Kastelli airport: What to watch (https://greece2040.com/pillars/tourism.html#watch)
+
+### Infrastructure and big projects (https://greece2040.com/pillars/infrastructure.html, updated 2026-11-23)
+
+Greece opened the full 182 km E65 motorway on 23 Jul 2026 and now runs 18 Thessaloniki Metro stations, a project that cost over €3bn. At Ellinikon, €8bn of investment is planned over about 25 years (EBRD). The EU Recovery Fund, worth €35.95bn to Greece, paid for much of the build-out. 
+
+- 182 km: A motorway finished: the E65 is open end to end (https://greece2040.com/pillars/infrastructure.html#e65)
+- 18 stations: Thessaloniki goes underground (https://greece2040.com/pillars/infrastructure.html#thessaloniki-metro)
+- €8bn: A new district for Athens on the old airport (https://greece2040.com/pillars/infrastructure.html#ellinikon)
+- €35.95bn: The Recovery Fund paid for much of the build-out (https://greece2040.com/pillars/infrastructure.html#recovery-fund)
+- 17 projects: Every big project and its real status (https://greece2040.com/pillars/infrastructure.html#pipeline)
+- 1,000 MW: Data centres and cables: the newest layer (https://greece2040.com/pillars/infrastructure.html#digital)
+- 41,700 homes permitted (2024): Construction output has risen by about half since 2021 (https://greece2040.com/pillars/infrastructure.html#construction)
+- €1.275bn: Who pays: the Growthfund, concessions and PPPs (https://greece2040.com/pillars/infrastructure.html#funding)
+- 2028: What to watch (https://greece2040.com/pillars/infrastructure.html#watch)
+
+### Health and life expectancy (https://greece2040.com/pillars/health.html, updated 2026-11-23)
+
+Greeks now live longer than the average European: life expectancy at birth reached a record 81.9 years in 2024, against 81.5 for the EU (Eurostat). Avoidable deaths are below the EU rate. The health system is being modernised: free cancer and heart screening has reached more than 6 million people, the government says, every adult is enrolled with a personal doctor, and €1.5bn of EU recovery money is going into health.
+
+- 81.9 years: Greeks now live longer than the average European (https://greece2040.com/pillars/health.html#life-expectancy)
+- 221 per 100k: Fewer Greeks die of causes that could have been prevented or treated (https://greece2040.com/pillars/health.html#avoidable-deaths)
+- 12% adult obesity (EU 15%): The Mediterranean diet and Ikaria (https://greece2040.com/pillars/health.html#mediterranean-diet)
+- 6.6 doctors per 1,000: Greece has the most doctors per person in the EU (https://greece2040.com/pillars/health.html#doctors-and-nurses)
+- +26% per person (real, 2015–23): Public health spending per person has grown faster than the EU's (https://greece2040.com/pillars/health.html#spending)
+- €1.5bn: Screening, personal doctors, digital records and new hospitals (https://greece2040.com/pillars/health.html#reforms)
+- End-2027 SNF hospitals: What to watch (https://greece2040.com/pillars/health.html#watch)
+
+## Charts (111, each with PNG, CSV and embed code; catalogue https://greece2040.com/charts/charts.json)
+
+- [Bank lending to Greek businesses has grown faster than in the euro area every year since 2022](https://greece2040.com/charts/credit-credit.html): Loans to non-financial corporations, adjusted for sales and securitisation, % change on a year earlier · December of each year, 2012–2025, and September 2026 Data: ECB Data Portal, BSI dataset, series BSI.M.GR.N.A.A20T.A.I.U2.2240.Z01.A and BSI.M.U2.N.A.A20T.A.I.U2.2240.Z01.A.
+- [Almost half of Greek bank loans were bad in 2017; by 2025 it was 3%](https://greece2040.com/charts/credit-npl.html): Non-performing loans, % of gross loans · annual, 2008–2025 Data: IMF Financial Soundness Indicators via World Bank FB.AST.NPER.ZS.
+- [Greek and German 10-year yields since 2022](https://greece2040.com/charts/credit-recent.html): 10-year government bond yield, % · monthly averages, Jan 2022 – Oct 2026 Data: Eurostat irt_lt_mcby_m.
+- [The extra yield on Greek 10-year bonds over Germany's fell from 21 points to under 1](https://greece2040.com/charts/credit-spread.html): 10-year government bond yield minus Germany's, percentage points · annual averages, 2000–2025 Data: Eurostat irt_lt_mcby_a (EMU convergence criterion bond yields).
+- [Greek 10-year yields peaked at 29% in the month of the debt restructuring](https://greece2040.com/charts/credit-yield.html): 10-year government bond yield, % · monthly averages, Jan 2008 – Oct 2026 Data: Eurostat irt_lt_mcby_m.
+- [Solar capacity has taken off since 2020](https://greece2040.com/charts/energy-capacity.html): Installed capacity, gigawatts (GW) · 2010–2025 Data: Ember yearly electricity data.
+- [Lignite's share of Greek electricity has fallen from 54% to under 5%](https://greece2040.com/charts/energy-lignite.html): Coal (lignite) share of electricity generation, % · 2010–2025 Data: Ember yearly electricity data.
+- [Greek electricity mix: lignite out, wind, solar and gas in](https://greece2040.com/charts/energy-mix.html): Share of electricity generation by source, % · 2010–2025 Data: Ember yearly electricity data.
+- [From importer to exporter](https://greece2040.com/charts/energy-trade.html): Net electricity imports, terawatt-hours (TWh); below zero means net exports · 2010–2025 Data: Ember yearly electricity data, matching IPTO physical flows for 2025.
+- [Wholesale power prices, Greece and the EU](https://greece2040.com/charts/energy-wholesale.html): Average day-ahead wholesale price, euros per megawatt-hour (€/MWh) · 2015–2025 Data: Ember European wholesale electricity price data.
+- [Wind and solar: Greece pulled ahead of the EU](https://greece2040.com/charts/energy-ws-eu.html): Wind and solar share of electricity generation, % · 2010–2025 Data: Ember yearly electricity data.
+- [Consumers, investment and exports drove growth](https://greece2040.com/charts/growth-contrib.html): Contributions to real GDP growth, percentage points, summed over 2021–2025 Data: Eurostat, nama_10_gdp, unit "contribution to GDP growth" (CON_PPCH_PRE).
+- [Greece's exports have nearly doubled as a share of GDP since 2010](https://greece2040.com/charts/growth-exp.html): Exports of goods and services, % of GDP · 2000–2025 Data: Eurostat, nama_10_gdp, P6, current prices.
+- [Greek investment collapsed after 2008 and has climbed back towards the euro-area rate](https://greece2040.com/charts/growth-gfcf.html): Gross fixed capital formation, % of GDP · 2000–2025 Data: Eurostat, nama_10_gdp, P51G, current prices.
+- [Greece has outgrown the euro area in every year since 2021](https://greece2040.com/charts/growth-growth.html): Real GDP growth, % change on the previous year · 2017–2025 Data: Eurostat, nama_10_gdp.
+- [Greek output has climbed 18% from its 2013 low](https://greece2040.com/charts/growth-level.html): Real GDP, index 2008 = 100 · 2000–2025 Data: Eurostat, nama_10_gdp, chain-linked volumes (2020), our index.
+- [Greek output per hour, % of the EU average, 2000–2025](https://greece2040.com/charts/growth-lp.html): GDP per hour worked in purchasing power standards, EU27 = 100 · 2000–2025 Data: Eurostat, nama_10_lp_ulc, NLPR_HW.
+- [Greek factories have outgrown the euro area since 2021](https://greece2040.com/charts/growth-man.html): Manufacturing production volume, index 2021 = 100, calendar adjusted · 2010–2025 Data: Eurostat, sts_inpr_a.
+- [Greek growth is forecast to stay above the euro area](https://greece2040.com/charts/growth-outlook.html): Real GDP growth, % · actual 2022–2025, European Commission forecast 2026–2028 (dashed) Data: Eurostat nama_10_gdp (actual); European Commission Autumn 2026 forecast (2026–2028).
+- [Greek income per head is climbing back towards the EU average](https://greece2040.com/charts/growth-pps.html): GDP per head in purchasing power standards, EU27 = 100 · 2000–2025 Data: Eurostat, nama_10_pc.
+- [Avoidable deaths in Greece are back below pre-pandemic levels](https://greece2040.com/charts/health-avoid.html): Preventable plus treatable deaths under 75, per 100,000 people, age-standardised · 2011–2023 Data: Eurostat, hlth_cd_apr.
+- [Health spending has risen from its 2014 low of 7.9% of GDP](https://greece2040.com/charts/health-gdp.html): Current health expenditure, all payers, % of GDP · 2010–2024 Data: Eurostat, hlth_sha11_hf.
+- [Life expectancy in Greece has been above the EU average every year since 2005](https://greece2040.com/charts/health-le.html): Life expectancy at birth, years · 2005–2024 Data: Eurostat, demo_mlexpec.
+- [Greece has about 50% more doctors than the EU average](https://greece2040.com/charts/health-staff.html): Doctors and nurses per 1,000 people · 2023 or nearest year Data: OECD and European Observatory on Health Systems and Policies, Greece: Country Health Profile 2025, from OECD Data Explorer.
+- [Athens airport passed 34 million passengers in 2025](https://greece2040.com/charts/infrastructure-aia.html): Passengers per year, millions · 2015–2025 Data: Athens International Airport traffic statistics; 2025 per AIA via Greek Reporter.
+- [Greek public investment has risen above the euro-area level](https://greece2040.com/charts/infrastructure-govinv.html): General government gross fixed capital formation, % of GDP · 2005–2025 Data: Eurostat gov_10a_main.
+- [Construction output has risen by about half since 2021](https://greece2040.com/charts/infrastructure-output.html): Production in construction, index 2021=100, calendar adjusted · 2005–2025 Data: Eurostat sts_copr_a.
+- [New homes permitted: from near zero back to the 2010 level](https://greece2040.com/charts/infrastructure-permits.html): Dwellings in building permits issued, thousands · 2005–2025 Data: Eurostat sts_cobp_a, from ELSTAT.
+- [The UK sent the most money into Greece in 2025](https://greece2040.com/charts/investment-countries.html): Net FDI inflows into Greece by immediate investor country, € million · 2025 (provisional) Data: Bank of Greece, net FDI flows in Greece by geographical allocation.
+- [Net foreign direct investment into Greece reached €12.6bn in 2025](https://greece2040.com/charts/investment-flows.html): Net inflows of direct investment into Greece, € billion · 2015–2025 Data: Eurostat bop_fdi6_flow, data reported by the Bank of Greece.
+- [Electricity, real estate and finance led 2025's inflows](https://greece2040.com/charts/investment-sectors.html): Net FDI inflows into Greece by sector of the Greek company, € million · 2025 (provisional) Data: Bank of Greece, net FDI flows in Greece by industry.
+- [Foreign-owned capital has nearly tripled as a share of the economy since 2015](https://greece2040.com/charts/investment-stock.html): Inward FDI stock in Greece, % of GDP · 2013–2025 Data: Eurostat bop_fdi6_pos and nama_10_gdp; ratio calculated by Greece 2040.
+- [Takeovers made up 41% of 2025's foreign direct investment](https://greece2040.com/charts/investment-type.html): Composition of net FDI inflows into Greece, % of total · 2025 (provisional) Data: Bank of Greece, Foreign Direct Investment 2025 at a glance (Oct 2026).
+- [Switzerland, the UK and Germany are the largest ultimate owners](https://greece2040.com/charts/investment-ultimate.html): Inward FDI stock in Greece by ultimate investor country, € billion · end-2025 Data: Eurostat bop_fdi6_pos, ultimate counterpart.
+- [The employment rate has risen 18.5 points since 2013](https://greece2040.com/charts/jobs-employment.html): Employed people as % of the population aged 20–64 · 2009–2025 (axis starts at 50%) Data: Eurostat lfsi_emp_a; series break in 2021.
+- [Long-term unemployment has fallen by more than two thirds since 2014](https://greece2040.com/charts/jobs-ltu.html): Unemployed for 12 months or more, % of the labour force aged 15–74 · 2009–2025 Data: Eurostat une_ltu_a.
+- [The monthly unemployment rate is trending down](https://greece2040.com/charts/jobs-monthly.html): Unemployment rate, % of the labour force, seasonally adjusted, monthly · Jan 2025–Sep 2026 Data: Eurostat une_rt_m.
+- [The minimum wage, nominal and after inflation](https://greece2040.com/charts/jobs-mw-real.html): Minimum wage, € a month, average over each year: nominal, and in 2025 prices · 2012–2026 (2026 = January–October) Data: Greece 2040 calculation from the statutory rates and Eurostat HICP prc_hicp_minr.
+- [Seven rises since 2019 have taken the minimum wage from €586 to €920](https://greece2040.com/charts/jobs-mw-steps.html): Statutory minimum wage, € a month gross, paid 14 times a year, at each change · 2011–2026 Data: Eurostat earn_mw_cur converted to 14 payments; Ministerial Decision 8934/2026 for April 2026.
+- [The NEET rate has more than halved since 2013](https://greece2040.com/charts/jobs-neet.html): Young people aged 15–29 not in employment, education or training, % of the age group · 2008–2025 Data: Eurostat edat_lfse_20; series breaks in 2021 and 2024.
+- [Greek unemployment has fallen to within 2.5 points of the euro area](https://greece2040.com/charts/jobs-unemployment.html): Unemployment rate, % of the labour force aged 15–74, annual average · 2009–2025 Data: Eurostat une_rt_a, euro area of 21 countries.
+- [Greek women's employment has climbed fastest since 2019](https://greece2040.com/charts/jobs-women.html): Employment rate of women, % of women aged 20–64 · 2009–2025 (axis starts at 40%) Data: Eurostat lfsi_emp_a.
+- [Youth unemployment is now within four points of the EU](https://greece2040.com/charts/jobs-youth.html): Unemployment rate, % of the labour force aged 15–24, annual average · 2009–2025 Data: Eurostat une_rt_a.
+- [The budget balance went from −15.4% in 2009 to +2.0% in 2025](https://greece2040.com/charts/public-finances-balance.html): General government net lending (+) or net borrowing (−), % of GDP · 2008–2025 Data: Eurostat gov_10dd_edpt1, October 2026 EDP notification.
+- [Euro-area rescue loans are still the largest part of central government debt](https://greece2040.com/charts/public-finances-comp.html): Central government debt by instrument, € billion · 31 Oct 2026 Data: Ministry of Finance, 2027 Budget Explanatory Report, Table 4.4.
+- [Greek public debt rose to 209.4% of GDP in 2020 and has since fallen to 145.4%](https://greece2040.com/charts/public-finances-debt.html): General government gross debt, % of GDP · 2000–2025, annual Data: Eurostat gov_10dd_edpt1, October 2026 EDP notification.
+- [Growth and inflation did most of the work](https://greece2040.com/charts/public-finances-drivers.html): Contribution to the change in the debt ratio, percentage points of GDP, sum of 2021–2025 · negative = reduces debt Data: Greece 2040 calculation from Eurostat gov_10dd_edpt1 (debt, net lending, interest) and nama_10_gdp (nominal GDP, real growth).
+- [Debt in euros was flat after 2020 while the economy grew by half](https://greece2040.com/charts/public-finances-euros.html): General government gross debt and nominal GDP, € billion, current prices · 2007–2025 Data: Eurostat gov_10dd_edpt1 (debt) and nama_10_gdp.
+- [Forecasters see Greek debt falling towards 110–130% of GDP](https://greece2040.com/charts/public-finances-forecast.html): General government gross debt, % of GDP · actual 2022–2025, forecasts 2026–2031 (dashed) Data: Eurostat gov_10dd_edpt1 (actual); IMF World Economic Outlook, Oct 2026; European Commission Autumn 2026 forecast (17 Nov 2026); Greek Ministry of Finance, 2027 State Budget (20 Nov.
+- [Greece's interest bill has fallen to 3.1% of GDP from 7.7% in 2011](https://greece2040.com/charts/public-finances-interest.html): Interest payable by general government, % of GDP · 2008–2025 Data: Eurostat gov_10dd_edpt1 (D41, interest payable, accrual basis), October 2026 EDP notification.
+- [A primary surplus of 5.1% of GDP in 2025, after a 10.3% primary deficit in 2009](https://greece2040.com/charts/public-finances-primary.html): Primary balance and headline balance, % of GDP · 2000–2025 Data: Greece 2040 calculation from Eurostat gov_10dd_edpt1: primary balance = net lending (B9) plus interest payable (D41), divided by nominal GDP from nama_10_gdp.
+- [The market is worth a far larger slice of the economy than in 2011](https://greece2040.com/charts/stock-market-capgdp.html): Market value of domestic listed companies, % of GDP · 2001–2025 Data: World Bank, CM.MKT.LCAP.GD.ZS.
+- [Foreign investors now do most of the trading in Athens](https://greece2040.com/charts/stock-market-foreign.html): Foreign investors' share of cash-market trading value, % · 2021–April 2026 Data: Euronext Athens Market Profile, April 2026 (data to 30 Apr 2026).
+- [The Athens General Index, from the 2007 peak to the 2016 low and back](https://greece2040.com/charts/stock-market-index.html): Index points, year-end close · 2007–2025, plus the 11 Feb 2016 low and the 20 Nov 2026 close Data: Euronext Athens (year-end closes for 2007, 2020 and 2025; 2016 low from the ATHEX Daily Official List); other closes from daily data via Yahoo Finance GD.AT, cross-checked with Tra.
+- [Banks are by far the largest sector](https://greece2040.com/charts/stock-market-sectors.html): Share of total market capitalisation by sector, % · 30 Apr 2026 Data: Euronext Athens Market Profile, April 2026.
+- [The ten largest companies listed in Athens](https://greece2040.com/charts/stock-market-top.html): Market capitalisation, € billion · 30 Oct 2026 Data: Euronext Athens Monthly Statistics Bulletin, October 2026, main market. * Also listed in London.
+- [Five positive years after a decade of swings](https://greece2040.com/charts/stock-market-years.html): Annual change in the Athens General Index, % · 2011–2025 Data: year-end closes from Euronext Athens and Yahoo Finance GD.AT; 2025 change as published in the Euronext Athens Market Insights 2025.
+- [Greek citizens leaving and arriving each year](https://greece2040.com/charts/talent-flows.html): Greek citizens emigrating from and immigrating to Greece, persons per year · 2010–2024 Data: Eurostat migr_emi1ctz and migr_imm1ctz, citizenship: reporting country; ELSTAT estimates.
+- [Net migration of Greek citizens](https://greece2040.com/charts/talent-net.html): Greek citizens arriving minus Greek citizens leaving, persons per year · 2010–2024 Data: Eurostat migr_imm1ctz minus migr_emi1ctz, Greek citizens; computed by Greece 2040.
+- [Take-home pay, adjusted for prices](https://greece2040.com/charts/talent-pay.html): Annual net earnings, single person without children on the average wage, purchasing power standards · 2025 Data: Eurostat earn_nt_net (PPS, P1_NCH_AW100).
+- [Young adults with a degree](https://greece2040.com/charts/talent-tert.html): Tertiary attainment, age 25–34, % · 2005–2025 Data: Eurostat edat_lfse_03 (ISCED 5–8).
+- [Young adults with a degree, selected EU countries](https://greece2040.com/charts/talent-tert-eu.html): Tertiary attainment, age 25–34, %, selected EU countries · 2025 Data: Eurostat edat_lfse_03, 2025.
+- [The working-age population has been falling since 2010](https://greece2040.com/charts/talent-wa.html): Residents aged 20–64, millions, on 1 January · 2005–2025, with Eurostat's baseline projection to 2040 Data: Eurostat demo_pjangroup (recorded) and proj_23np (baseline projection, made in 2023).
+- [Youth unemployment has fallen by two-thirds since 2013](https://greece2040.com/charts/talent-youth.html): Unemployment rate, age 15–24, % of the labour force · 2009–2025 Data: Eurostat une_rt_a.
+- [AI use by people and by companies](https://greece2040.com/charts/tech-ai.html): People: % of individuals 16–74 using generative AI in the last 3 months · Companies: % of firms with 10+ staff using any AI · 2025 Data: Eurostat isoc_ai_iaiu and isoc_eb_ai.
+- [Share of people who interacted with public authorities online](https://greece2040.com/charts/tech-egov.html): % of individuals aged 16–74, last 12 months · 2022–2025 Data: Eurostat isoc_ciegi_ac, indicator I_IUGOV1.
+- [Online contact with public authorities, EU countries](https://greece2040.com/charts/tech-egov-rank.html): % of individuals aged 16–74 · 2025 Data: Eurostat isoc_ciegi_ac, I_IUGOV1.
+- [Money raised by Greek startups, by year](https://greece2040.com/charts/tech-funding.html): € million, reported minimums · 2019–2025 · debt financing included from 2021 Data: Found.ation, Startups in Greece 2023–24 (2019–2023), 2024–25 report and FWD Greece: Innovation Pulse 2025–26 as reported by Naftemporiki (2024, 2025).
+- [ICT sector's share of the economy](https://greece2040.com/charts/tech-gva.html): Information and communication (NACE J), % of total gross value added · 2010–2025 Data: Eurostat nama_10_a10; Greece 2024–25 provisional.
+- [ICT specialists as a share of all workers](https://greece2040.com/charts/tech-itspt.html): % of total employment · 2012–2025 Data: Eurostat isoc_sks_itspt; EU figures are Eurostat estimates; break in series in 2021.
+- [Visitors from abroad have risen two and a half times since 2010](https://greece2040.com/charts/tourism-arrivals.html): Inbound travellers (non-residents), excluding cruise passengers, millions · 2010–2025 Data: Bank of Greece, Number of inbound travellers by country of origin.
+- [Hotel investment reached a new high in 2025](https://greece2040.com/charts/tourism-hotelinv.html): Investment spending by Greek hotels, € billion · 2019–2025 Data: Hellenic Chamber of Hotels / ITEP, Annual Survey for the Hotel Sector 2025 (Aug 2026).
+- [Germany and the UK send the most visitors](https://greece2040.com/charts/tourism-markets.html): Inbound travellers by country of origin, excluding cruise, millions · 2025 Data: Bank of Greece, travel services December 2025 (24 Feb 2026).
+- [Tourism matters more to Greece than to Spain or Italy](https://greece2040.com/charts/tourism-peers.html): Travel receipts as a share of GDP, % · 2025 Data: Eurostat bop_its6_det (travel, credit) and nama_10_gdp; our calculation.
+- [Travel receipts have more than doubled since 2010, despite the pandemic collapse](https://greece2040.com/charts/tourism-receipts.html): Travel receipts from non-residents, € billion, current prices · 2010–2025 Data: Bank of Greece, via Eurostat bop_its6_det. 2025 provisional.
+- [Mainland regions are growing faster than the big islands](https://greece2040.com/charts/tourism-regions.html): Change in nights spent in tourist accommodation, all guests, % · 2019 to 2025 Data: Eurostat tour_occ_nin2.
+- [Bigger summers and wider shoulders](https://greece2040.com/charts/tourism-season.html): Nights spent by non-residents in tourist accommodation, millions per month · 2010 and 2025 Data: Eurostat tour_occ_nim.
+- [Who Bought Greece: week to 26 Dec 2026](https://greece2040.com/charts/who-bought-greece-2026-12-26.html): This week: 7 deals, 5 private investment projects and approvals, 10 public contracts, PPPs and concessions; 16 state a value, together €7.17bn. Data: Diavgeia, TED, Enterprise Greece, Growthfund, Greece 2.0 and news reports.
+- [Firms using artificial intelligence: the 2030 target and the latest figure](https://greece2040.com/charts/plans-ai-2030.html): 2025: 8.9%, against 15.7% on a straight line from 2.6% in 2021 to 32.0% by 2030. Data: Eurostat (isoc_eb_ai).
+- [Firms using sophisticated or intermediate cloud services: the 2030 target and the latest figure](https://greece2040.com/charts/plans-cloud-2030.html): 2025: 21.2%, against 33.3% on a straight line from 15.2% in 2021 to 56.0% by 2030. Data: Eurostat (isoc_cicce_use).
+- [Government debt: the 2028 target and the latest figure](https://greece2040.com/charts/plans-debt-path-2028.html): 2025: 145.4% of GDP, against 149.1% of GDP in the plan's own path for 2025 (133.4% of GDP by 2028). Data: Eurostat (gov_10dd_edpt1).
+- [Adults with at least basic digital skills: the 2030 target and the latest figure](https://greece2040.com/charts/plans-digital-skills-2030.html): 2026: 52.5%, against 62.2% on a straight line from 52.5% in 2021 to 70.0% by 2030. Data: Eurostat (isoc_sk_dskl_i21).
+- [Foreign direct investment inflows: the 2030 target and the latest figure](https://greece2040.com/charts/plans-fdi-inflows-2030.html): Latest data are for 2024, the plan's baseline year or earlier. Data: Eurostat (bop_fdi6_flow).
+- [Final energy consumption: the 2030 target and the latest figure](https://greece2040.com/charts/plans-final-energy-2030.html): 2025: 16.7 Mtoe, against 15.9 Mtoe on a straight line from 16.3 Mtoe in 2022 to 15.2 Mtoe by 2030. Data: Eurostat (sdg_07_11).
+- [Net greenhouse gas emissions vs 1990: the 2030 target and the latest figure](https://greece2040.com/charts/plans-ghg-2030.html): 2025: −35.3% vs 1990, against −38.6% vs 1990 on a straight line from −28.7% vs 1990 in 2022 to −55.0% vs 1990 by 2030. Data: Eurostat (sdg_13_10).
+- [Goods exports: the 2030 target and the latest figure](https://greece2040.com/charts/plans-goods-exports-2030.html): 2025: €48.7bn, against €53.3bn on a straight line from €50.0bn in 2024 to €70.0bn by 2030. Data: Eurostat (ext_lt_intratrd).
+- [ICT specialists in employment: the 2030 target and the latest figure](https://greece2040.com/charts/plans-ict-specialists-2030.html): 2025: 110.4k, against 131.9k on a straight line from 93.4k in 2021 to 180.0k by 2030. Data: Eurostat (isoc_sks_itspt).
+- [Energy import dependency: the 2030 target and the latest figure](https://greece2040.com/charts/plans-import-dependency-2030.html): 2025: 76.9%, against 73.9% on a straight line from 78.6% in 2022 to 66.0% by 2030. Data: Eurostat (nrg_ind_id).
+- [Lignite power generation: the 2029 target and the latest figure](https://greece2040.com/charts/plans-lignite-exit.html): 2025: 2.7 TWh, against 3.3 TWh on a straight line from 5.8 TWh in 2022 to 0.0 TWh by 2029. Data: Eurostat (nrg_bal_peh).
+- [Statutory minimum wage: the 2028 target and the latest figure](https://greece2040.com/charts/plans-minimum-wage-2028.html): Latest data are for 2026, the plan's baseline year or earlier. Data: Eurostat (earn_mw_cur).
+- [Installed offshore wind capacity: the 2030 target and the latest figure](https://greece2040.com/charts/plans-offshore-wind-2030.html): 2024: 0.0 GW, against 0.0 GW in the plan's own path for 2024 (1.9 GW by 2030). Data: Eurostat (nrg_inf_epcrw).
+- [Installed onshore wind capacity: the 2030 target and the latest figure](https://greece2040.com/charts/plans-onshore-wind-2030.html): 2024: 5.4 GW, against 6.2 GW in the plan's own path for 2024 (8.9 GW by 2030). Data: Eurostat (nrg_inf_epcrw).
+- [Primary budget balance: the 2028 target and the latest figure](https://greece2040.com/charts/plans-primary-balance-path-2028.html): 2025: 5.1% of GDP, against 2.5% of GDP in the plan's own path for 2025 (2.4% of GDP by 2028). Data: Eurostat (gov_10dd_edpt1).
+- [Renewables share of electricity: the 2030 target and the latest figure](https://greece2040.com/charts/plans-res-electricity-2030.html): 2025: 54.6%, against 58.6% in the plan's own path for 2025 (75.7% by 2030). Data: Eurostat (nrg_ind_ren).
+- [Renewables share of heating and cooling: the 2030 target and the latest figure](https://greece2040.com/charts/plans-res-heating-2030.html): 2025: 26.7%, against 39.8% in the plan's own path for 2025 (52.6% by 2030). Data: Eurostat (nrg_ind_ren).
+- [Renewables share of energy: the 2030 target and the latest figure](https://greece2040.com/charts/plans-res-share-2030.html): 2025: 23.7%, against 30.9% in the plan's own path for 2025 (43.0% by 2030). Data: Eurostat (nrg_ind_ren).
+- [Renewables share of transport energy: the 2030 target and the latest figure](https://greece2040.com/charts/plans-res-transport-2030.html): 2025: 0.2%, against 4.4% in the plan's own path for 2025 (13.4% by 2030). Data: Eurostat (nrg_ind_ren).
+- [Small and medium firms with basic digital intensity: the 2030 target and the latest figure](https://greece2040.com/charts/plans-sme-digital-2030.html): 2025: 56.0%, against 56.4% on a straight line from 37.6% in 2021 to 80.0% by 2030. Data: Eurostat (isoc_e_dii).
+- [Installed solar PV capacity: the 2030 target and the latest figure](https://greece2040.com/charts/plans-solar-capacity-2030.html): 2024: 8.8 GW, against 7.5 GW in the plan's own path for 2024 (13.5 GW by 2030). Data: Eurostat (nrg_inf_epcrw).
+- [Greece's 10-year bond yield is now below France's for the first time](https://greece2040.com/charts/scorecard-bond-yield-trend.html): Greece's 10-year government bond yield has been below France's since June 2026: 4.19% against 4.81% in November 2026; it first moved below in August 2025, the first time in data going back to September 1992. Data: Eurostat (irt_lt_mcby_m).
+- [Greece's construction output: the EU's largest fall since 2010](https://greece2040.com/charts/scorecard-construction-output-change.html): Greece's construction output fell by 56.2% between 2010 and 2025, the largest fall among 26 EU countries (EU: +7.9%). Data: Eurostat (sts_copr_a).
+- [Greece's employment rate rose more than any other EU country's since 2019](https://greece2040.com/charts/scorecard-employment-rate-change.html): Greece's employment rate (ages 20-64) rose from 60.8% in 2019 to 71.0% in 2025, the largest rise among 27 EU countries (EU: +3.4 percentage points). Data: Eurostat (lfsi_emp_a).
+- [Greece's investment rose more than any other EU country's since 2019](https://greece2040.com/charts/scorecard-gfcf-gdp-change.html): Greece's investment rose from 11.0% of GDP in 2019 to 18.0% of GDP in 2025, the largest rise among 27 EU countries (EU: -0.5 percentage points). Data: Eurostat (nama_10_gdp).
+- [Greece has the EU's highest government debt](https://greece2040.com/charts/scorecard-gov-debt-level.html): Greece's government debt was 145.4% of GDP in 2025, the highest of 27 EU countries (EU: 81.5% of GDP). Data: Eurostat (gov_10dd_edpt1).
+- [The EU's biggest fall in housing cost overburden since 2019](https://greece2040.com/charts/scorecard-housing-overburden-change.html): Greece's share of people spending over 40% of disposable income on housing fell from 36.2% in 2019 to 26.4% in 2025, the largest fall among 27 EU countries (EU: -1.8 percentage points). Data: Eurostat (ilc_lvho07a).
+- [Greece has the EU's highest housing cost overburden](https://greece2040.com/charts/scorecard-housing-overburden-level.html): Greece's share of people spending over 40% of disposable income on housing was 26.4% in 2025, the highest of 27 EU countries (EU: 7.6%). Data: Eurostat (ilc_lvho07a).
+- [The EU's biggest fall in bad-loan ratio since Q2 2019](https://greece2040.com/charts/scorecard-npl-ratio-change.html): Greece's non-performing loan ratio fell from 39.6% in Q2 2019 to 2.7% in Q2 2026, the largest fall among 27 EU countries. Data: ECB (CBD2).
+- [Greece's productivity: the EU's largest fall since 2010](https://greece2040.com/charts/scorecard-productivity-pps-change.html): Greece's output per hour worked fell from 71.9% of the EU average in 2010 to 54.1% of the EU average in 2025, the largest fall among 27 EU countries. Data: Eurostat (nama_10_lp_ulc).
+- [Greece's real pay: the EU's largest fall since 2010](https://greece2040.com/charts/scorecard-real-comp-change.html): Greece's real pay per employee fell by 27.7% between 2010 and 2025, the largest fall among 27 EU countries (EU: +4.9%). Data: Eurostat, Greece 2040 calculation.
+- [Greece's real GDP: the EU's largest fall since 2007](https://greece2040.com/charts/scorecard-real-gdp-change.html): Greece's real GDP fell by 13.8% between 2007 and 2025, the largest fall among 27 EU countries (EU: +21.6%). Data: Eurostat (nama_10_gdp).
+- [The EU's biggest fall in unemployment since October 2019](https://greece2040.com/charts/scorecard-unemployment-change.html): Greece's unemployment rate fell from 17.4% in October 2019 to 7.7% in October 2026, the largest fall among 26 EU countries (EU: -0.5 percentage points). Data: Eurostat (une_rt_m).
+
+## Made-for-you data pages (75)
+
+- [Attica in numbers](https://greece2040.com/for/region-attica/)
+- [Central Greece in numbers](https://greece2040.com/for/region-central-greece/)
+- [Central Macedonia in numbers](https://greece2040.com/for/region-central-macedonia/)
+- [Crete in numbers](https://greece2040.com/for/region-crete/)
+- [Eastern Macedonia and Thrace in numbers](https://greece2040.com/for/region-eastern-macedonia-thrace/)
+- [Epirus in numbers](https://greece2040.com/for/region-epirus/)
+- [Ionian Islands in numbers](https://greece2040.com/for/region-ionian-islands/)
+- [North Aegean in numbers](https://greece2040.com/for/region-north-aegean/)
+- [Peloponnese in numbers](https://greece2040.com/for/region-peloponnese/)
+- [South Aegean in numbers](https://greece2040.com/for/region-south-aegean/)
+- [Thessaly in numbers](https://greece2040.com/for/region-thessaly/)
+- [Western Greece in numbers](https://greece2040.com/for/region-western-greece/)
+- [Western Macedonia in numbers](https://greece2040.com/for/region-western-macedonia/)
+- [Greece and Canada](https://greece2040.com/for/country-ca/)
+- [Greece and Switzerland](https://greece2040.com/for/country-ch/)
+- [Greece and China](https://greece2040.com/for/country-cn/)
+- [Greece and Germany](https://greece2040.com/for/country-de/)
+- [Greece and France](https://greece2040.com/for/country-fr/)
+- [Greece and the United Kingdom](https://greece2040.com/for/country-gb/)
+- [Greece and Japan](https://greece2040.com/for/country-jp/)
+- [Greece and Luxembourg](https://greece2040.com/for/country-lu/)
+- [Greece and the Netherlands](https://greece2040.com/for/country-nl/)
+- [Greece and Singapore](https://greece2040.com/for/country-sg/)
+- [Greece and the United States](https://greece2040.com/for/country-us/)
+- [Greece and the United Arab Emirates](https://greece2040.com/for/country-ae/)
+- [Greece and Austria](https://greece2040.com/for/country-at/)
+- [Greece and Australia](https://greece2040.com/for/country-au/)
+- [Greece and Belgium](https://greece2040.com/for/country-be/)
+- [Greece and Cyprus](https://greece2040.com/for/country-cy/)
+- [Greece and Czechia](https://greece2040.com/for/country-cz/)
+- [Greece and Denmark](https://greece2040.com/for/country-dk/)
+- [Greece and Spain](https://greece2040.com/for/country-es/)
+- [Greece and Finland](https://greece2040.com/for/country-fi/)
+- [Greece and Ireland](https://greece2040.com/for/country-ie/)
+- [Greece and Italy](https://greece2040.com/for/country-it/)
+- [Greece and South Korea](https://greece2040.com/for/country-kr/)
+- [Greece and Lithuania](https://greece2040.com/for/country-lt/)
+- [Greece and Norway](https://greece2040.com/for/country-no/)
+- [Greece and Saudi Arabia](https://greece2040.com/for/country-sa/)
+- [Greece and Sweden](https://greece2040.com/for/country-se/)
+- [Greece and Albania](https://greece2040.com/for/country-al/)
+- [Greece and Bulgaria](https://greece2040.com/for/country-bg/)
+- [Greece and Estonia](https://greece2040.com/for/country-ee/)
+- [Greece and Egypt](https://greece2040.com/for/country-eg/)
+- [Greece and Croatia](https://greece2040.com/for/country-hr/)
+- [Greece and Hungary](https://greece2040.com/for/country-hu/)
+- [Greece and Israel](https://greece2040.com/for/country-il/)
+- [Greece and India](https://greece2040.com/for/country-in/)
+- [Greece and Kuwait](https://greece2040.com/for/country-kw/)
+- [Greece and Latvia](https://greece2040.com/for/country-lv/)
+- [Greece and North Macedonia](https://greece2040.com/for/country-mk/)
+- [Greece and Malta](https://greece2040.com/for/country-mt/)
+- [Greece and Poland](https://greece2040.com/for/country-pl/)
+- [Greece and Portugal](https://greece2040.com/for/country-pt/)
+- [Greece and Qatar](https://greece2040.com/for/country-qa/)
+- [Greece and Romania](https://greece2040.com/for/country-ro/)
+- [Greece and Serbia](https://greece2040.com/for/country-rs/)
+- [Greece and Slovenia](https://greece2040.com/for/country-si/)
+- [Greece and Slovakia](https://greece2040.com/for/country-sk/)
+- [Greece and Türkiye](https://greece2040.com/for/country-tr/)
+- [Agrifood in Greece, in numbers](https://greece2040.com/for/sector-agrifood/)
+- [Banking in Greece, in numbers](https://greece2040.com/for/sector-banking/)
+- [Construction and real estate in Greece, in numbers](https://greece2040.com/for/sector-construction-real-estate/)
+- [Energy in Greece, in numbers](https://greece2040.com/for/sector-energy/)
+- [EU funds in Greece, in numbers](https://greece2040.com/for/sector-eu-funds/)
+- [Exports in Greece, in numbers](https://greece2040.com/for/sector-exports/)
+- [Jobs in Greece, in numbers](https://greece2040.com/for/sector-jobs/)
+- [Logistics and ports in Greece, in numbers](https://greece2040.com/for/sector-logistics-ports/)
+- [Manufacturing in Greece, in numbers](https://greece2040.com/for/sector-manufacturing/)
+- [Shipping in Greece, in numbers](https://greece2040.com/for/sector-shipping/)
+- [Tech and startups in Greece, in numbers](https://greece2040.com/for/sector-tech-startups/)
+- [Tourism in Greece, in numbers](https://greece2040.com/for/sector-tourism/)
+- [Greece 2040 Investment 100 (2026)](https://greece2040.com/lists/investment-100/)
+- [Greece's 13 regions, ranked](https://greece2040.com/lists/regions-ranked/)
+- [Greece vs your country](https://greece2040.com/compare/)
+
+## Licence and corrections
+
+Our compilations, charts and text: CC BY 4.0. Underlying figures stay under their sources' terms. Corrections policy: https://greece2040.com/about.html#corrections. Greece 2040 takes no payment for coverage and is party-neutral.
