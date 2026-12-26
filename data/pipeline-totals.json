@@ -1,25 +1,25 @@
 {
  "licence": "Greece 2040 compilation, CC BY 4.0: free to use with credit to Greece 2040 (greece2040.com).",
  "source_terms": "Official records come from Diavgeia, TED, Enterprise Greece, Growthfund and Greece 2.0 and stay under those portals' own terms. News items are described in our own words with a link to the original report, which belongs to its publisher.",
- "generated": "2026-12-25T16:24:40Z",
+ "generated": "2026-12-26T04:00:43Z",
  "note": "Counts of merged projects and deals. Values are sums of the figures the sources state; items without a stated value count in 'items' but add nothing to the sum.",
  "all": {
-  "items": 1392,
+  "items": 1402,
   "with_value": 986,
   "stated_value_eur": 154632312612.21
  },
  "private": {
-  "items": 498,
+  "items": 508,
   "with_value": 131,
   "stated_value_eur": 65192695488.81,
   "by_sector": {
    "Energy": {
-    "items": 163,
+    "items": 167,
     "with_value": 17,
     "stated_value_eur": 23507125089.0
    },
    "Other": {
-    "items": 19,
+    "items": 20,
     "with_value": 7,
     "stated_value_eur": 10871297176.81
    },
@@ -34,7 +34,7 @@
     "stated_value_eur": 6593250000.0
    },
    "Ports & shipping": {
-    "items": 24,
+    "items": 25,
     "with_value": 9,
     "stated_value_eur": 5163170000.0
    },
@@ -59,7 +59,7 @@
     "stated_value_eur": 1293111702.68
    },
    "Retail & consumer": {
-    "items": 11,
+    "items": 14,
     "with_value": 3,
     "stated_value_eur": 985000000.0
    },
@@ -89,14 +89,14 @@
     "stated_value_eur": 140641269.0
    },
    "Logistics": {
-    "items": 4,
+    "items": 5,
     "with_value": 1,
     "stated_value_eur": 31000000.0
    }
   },
   "by_region": {
    "Not stated": {
-    "items": 104,
+    "items": 114,
     "with_value": 28,
     "stated_value_eur": 18877164520.18
    },
@@ -178,17 +178,17 @@
   },
   "by_origin": {
    "Origin not stated": {
-    "items": 464,
-    "with_value": 112,
-    "stated_value_eur": 41185665488.81
+    "items": 470,
+    "with_value": 111,
+    "stated_value_eur": 40372665488.81
    },
    "Greek": {
-    "items": 10,
-    "with_value": 7,
-    "stated_value_eur": 14227000000.0
+    "items": 13,
+    "with_value": 8,
+    "stated_value_eur": 15040000000.0
    },
    "Foreign": {
-    "items": 24,
+    "items": 25,
     "with_value": 12,
     "stated_value_eur": 9780030000.0
    }
@@ -200,7 +200,7 @@
     "stated_value_eur": 23457040000.0
    },
    "acquisition": {
-    "items": 42,
+    "items": 47,
     "with_value": 19,
     "stated_value_eur": 12992000000.0
    },
@@ -245,7 +245,7 @@
     "stated_value_eur": 1500000000.0
    },
    "joint venture": {
-    "items": 6,
+    "items": 10,
     "with_value": 2,
     "stated_value_eur": 1040000000.0
    },
@@ -255,7 +255,7 @@
     "stated_value_eur": 917628000.0
    },
    "stake purchase": {
-    "items": 14,
+    "items": 15,
     "with_value": 3,
     "stated_value_eur": 387000000.0
    },
@@ -287,7 +287,7 @@
     "stated_value_eur": 20588952639.010002
    },
    "announced": {
-    "items": 40,
+    "items": 43,
     "with_value": 21,
     "stated_value_eur": 19167840000.0
    },
@@ -297,12 +297,12 @@
     "stated_value_eur": 12260000000.0
    },
    "signed": {
-    "items": 28,
+    "items": 29,
     "with_value": 15,
     "stated_value_eur": 5372000000.0
    },
    "approved": {
-    "items": 240,
+    "items": 246,
     "with_value": 27,
     "stated_value_eur": 4722960541.799999
    },
@@ -589,20 +589,20 @@
   }
  },
  "deals": {
-  "items": 80,
+  "items": 90,
   "by_origin": {
    "not stated": {
-    "items": 65,
-    "with_value": 33,
-    "stated_value_eur": 16671959639.01
+    "items": 71,
+    "with_value": 32,
+    "stated_value_eur": 15858959639.01
    },
    "domestic": {
-    "items": 4,
-    "with_value": 2,
-    "stated_value_eur": 1120000000.0
+    "items": 7,
+    "with_value": 3,
+    "stated_value_eur": 1933000000.0
    },
    "foreign": {
-    "items": 11,
+    "items": 12,
     "with_value": 5,
     "stated_value_eur": 934500000.0
    }

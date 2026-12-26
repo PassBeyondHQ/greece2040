@@ -1,7 +1,7 @@
 {
  "licence": "Greece 2040 compilation, CC BY 4.0: free to use with credit to Greece 2040 (greece2040.com).",
  "source_terms": "The figures are official statistics re-used under their sources' own terms: Eurostat and the ECB allow re-use with the source acknowledged; OECD and World Bank data are published under CC BY 4.0.",
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "about": "Greece 2040 Scorecard findings. Ranked by newsworthiness score (type of milestone x indicator weight x data freshness, with a penalty for repeating an indicator). Every number comes from data/tidy.csv.",
  "findings": [
   {
