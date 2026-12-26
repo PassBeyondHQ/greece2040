@@ -9,6 +9,7 @@
 <meta property="og:description" content="Free and independent economic and investment intelligence on Greece: 50 EU indicators, deals and public contracts, government targets, regions and open data…">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://greece2040.com/">
+<meta property="og:locale" content="en_GB">
 <meta name="theme-color" content="#0C1722">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230D5EAF'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='900' font-size='30' text-anchor='middle' fill='%23fff'%3EGR%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,8 +26,8 @@
 </head>
 <body>
 <style>
-/* Layout: full-bleed video statement, then the page cools down into data —
-   each band gives a little more detail than the last (statement → rehook → then/now → charts → long reads → daily feed → sign-up). */
+/* Layout: full-bleed video with the statement, then the page cools down into data;
+   each band gives a little more detail than the last (statement → evidence → then/now → charts → long reads → daily feed → sign-up). */
 :root {
   --bg: #F4F6F8;          /* marble, cool */
   --surface: #FFFFFF;
@@ -78,17 +79,16 @@ section { padding-block: clamp(64px, 9vw, 120px); }
 .menu-btn i::before, .menu-btn i::after { content: ""; position: absolute; left: 0; }
 .menu-btn i::before { top: -5px; } .menu-btn i::after { top: 5px; }
 .hero-body { position: relative; z-index: 2; margin-top: auto; padding-bottom: clamp(48px, 9vh, 96px); }
-.statements { position: relative; display: grid; }
-.statement { grid-area: 1 / 1; font-family: var(--f-display); font-weight: 900; font-stretch: 118%; text-transform: uppercase; font-size: clamp(42px, 7.6vw, 108px); line-height: .92; letter-spacing: -.015em; max-width: 13ch; text-wrap: balance; margin: 0; transition: opacity .6s ease, transform .6s ease; }
-.statement[aria-hidden="true"] { opacity: 0; transform: translateY(14px); }
-.hero-sub { margin: 26px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; font-size: 16px; }
-.hero-sub .year { font-family: var(--f-mono); font-size: 13px; letter-spacing: .14em; }
-.progress { display: flex; gap: 6px; }
-.progress i { width: 28px; height: 3px; background: rgba(255,255,255,.3); border-radius: 2px; overflow: hidden; position: relative; }
-.progress i.on::after { content: ""; position: absolute; inset: 0; background: #fff; transform-origin: left; animation: fill var(--slide, 6.7s) linear forwards; }
-@keyframes fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-.scroll-cue { color: #fff; font-size: 14px; text-decoration: none; display: inline-flex; gap: 8px; align-items: center; opacity: .9; }
-.scroll-cue::after { content: "↓"; font-size: 18px; }
+.hero .eyebrow { color: rgba(255,255,255,.82); letter-spacing: .14em; }
+.hero h1 { font-family: var(--f-display); font-weight: 850; font-stretch: 112%; font-size: clamp(40px, 6.2vw, 86px); line-height: 1; letter-spacing: -.015em; max-width: 15ch; text-wrap: balance; margin: 16px 0 0; }
+.hero .lede { color: rgba(255,255,255,.92); font-size: clamp(18px, 1.9vw, 23px); line-height: 1.4; max-width: 40ch; margin: 22px 0 0; text-wrap: pretty; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; font: 600 16px var(--f-body); padding: 14px 22px; border-radius: 6px; text-decoration: none; }
+.btn-pri { background: #FFFFFF; color: #05090D; }
+.btn-pri:hover { background: #E3ECF6; }
+.btn-sec { color: #FFFFFF; border: 1px solid rgba(255,255,255,.6); background: rgba(5,9,13,.28); }
+.btn-sec:hover { border-color: #FFFFFF; background: rgba(5,9,13,.5); }
+@media (max-width: 480px) { .hero-cta .btn { flex: 1 1 100%; } }
 
 /* ---------- Rehook ---------- */
 .rehook { background: var(--ink); color: var(--bg); padding-block: clamp(56px, 8vw, 96px); }
@@ -177,13 +177,10 @@ footer .row { display: flex; justify-content: space-between; gap: 20px; flex-wra
   .era-cell { padding: 18px 14px 14px 0 !important; border-right: 0; border-bottom: 1px solid var(--rule); }
   .era-cell:nth-child(odd) { border-right: 1px solid var(--rule); }
   .era-cell:nth-child(even) { padding-left: 14px !important; }
+  .era-cell .v { font-size: clamp(19px, 5.3vw, 34px); }
   .charts { grid-template-columns: minmax(0, 1fr); }
   .feed li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .hero::after { background: linear-gradient(0deg, rgba(4,8,12,.85) 0%, rgba(4,8,12,.35) 60%, rgba(4,8,12,.2) 100%); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .statement { transition: none; }
-  .progress i.on::after { animation: none; transform: none; }
 }
 </style>
 
@@ -218,7 +215,7 @@ a.era-cell:hover .v { color: var(--accent); }
 @media (max-width: 680px) { .dash { grid-template-columns: minmax(0, 1fr); } .dash .chart.wide { grid-column: auto; } }
 </style>
 
-<!-- ============ HERO ============ -->
+<!-- ============ HERO: the statement (docs/CHARTER.md section 9) ============ -->
 <header class="hero" id="top">
   <video id="heroVideo" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
   <div class="wrap topbar">
@@ -227,24 +224,18 @@ a.era-cell:hover .v { color: var(--accent); }
     <nav class="nav" id="site-nav" aria-label="Sections" onclick="if(event.target.closest('a')){this.parentNode.classList.remove('menu-open');this.previousElementSibling.setAttribute('aria-expanded','false')}"><details class="nv-g" data-nv="economy"><summary>Economy</summary><div class="nv-m"><a href="scorecard/">Scorecard: Greece vs the EU</a><a href="method/index/">Greece 2040 Index</a><a href="compare/">Compare countries</a><a href="answers/">Answers</a><a href="hub.html">Topics and long reads</a></div></details><details class="nv-g" data-nv="investment"><summary>Investment</summary><div class="nv-m"><a href="pipeline/">Investment pipeline</a><a href="lists/investment-100/">Investment 100</a><a href="radar/">Procurement radar</a><a href="for/#sectors">Sector packs</a><a href="pipeline/weekly/">Who Bought Greece weekly</a></div></details><details class="nv-g" data-nv="progress"><summary>Progress</summary><div class="nv-m"><a href="plans/">Plans tracker</a><a href="plan-tracker/fdi/">FDI target tracker</a><a href="releases/">Release calendar</a><a href="radar/delivery/">Public delivery dashboard</a></div></details><details class="nv-g" data-nv="data"><summary>Data</summary><div class="nv-m"><a href="charts/">Charts</a><a href="data/">Open data</a><a href="wire/">Data wire</a><a href="feeds/">Feeds</a><a href="local/">Regions</a><a href="for/#countries">Countries</a><a href="news/index.html">News</a></div></details><details class="nv-g" data-nv="about"><summary>About &amp; partners</summary><div class="nv-m"><a href="about.html">About</a><a href="media/">Media centre</a><a href="partners/">Partners</a><a href="subscribe/">Newsletter</a></div></details><span class="nv-u"><a class="nv-lang" href="el/" hreflang="el" lang="el" title="Ελληνικά">EL</a><form class="nv-s" action="hub.html" method="get" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search Greece 2040"></form><a class="nv-sub" href="subscribe/">Subscribe</a></span></nav>
   </div>
   <div class="wrap hero-body">
-    <div class="statements" id="statements" aria-live="polite">
-      <h1 class="statement">Greece is rising.</h1>
-      <p class="statement" aria-hidden="true">Athens. The next global capital.</p>
-      <p class="statement" aria-hidden="true">This is Greece's decade.</p>
-    </div>
-    <div class="hero-sub">
-      <span class="year">GREECE · 2026 → 2040</span>
-      <span class="progress" id="progress" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
-      <a class="scroll-cue" href="#rehook">See the numbers</a>
-    </div>
+    <div class="eyebrow">Greece · 2026 → 2040</div>
+    <h1>The Greece of 2040 is being built now.</h1>
+    <p class="lede">Together, Greece is becoming what it was always meant to be.</p>
+    <div class="hero-cta"><a class="btn btn-pri" href="#rehook">See the opportunity</a><a class="btn btn-sec" href="subscribe/">Get the weekly briefing</a></div>
   </div>
 </header>
 
-<!-- ============ REHOOK ============ -->
+<!-- ============ PROOF STRIP: live numbers (website/metrics.py) ============ -->
 <section class="rehook" id="rehook">
   <div class="wrap">
     <div class="eyebrow">The evidence</div>
-    <p class="big">Investment grade five years after the last bailout ended.</p>
+    <p class="big">Investment grade, a developed market and record foreign investment.</p>
     <div class="stats">
       <a class="stat" href="pillars/public-finances.html#debt"><span class="n">−64 pts</span><span class="l">fall in public debt as a share of GDP since 2020</span><span class="src">Eurostat, 2025 data</span><span class="go">The detail →</span></a>
       <a class="stat" href="pillars/investment.html#fdi-record"><span class="n">€12.6bn</span><span class="l">net foreign direct investment in 2025 (provisional), a record</span><span class="src">Bank of Greece</span><span class="go">The detail →</span></a>
@@ -270,7 +261,7 @@ a.era-cell:hover .v { color: var(--accent); }
       <a class="era-cell" href="pillars/stock-market.html#developed-market"><div class="k">Stock market status</div><div class="v" data-k="market"></div><div class="note" data-n="market"></div><span class="go">The detail →</span></a>
     </div>
     <p class="era-caption" id="eraCaption"></p>
-    <p class="era-caption" style="font-size:14px;color:var(--muted)">Sources: Eurostat (debt, unemployment), rating agencies via Reuters and Bloomberg, FTSE Russell, S&amp;P DJI, STOXX and MSCI. 2026 shows the latest figures, the same data as the Scorecard: debt for 2025, unemployment for October 2026.</p>
+    <p class="era-caption" style="font-size:14px;color:var(--muted)">Sources: Eurostat (debt, unemployment), rating agencies via Reuters and Bloomberg, FTSE Russell, S&amp;P DJI, STOXX and MSCI. <span data-metric-note="era">2026 shows the latest figures, the same data as the Scorecard: debt for 2025, unemployment for October 2026.</span></p>
   </div>
 </section>
 
@@ -281,7 +272,6 @@ a.era-cell:hover .v { color: var(--accent); }
     <h2>A country rebuilding, sector by sector.</h2>
     <div class="chips" id="dashChips" role="group" aria-label="Filter the charts"></div>
     <div class="dash" id="dash">
-
       <figure data-href="pillars/public-finances.html#debt" class="chart" data-cat="Economy" id="debtChart">
         <span class="cat">Economy</span>
         <h3>Debt down 64 points of GDP in five years</h3>
@@ -481,10 +471,9 @@ a.era-cell:hover .v { color: var(--accent); }
         <span class="cat">Health</span>
         <h3>Living longer than the EU</h3>
         <div class="kpi-n">81.9</div>
-        <p>years of life expectancy at birth in 2024, a record for Greece and above the EU's 81.5.</p>
+        <p>years of life expectancy at birth in 2024, a record for Greece and above the EU&#x27;s 81.5.</p>
         <div class="foot"><span>Eurostat demo_mlexpec</span></div>
       </figure>
-
 
     </div>
   </div>
@@ -516,7 +505,7 @@ a.era-cell:hover .v { color: var(--accent); }
   </div>
 </section>
 
-<!-- ============ SIGN-UP ============ -->
+<!-- ============ USE THE DATA + SIGN-UP ============ -->
 <!--BUILD:tools--><section class="g40-tools" id="use-the-data"><div class="wrap"><h2>Use the data</h2><div class="g40-tgrid"><a href="charts/"><b>Charts, free to reuse</b><span>Every chart on the site with PNG, CSV and embed code</span></a><a href="for/"><b>Data by region, country and sector</b><span>Ready-made pages for 13 regions, 47 partner countries and 12 sectors</span></a><a href="compare/"><b>Greece vs your country</b><span>15 official numbers, 60 countries</span></a><a href="lists/investment-100/"><b>Greece 2040 Investment 100</b><span>Private investments, deals and financings disclosed in 2026, in separate lists</span></a><a href="radar/"><b>Investment Radar</b><span>Public contracts from the request to the payment, by region and sector</span></a><a href="releases/"><b>Release calendar</b><span>The next official statistics on Greece, with dates and periods</span></a><a href="answers/"><b>Answers</b><span>Quick, sourced answers to common questions about Greece&#x27;s economy</span></a><a href="method/index/"><b>Greece 2040 Index</b><span>Ten official measures in one number, since 2008</span></a><a href="data/"><b>Open data</b><span>CSV and JSON downloads, CC BY 4.0</span></a></div></div></section><style>.g40-tools{padding:56px 0;border-top:1px solid var(--rule)}.g40-tools h2{font-family:var(--f-display);font-weight:800;font-size:clamp(26px,3vw,34px);margin:0 0 18px}.g40-tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.g40-tgrid a{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);text-decoration:none}.g40-tgrid a:hover{border-color:var(--accent)}.g40-tgrid b{font-weight:650}.g40-tgrid span{color:var(--ink-2);font-size:15px}</style><!--/BUILD:tools--><section class="signup" id="signup">
   <div class="wrap"><!--BUILD:signup-->
 <h2>Greece, in numbers, every week.</h2><p>The week’s biggest moves, one chart that explains them, and the long reads as they come out. Free.</p><form class="g40-signup" action="https://app.kit.com/forms/10384995/subscriptions" method="post" data-g40-form="home" novalidate><input type="email" name="email_address" placeholder="Your email" aria-label="Email" required autocomplete="email"><select name="fields[investor_type]" aria-label="You are" class="g40-role"><option value="" selected>You are… (optional)</option><option value="institutional">Investor or allocator</option><option value="journalist">Journalist</option><option value="operator">Business</option><option value="public">Public servant</option><option value="academic">Academic or researcher</option><option value="other">Other</option></select><button type="submit">Subscribe</button><input type="hidden" name="fields[source]" value="home:signup"><input type="hidden" name="fields[referrer]" value=""><input type="hidden" name="fields[utm_source]" value=""><input type="hidden" name="fields[utm_medium]" value=""><input type="hidden" name="fields[utm_campaign]" value=""><p class="g40-msg" role="status" hidden></p></form><p class="g40-fine">We send a link to confirm your address. One click to unsubscribe. <a href="privacy.html">Privacy</a></p>
@@ -530,29 +519,23 @@ a.era-cell:hover .v { color: var(--accent); }
   </div>
 </footer>
 
-<script src="pillars/index.js"></script>
 <script src="feed.js"></script>
 <script>
 (() => {
+  const LANG = "en", LOC = "en-GB", BASE = "", L = {"k": "k", "eurBn": "€{0}bn", "eurM": "€{0}m", "record": "{0} record", "debtPeak": "{0} peak {1}", "imfYear": "IMF {0}: {1}", "ofGdp": " of GDP", "imfTip": " (IMF projection)", "greece": "Greece", "euroArea": "Euro area", "athexLow": "Feb 2016 low: {0}", "athexLast": "20 Nov 2026", "yearEnd": "End {0}", "arriving": "Arriving", "leaving": "Leaving", "arrived": "{0} arrived", "left": "{0} left in {1}", "all": "All", "fullStory": "The full story →", "empty": "No {0} stories yet.", "source": "Source: ", "months": null, "cats": {}};
+  const N = (v, d) => v.toLocaleString(LOC, d === undefined ? { maximumFractionDigits: 2 } : { minimumFractionDigits: d, maximumFractionDigits: d });
+  const T = (s, ...a) => s.replace(/\{(\d)\}/g, (_, i) => a[+i]);
+  const UP = (s) => LANG === 'el' ? s.normalize('NFD').replace(/́/g, '').normalize('NFC').toUpperCase() : s;  /* Greek capitals drop the tonos */
+  const CAT = (c) => L.cats[c] || c;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
 
-  /* Hero video: the phone cut on narrow screens. */
+  /* Hero video: the phone cut on narrow screens; none for reduced motion or data saving. */
   const v = document.getElementById('heroVideo');
-  if (!reduce && !(navigator.connection && navigator.connection.saveData)) v.src = matchMedia('(max-width: 760px)').matches ? 'hero-mobile.mp4' : 'hero.mp4';
+  if (!reduce && !(navigator.connection && navigator.connection.saveData)) v.src = BASE + (matchMedia('(max-width: 760px)').matches ? 'hero-mobile.mp4' : 'hero.mp4');
   if (reduce) { v.removeAttribute('autoplay'); v.pause(); }
 
-  /* Statements on a 20-second loop. */
-  const lines = [...document.querySelectorAll('.statement')];
-  const bars = [...document.querySelectorAll('#progress i')];
-  let cur = 0;
-  const show = (i) => {
-    lines.forEach((el, k) => el.setAttribute('aria-hidden', k === i ? 'false' : 'true'));
-    bars.forEach((b, k) => { b.classList.remove('on'); if (k === i) { void b.offsetWidth; b.classList.add('on'); } });
-  };
-  if (!reduce) setInterval(() => { cur = (cur + 1) % lines.length; show(cur); }, 6700);
-
-  /* The transformation (Eurostat, agencies, index providers; 22 Nov 2026). */
+  /* The transformation (Eurostat, agencies, index providers; 22 Nov 2026). 2026 = the Scorecard's latest data (website/metrics.py). */
   const eras = {
     2015: { rating: ['Junk', 'Below investment grade'], debt: ['179.6%', 'Third bailout signed'], jobs: ['25.0%', 'One in four out of work'], market: ['Emerging', 'Downgraded by MSCI in 2013'],
             caption: 'Summer 2015: capital controls, a referendum and a third bailout.' },
@@ -587,10 +570,10 @@ a.era-cell:hover .v { color: var(--accent); }
   /* Line chart: series = [{data:[[x,y]], color, dash, area}], hover snaps to the first series' x values. */
   const lineChart = (id, o) => {
     const fig = document.getElementById(id), svg = fig.querySelector('svg'), tip = tipFor(fig);
-    const W = svg.viewBox.baseVal.width, H = svg.viewBox.baseVal.height, L = 44, R = 18, T = 18, B = 30;
-    const x = (v) => L + (v - o.x0) / (o.x1 - o.x0) * (W - L - R), y = (v) => T + (1 - (v - o.y0) / (o.y1 - o.y0)) * (H - T - B);
+    const W = svg.viewBox.baseVal.width, H = svg.viewBox.baseVal.height, L_ = 44, R = 18, T_ = 18, B = 30;
+    const x = (v) => L_ + (v - o.x0) / (o.x1 - o.x0) * (W - L_ - R), y = (v) => T_ + (1 - (v - o.y0) / (o.y1 - o.y0)) * (H - T_ - B);
     const g = mk('g', { class: 'grid' }, svg), ax = mk('g', { class: 'axis' }, svg);
-    o.yTicks.forEach(v => { mk('line', { x1: L, x2: W - R, y1: y(v), y2: y(v) }, g); mk('text', { x: L - 8, y: y(v) + 4, 'text-anchor': 'end' }, ax).textContent = (v >= 1000 && o.k !== false ? (v / 1000) + 'k' : v.toLocaleString('en-GB')) + o.unit; });
+    o.yTicks.forEach(v => { mk('line', { x1: L_, x2: W - R, y1: y(v), y2: y(v) }, g); mk('text', { x: L_ - 8, y: y(v) + 4, 'text-anchor': 'end' }, ax).textContent = (v >= 1000 && o.k !== false ? N(v / 1000) + L.k : N(v)) + o.unit; });
     o.xTicks.forEach(v => mk('text', { x: x(v), y: H - 8, 'text-anchor': 'middle' }, ax).textContent = v);
     const path = (d) => d.map(([a, b], i) => (i ? 'L' : 'M') + x(a).toFixed(1) + ' ' + y(b).toFixed(1)).join(' ');
     o.series.slice().reverse().forEach(s => {
@@ -600,11 +583,11 @@ a.era-cell:hover .v { color: var(--accent); }
     (o.marks || []).forEach(([a, b, text, dy]) => { mk('circle', { cx: x(a), cy: y(b), r: 5, fill: o.series[0].color, stroke: 'var(--surface)', 'stroke-width': 2 }, svg); label(svg, x(a), y(b) + dy, text); });
     (o.notes || []).forEach(([a, b, text, anchor]) => label(svg, x(a), y(b), text, anchor, false));
     const pts = o.series.filter(s => !s.noHover).flatMap(s => s.data.map(p => [...p, s.name]));
-    const cross = mk('line', { y1: T, y2: H - B, stroke: 'var(--muted)', 'stroke-dasharray': '3 3', opacity: 0 }, svg);
-    const hit = mk('rect', { x: L, y: T, width: W - L - R, height: H - T - B, fill: 'transparent' }, svg);
+    const cross = mk('line', { y1: T_, y2: H - B, stroke: 'var(--muted)', 'stroke-dasharray': '3 3', opacity: 0 }, svg);
+    const hit = mk('rect', { x: L_, y: T_, width: W - L_ - R, height: H - T_ - B, fill: 'transparent' }, svg);
     const move = (ev) => {
       const r = svg.getBoundingClientRect(), px = (ev.clientX - r.left) / r.width * W, py = (ev.clientY - r.top) / r.height * H;
-      const xv = Math.round(o.x0 + (px - L) / (W - L - R) * (o.x1 - o.x0));
+      const xv = Math.round(o.x0 + (px - L_) / (W - L_ - R) * (o.x1 - o.x0));
       const at = pts.filter(p => p[0] === xv); if (!at.length) return;
       const best = at.reduce((m, p) => Math.abs(y(p[1]) - py) < Math.abs(y(m[1]) - py) ? p : m);
       cross.setAttribute('x1', x(xv)); cross.setAttribute('x2', x(xv)); cross.setAttribute('opacity', 1);
@@ -617,50 +600,51 @@ a.era-cell:hover .v { color: var(--accent); }
   /* Bar chart: data = [[label, a, b?]]; one or two series. */
   const barChart = (id, o) => {
     const fig = document.getElementById(id), svg = fig.querySelector('svg'), tip = tipFor(fig);
-    const W = svg.viewBox.baseVal.width, H = svg.viewBox.baseVal.height, L = 40, R = 10, T = 22, B = 30;
-    const y = (v) => T + (1 - v / o.max) * (H - T - B);
+    const W = svg.viewBox.baseVal.width, H = svg.viewBox.baseVal.height, L_ = 40, R = 10, T_ = 22, B = 30;
+    const y = (v) => T_ + (1 - v / o.max) * (H - T_ - B);
     const g = mk('g', { class: 'grid' }, svg), ax = mk('g', { class: 'axis' }, svg);
-    o.ticks.forEach(v => { mk('line', { x1: L, x2: W - R, y1: y(v), y2: y(v) }, g); mk('text', { x: L - 8, y: y(v) + 4, 'text-anchor': 'end' }, ax).textContent = o.fmt(v); });
-    const two = o.data[0].length > 2, band = (W - L - R) / o.data.length, bw = Math.min(two ? 30 : 40, band * (two ? .3 : .55));
+    o.ticks.forEach(v => { mk('line', { x1: L_, x2: W - R, y1: y(v), y2: y(v) }, g); mk('text', { x: L_ - 8, y: y(v) + 4, 'text-anchor': 'end' }, ax).textContent = o.fmt(v); });
+    const two = o.data[0].length > 2, band = (W - L_ - R) / o.data.length, bw = Math.min(two ? 30 : 40, band * (two ? .3 : .55));
     const bar = (cx, v, fill, text) => {
       const top = y(v), h = y(0) - top, r = Math.min(4, h);
       mk('path', { d: `M${cx - bw / 2} ${y(0)} V${top + r} Q${cx - bw / 2} ${top} ${cx - bw / 2 + r} ${top} H${cx + bw / 2 - r} Q${cx + bw / 2} ${top} ${cx + bw / 2} ${top + r} V${y(0)} Z`, fill }, svg);
-      const hit = mk('rect', { x: cx - Math.max(bw, 20) / 2 - 4, y: T, width: Math.max(bw, 20) + 8, height: H - T - B, fill: 'transparent' }, svg);
+      const hit = mk('rect', { x: cx - Math.max(bw, 20) / 2 - 4, y: T_, width: Math.max(bw, 20) + 8, height: H - T_ - B, fill: 'transparent' }, svg);
       const on = () => place(fig, tip, svg, cx, top, text); hit.addEventListener('pointerenter', on); hit.addEventListener('pointerdown', on);
       hit.addEventListener('pointerleave', () => tip.hidden = true);
     };
     o.data.forEach((d, i) => {
-      const cx = L + band * (i + .5);
+      const cx = L_ + band * (i + .5);
       if (two) { bar(cx - bw / 2 - 1, d[1], 'var(--accent)', d[0] + ' ' + o.names[0] + ': ' + o.fmt(d[1])); bar(cx + bw / 2 + 1, d[2], 'var(--series-2)', d[0] + ' ' + o.names[1] + ': ' + o.fmt(d[2])); }
       else bar(cx, d[1], i === o.data.length - 1 || !o.highlightLast ? 'var(--accent)' : 'var(--series-2)', d[0] + ': ' + o.fmt(d[1]));
       mk('text', { x: cx, y: H - 8, 'text-anchor': 'middle' }, ax).textContent = d[0];
     });
-    if (o.lastLabel) { const d = o.data[o.data.length - 1]; label(svg, L + band * (o.data.length - .5), y(d[1]) - 8, o.lastLabel); }
+    if (o.lastLabel) { const d = o.data[o.data.length - 1]; label(svg, L_ + band * (o.data.length - .5), y(d[1]) - 8, o.lastLabel); }
   };
 
-  /* ---------- Charts (verified series, 22 Nov 2026) ---------- */
+  /* ---------- Charts (verified series, 22 Nov 2026; the same numbers in every language) ---------- */
+  const pct = (v) => N(v) + '%', bn = (v) => T(L.eurBn, N(v)), mn = (v) => T(L.eurM, N(v));
   lineChart('debtChart', {
     x0: 2015, x1: 2030, y0: 100, y1: 220, yTicks: [100, 140, 180, 220], xTicks: [2015, 2020, 2025, 2030], unit: '%',
     series: [
-      { name: 'Actual', color: 'var(--accent)', area: true, data: [[2015,179.6],[2016,183.1],[2017,182.1],[2018,189.0],[2019,183.2],[2020,209.4],[2021,197.3],[2022,177.8],[2023,164.0],[2024,153.5],[2025,145.4]] },
-      { name: 'IMF projection', color: 'var(--accent)', dash: true, data: [[2026,136.0],[2027,128.7],[2028,124.1],[2029,119.9],[2030,115.3]] }
+      { name: 'actual', color: 'var(--accent)', area: true, data: [[2015,179.6],[2016,183.1],[2017,182.1],[2018,189.0],[2019,183.2],[2020,209.4],[2021,197.3],[2022,177.8],[2023,164.0],[2024,153.5],[2025,145.4]] },
+      { name: 'imf', color: 'var(--accent)', dash: true, data: [[2026,136.0],[2027,128.7],[2028,124.1],[2029,119.9],[2030,115.3]] }
     ],
-    marks: [[2020, 209.4, '2020 peak 209.4%', -12], [2025, 145.4, '2025: 145.4%', 24]],
-    notes: [[2030, 104, 'IMF 2030: 115.3%', 'end']],
-    tip: (p) => p[0] + ': ' + p[1] + '% of GDP' + (p[2] === 'IMF projection' ? ' (IMF projection)' : '')
+    marks: [[2020, 209.4, T(L.debtPeak, 2020, pct(209.4)), -12], [2025, 145.4, '2025: ' + pct(145.4), 24]],
+    notes: [[2030, 104, T(L.imfYear, 2030, pct(115.3)), 'end']],
+    tip: (p) => p[0] + ': ' + pct(p[1]) + L.ofGdp + (p[2] === 'imf' ? L.imfTip : '')
   });
-  barChart('growthChart', { names: ['Greece', 'Euro area'], max: 9, ticks: [0, 2, 4, 6, 8], fmt: (v) => v + '%',
+  barChart('growthChart', { names: [L.greece, L.euroArea], max: 9, ticks: [0, 2, 4, 6, 8], fmt: pct,
     data: [[2021, 8.7, 6.5], [2022, 5.5, 3.7], [2023, 2.0, 0.4], [2024, 2.1, 1.3], [2025, 2.1, 1.2]] });
-  barChart('fdiChart', { max: 14, ticks: [0, 4, 8, 12], fmt: (v) => '€' + v + 'bn', highlightLast: true, lastLabel: '€12.6bn record',
+  barChart('fdiChart', { max: 14, ticks: [0, 4, 8, 12], fmt: bn, highlightLast: true, lastLabel: T(L.record, bn(12.6)),
     data: [[2015, 1.1], [2016, 2.5], [2017, 3.1], [2018, 3.4], [2019, 4.5], [2020, 2.8], [2021, 5.4], [2022, 7.9], [2023, 4.8], [2024, 7.4], [2025, 12.6]] });
   lineChart('jobsChart', {
     x0: 2013, x1: 2025, y0: 0, y1: 30, yTicks: [0, 10, 20, 30], xTicks: [2013, 2016, 2019, 2022, 2025], unit: '%',
     series: [
-      { name: 'Greece', color: 'var(--accent)', area: true, data: [[2013,27.8],[2014,26.6],[2015,25.0],[2016,23.9],[2017,21.8],[2018,19.7],[2019,17.9],[2020,17.6],[2021,14.7],[2022,12.5],[2023,11.1],[2024,10.1],[2025,8.9]] },
-      { name: 'Euro area', color: 'var(--series-2)', data: [[2013,12.2],[2014,11.8],[2015,11.0],[2016,10.1],[2017,9.1],[2018,8.2],[2019,7.6],[2020,7.9],[2021,7.7],[2022,6.7],[2023,6.5],[2024,6.4],[2025,6.4]] }
+      { name: L.greece, color: 'var(--accent)', area: true, data: [[2013,27.8],[2014,26.6],[2015,25.0],[2016,23.9],[2017,21.8],[2018,19.7],[2019,17.9],[2020,17.6],[2021,14.7],[2022,12.5],[2023,11.1],[2024,10.1],[2025,8.9]] },
+      { name: L.euroArea, color: 'var(--series-2)', data: [[2013,12.2],[2014,11.8],[2015,11.0],[2016,10.1],[2017,9.1],[2018,8.2],[2019,7.6],[2020,7.9],[2021,7.7],[2022,6.7],[2023,6.5],[2024,6.4],[2025,6.4]] }
     ],
-    marks: [[2013, 27.8, '27.8%', 24], [2025, 8.9, '8.9%', -14]],
-    tip: (p) => p[0] + ' ' + p[2] + ': ' + p[1] + '%'
+    marks: [[2013, 27.8, pct(27.8), 24], [2025, 8.9, pct(8.9), -14]],
+    tip: (p) => p[0] + ' ' + p[2] + ': ' + pct(p[1])
   });
   lineChart('athexChart', {
     k: false, x0: 2011, x1: 2026, y0: 0, y1: 3000, yTicks: [0, 1000, 2000, 3000], xTicks: [2011, 2016, 2021, 2026], unit: '',
@@ -668,25 +652,25 @@ a.era-cell:hover .v { color: var(--accent); }
       { name: 'Index', color: 'var(--accent)', area: true, data: [[2011,680.42],[2012,907.90],[2013,1162.68],[2014,799.94],[2015,631.35],[2016,643.64],[2017,802.37],[2018,613.30],[2019,916.67],[2020,808.99],[2021,893.34],[2022,929.79],[2023,1293.14],[2024,1469.67],[2025,2120.71],[2026,2552.70]] },
       { name: 'Low', color: 'var(--accent)', noHover: true, data: [] }
     ],
-    marks: [[2015.11, 440.88, 'Feb 2016 low: 441', 24], [2026, 2552.70, '2,553', -14]],
-    tip: (p) => (p[0] === 2026 ? '20 Nov 2026' : 'End ' + p[0]) + ': ' + p[1].toLocaleString('en-GB', { maximumFractionDigits: 0 })
+    marks: [[2015.11, 440.88, T(L.athexLow, N(440.88, 0)), 24], [2026, 2552.70, N(2552.70, 0), -14]],
+    tip: (p) => (p[0] === 2026 ? L.athexLast : T(L.yearEnd, p[0])) + ': ' + N(p[1], 0)
   });
   lineChart('talentChart', {
     x0: 2010, x1: 2024, y0: 0, y1: 80000, yTicks: [0, 20000, 40000, 60000, 80000], xTicks: [2010, 2014, 2018, 2022, 2024], unit: '',
     series: [
-      { name: 'Arriving', color: 'var(--accent)', data: [[2010,25078],[2011,27043],[2012,26194],[2013,26644],[2014,29503],[2015,30460],[2016,30747],[2017,31743],[2018,32199],[2019,34074],[2020,20864],[2021,28392],[2022,32017],[2023,46091],[2024,51993]] },
-      { name: 'Leaving', color: 'var(--series-2)', data: [[2010,28301],[2011,61268],[2012,70696],[2013,67057],[2014,59525],[2015,60516],[2016,61368],[2017,60816],[2018,57495],[2019,53415],[2020,41111],[2021,41505],[2022,40151],[2023,36931],[2024,32141]] }
+      { name: L.arriving, color: 'var(--accent)', data: [[2010,25078],[2011,27043],[2012,26194],[2013,26644],[2014,29503],[2015,30460],[2016,30747],[2017,31743],[2018,32199],[2019,34074],[2020,20864],[2021,28392],[2022,32017],[2023,46091],[2024,51993]] },
+      { name: L.leaving, color: 'var(--series-2)', data: [[2010,28301],[2011,61268],[2012,70696],[2013,67057],[2014,59525],[2015,60516],[2016,61368],[2017,60816],[2018,57495],[2019,53415],[2020,41111],[2021,41505],[2022,40151],[2023,36931],[2024,32141]] }
     ],
-    marks: [[2024, 51993, '52,000 arrived', -14]],
-    notes: [[2012, 74000, '70,700 left in 2012', 'middle']],
-    tip: (p) => p[0] + ' ' + p[2].toLowerCase() + ': ' + p[1].toLocaleString('en-GB')
+    marks: [[2024, 51993, T(L.arrived, N(52000)), -14]],
+    notes: [[2012, 74000, T(L.left, N(70700), 2012), 'middle']],
+    tip: (p) => p[0] + ' ' + p[2].toLowerCase() + ': ' + N(p[1])
   });
-  barChart('techChart', { max: 800, ticks: [0, 200, 400, 600, 800], fmt: (v) => '€' + v + 'm', highlightLast: true, lastLabel: '€732m',
+  barChart('techChart', { max: 800, ticks: [0, 200, 400, 600, 800], fmt: mn, highlightLast: true, lastLabel: mn(732),
     data: [[2019, 120], [2020, 150], [2021, 670], [2022, 632], [2023, 485], [2024, 555], [2025, 732]] });
-  barChart('tourismChart', { max: 26, ticks: [0, 10, 20], fmt: (v) => '€' + v + 'bn', highlightLast: true, lastLabel: '€23.6bn record',
+  barChart('tourismChart', { max: 26, ticks: [0, 10, 20], fmt: bn, highlightLast: true, lastLabel: T(L.record, bn(23.6)),
     data: [[2019, 18.2], [2023, 20.6], [2024, 21.6], [2025, 23.6]] });
 
-  /* Dashboard filter by bucket. */
+  /* Dashboard filter by bucket (data-cat is the bucket key; the chip shows it in the page's language). */
   const ORDER = ['Economy', 'Markets', 'Investment', 'Jobs', 'Talent', 'Tech', 'Energy', 'Tourism', 'Infrastructure', 'Health'];
   const dash = document.getElementById('dash');
   const cards = [...dash.querySelectorAll(':scope > .chart')].sort((a, b) => ORDER.indexOf(a.dataset.cat) - ORDER.indexOf(b.dataset.cat));
@@ -696,27 +680,19 @@ a.era-cell:hover .v { color: var(--accent); }
   let dActive = store.get('g2040-dash'); if (!dcats.includes(dActive)) dActive = 'All';
   const renderDash = () => {
     dchips.innerHTML = '';
-    dcats.forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.textContent = c; b.setAttribute('aria-pressed', c === dActive); b.onclick = () => { dActive = c; store.set('g2040-dash', c); renderDash(); }; dchips.appendChild(b); });
+    dcats.forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.textContent = c === 'All' ? L.all : CAT(c); b.setAttribute('aria-pressed', c === dActive); b.onclick = () => { dActive = c; store.set('g2040-dash', c); renderDash(); }; dchips.appendChild(b); });
     cards.forEach(c => c.hidden = !(dActive === 'All' || c.dataset.cat === dActive));
   };
   renderDash();
   cards.forEach(c => {
     if (!c.dataset.href) return;
-    const a = document.createElement('a'); a.className = 'more-link'; a.href = c.dataset.href; a.textContent = 'The full story →';
+    const a = document.createElement('a'); a.className = 'more-link'; a.href = c.dataset.href; a.textContent = L.fullStory;
     c.appendChild(a);
     c.addEventListener('click', (e) => { if (!e.target.closest('a, button')) location.href = c.dataset.href; });
   });
 
-  /* ---------- Long reads: one per bucket ---------- */
+  /* ---------- Long reads (built into the page by the build) ---------- */
   const rail = document.getElementById('rail');
-  if ((window.G40_PILLARS || []).length) rail.innerHTML = '';
-  (window.G40_PILLARS || []).forEach((pl, i) => {
-    const a = document.createElement('a'); a.className = 'read'; a.href = 'pillars/' + pl.slug + '.html';
-    a.innerHTML = '<span class="num"></span><span class="tag"></span><h3></h3><p></p><span class="meta"><span>Long read</span><span>Read →</span></span>';
-    a.querySelector('.num').textContent = String(i + 1).padStart(2, '0');
-    a.querySelector('.tag').textContent = pl.category; a.querySelector('h3').textContent = pl.title; a.querySelector('p').textContent = pl.summary;
-    rail.appendChild(a);
-  });
   const step = () => rail.querySelector('.read').getBoundingClientRect().width + 18;
   document.getElementById('railPrev').onclick = () => rail.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' });
   document.getElementById('railNext').onclick = () => rail.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' });
@@ -725,33 +701,33 @@ a.era-cell:hover .v { color: var(--accent); }
   const CATS = window.G40_FEED_CATS;
   const feed = window.G40_FEED || [];
   const PAGE = 8;
+  const day = (d) => { const [y, mo, da] = d.split('-'); return L.months ? (da ? (+da) + ' ' + L.months[+mo - 1] : L.months[+mo - 1] + ' ' + y) : window.G40_fmtDate(d); };
   const chips = document.getElementById('chips'), list = document.getElementById('feedList'), more = document.getElementById('feedMore');
   let active = store.get('g2040-cat'); if (![ 'All', ...CATS ].includes(active)) active = 'All';
   let shown = PAGE;
   const renderFeed = () => {
     chips.innerHTML = '';
-    ['All', ...CATS].forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.textContent = c; b.setAttribute('aria-pressed', c === active); b.onclick = () => { active = c; shown = PAGE; store.set('g2040-cat', c); renderFeed(); }; chips.appendChild(b); });
+    ['All', ...CATS].forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.textContent = c === 'All' ? L.all : CAT(c); b.setAttribute('aria-pressed', c === active); b.onclick = () => { active = c; shown = PAGE; store.set('g2040-cat', c); renderFeed(); }; chips.appendChild(b); });
     list.innerHTML = '';
     const items = feed.filter(f => active === 'All' || f.cat === active);
-    if (!items.length) { const li = document.createElement('li'); li.className = 'empty'; li.style.display = 'block'; li.textContent = 'No ' + active.toLowerCase() + ' stories yet.'; list.appendChild(li); }
+    if (!items.length) { const li = document.createElement('li'); li.className = 'empty'; li.style.display = 'block'; li.textContent = T(L.empty, CAT(active).toLowerCase()); list.appendChild(li); }
     items.slice(0, shown).forEach(f => {
       const li = document.createElement('li');
-      const t = document.createElement('time'); t.textContent = window.G40_fmtDate(f.d); t.dateTime = f.d;
+      const t = document.createElement('time'); t.textContent = day(f.d); t.dateTime = f.d;
       const body = document.createElement('div');
-      const a = document.createElement('a'); a.href = 'news/' + window.G40_slug(f) + '.html'; a.textContent = f.t;
+      if (LANG !== 'en') body.lang = 'en';  /* the stories are written in English */
+      const a = document.createElement('a'); a.href = BASE + 'news/' + window.G40_slug(f) + '.html'; a.textContent = f.t;
       const why = document.createElement('span'); why.className = 'why'; why.textContent = f.why;
-      const src = document.createElement('span'); src.className = 'src'; src.textContent = 'Source: ' + f.src;
+      const src = document.createElement('span'); src.className = 'src'; src.textContent = L.source + f.src;
+      if (LANG !== 'en') src.lang = LANG;
       body.append(a, why, src);
-      const cat = document.createElement('span'); cat.className = 'cat'; cat.textContent = f.cat;
+      const cat = document.createElement('span'); cat.className = 'cat'; cat.textContent = UP(CAT(f.cat));
       li.append(t, body, cat); list.appendChild(li);
     });
     more.hidden = items.length <= shown;
   };
   more.onclick = () => { shown += PAGE; renderFeed(); };
   renderFeed();
-
-  /* Sign-up (not connected yet) */
-
 })();
 </script>
 <!--BUILD:g40js--><script src="assets/g40.js" defer></script><!--/BUILD:g40js-->

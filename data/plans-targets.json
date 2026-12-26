@@ -282,7 +282,7 @@
     "scale": 0.001,
     "source_label": "Eurostat, FDI flows, directional principle (bop_fdi6_flow), net inward"
    },
-   "notes": "The plan's baseline is the Bank of Greece figure of €7.0bn for 2024, which has no free API. We apply the plan's +40% to Eurostat's 2024 figure for the same flow (€6.6bn), so the yardstick and the data come from one source."
+   "notes": "The plan's baseline is the Bank of Greece figure of €7.0bn for 2024. We apply the plan's +40% to Eurostat's 2024 figure for the same flow (€6.6bn), so the yardstick and the data come from one source."
   },
   {
    "document": "digital_decade",
@@ -998,7 +998,7 @@
  "gaps": [
   {
    "item": "Tourism strategy",
-   "reason": "No official numeric target found. A 2030-2035 tourism white paper was announced for the first half of 2026; we could not confirm it has been published, and the ministry's website blocked automated access. Industry projections (e.g. SETE) are not government targets and are left out."
+   "reason": "No official numeric target found. A 2030-2035 tourism white paper was announced for the first half of 2026; we could not confirm it has been published. Industry projections (e.g. SETE) are not government targets and are left out."
   },
   {
    "item": "Housing programmes",
@@ -1022,11 +1022,11 @@
   },
   {
    "item": "Digital Transformation Bible 2020-2025: 100 Mbps coverage (70% by 2023)",
-   "reason": "Past deadline; coverage data come from the Commission's broadband coverage study, which has no free API."
+   "reason": "Past deadline; coverage data come from the Commission's broadband coverage study."
   },
   {
    "item": "FDI 2025",
-   "reason": "The plan's baseline uses Bank of Greece figures, which have no free API. Eurostat's comparable series ends in 2024 for now."
+   "reason": "The plan's baseline uses Bank of Greece figures; Eurostat's comparable series ends in 2024 for now."
   }
  ],
  "help_note": "'help': 2-3 measures per target, shown in the 'What would help' box when the status is 'Moving away' or 'Right direction, below path'. Each comes from the plan itself or from an official EU (Commission, Council), OECD or IEA recommendation, with its page and link; no opinions, no party names. Checked against the source text on 26 Dec 2026."

@@ -663,7 +663,7 @@
     "dataset": "ratings.json (kept by hand)",
     "api_url": "",
     "page_url": "https://www.pdma.gr/en/investor-relations/credit-rating",
-    "note": "Greece's long-term sovereign credit ratings. No free API exists, so this file is kept by hand. Each entry is copied from the Public Debt Management Agency (PDMA) credit rating table, with the date of the agency's last review as shown there. Update it after each scheduled review and change 'checked'."
+    "note": "Greece's long-term sovereign credit ratings, kept by hand. Each entry is copied from the Public Debt Management Agency (PDMA) credit rating table, with the date of the agency's last review as shown there. Update it after each scheduled review and change 'checked'."
    },
    "period": "2026-11-06",
    "rank_score": 8.0,
