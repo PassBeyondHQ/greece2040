@@ -2811,7 +2811,7 @@
   {
    "slug": "scorecard-bond-yield-trend",
    "src": "scorecard",
-   "title": "Greece's 10-year bond yield is now below France's for the first time",
+   "title": "Greece's 10-year bond yield is now below France's",
    "sub": "Greece's 10-year government bond yield has been below France's since June 2026: 4.19% against 4.81% in November 2026; it first moved below in August 2025, the first time in data going back to September 1992.",
    "source": "Eurostat (irt_lt_mcby_m)",
    "source_urls": [
@@ -2828,7 +2828,7 @@
    "png": "https://greece2040.com/charts/img/scorecard-bond-yield-trend.png",
    "csv": "https://greece2040.com/charts/data/scorecard-bond-yield-trend.csv",
    "first_seen": "2026-12-26",
-   "version": "779586bb3fe2",
+   "version": "a036f36c9c9f",
    "updated": "2026-12-26",
    "png_w": 1080,
    "png_h": 1350
