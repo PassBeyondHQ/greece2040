@@ -1,0 +1,1728 @@
+{
+ "title": "Greece 2040 Investment 100, 2026",
+ "licence": "https://creativecommons.org/licenses/by/4.0/",
+ "updated": "2026-12-26",
+ "method": "The Greece 2040 Investment 100 (2026): the largest disclosed private investments in Greece this year.\n\nSource: the Open Greece Investment Pipeline (pipeline/data/items.json, read only). An entry must be\n  - private track, dated in 2026 (date_first), with a value the source states (value_eur, value_url, no value_flag);\n  - made by a private investor: public bodies and state-controlled companies are left out (PUBLIC below);\n  - an investment in a Greek asset: a fund manager's own fund raise is left out (capital for future deals);\n  - one project once: two records of the same project (same investor, region and asset words) count once, at the\n    most recent stated figure, with both sources kept.\nEvery exclusion is recorded with its reason (out/lists/investment-100-excluded.json), and nothing is padded: the\nlist holds as many entries as qualify, up to 100.",
+ "entries": [
+  {
+   "rank": 1,
+   "id": "01d2ecc468ba",
+   "investor": "Allwyn",
+   "parent": "",
+   "project": "OPAP",
+   "title": "Allwyn completes transaction with OPAP worth €9 billion",
+   "type": "acquisition",
+   "sector": "Other",
+   "region": "Nationwide",
+   "location": "",
+   "value_eur": 9000000000.0,
+   "value_basis": "transaction value",
+   "value_quote": "Allwyn with OPAP amounting to 9 billion euros",
+   "value_url": "https://www.naftemporiki.gr/english/2087026/big-deals-reach-23-8-billion-euros-in-2025/",
+   "status": "completed",
+   "date": "2026-03-18",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2087026/big-deals-reach-23-8-billion-euros-in-2025/",
+     "date": "2026-03-18"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 2,
+   "id": "2da369f225b4",
+   "investor": "Public Power Corporation (PPC)",
+   "parent": "",
+   "project": "Solar, batteries, pumped storage hydropower and data centre replacing lignite plants",
+   "title": "PPC plans EUR 5.8 billion investment in Western Macedonia coal region",
+   "type": "investment plan",
+   "sector": "Energy",
+   "region": "Western Macedonia",
+   "location": "Western Macedonia",
+   "value_eur": 5800000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "EUR 5.8 billion investment in Greece’s main coal region",
+   "value_url": "https://balkangreenenergynews.com/ppc-signs-deal-with-amazon-to-develop-300-mw-data-center/",
+   "status": "announced",
+   "date": "2026-09-18",
+   "origin": "Greece",
+   "side": "domestic",
+   "sources": [
+    {
+     "name": "Balkan Green Energy News",
+     "url": "https://balkangreenenergynews.com/ppc-signs-deal-with-amazon-to-develop-300-mw-data-center/",
+     "date": "2026-09-18"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 3,
+   "id": "94d2cb891c30",
+   "investor": "Masdar",
+   "parent": "",
+   "project": "Terna Energy expansion to 6 GW of capacity by 2030",
+   "title": "Masdar backs Terna Energy 6 GW by 2030 target with €5.5 billion investment plan",
+   "type": "investment plan",
+   "sector": "Energy",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 5500000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "backed by a EUR 5.5 billion investment plan",
+   "value_url": "https://balkangreenenergynews.com/masdar-buys-giant-solar-farm-in-greece-signs-data-center-development-mou/",
+   "status": "announced",
+   "date": "2026-10-26",
+   "origin": "United Arab Emirates",
+   "side": "foreign",
+   "sources": [
+    {
+     "name": "Balkan Green Energy News",
+     "url": "https://balkangreenenergynews.com/masdar-buys-giant-solar-farm-in-greece-signs-data-center-development-mou/",
+     "date": "2026-10-26"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 4,
+   "id": "728e394f3abf",
+   "investor": "Aktor",
+   "parent": "",
+   "project": "Investment programme covering PPP projects, concessions, renewable energy and other activities",
+   "title": "Aktor plans €3bn investment programme in PPPs, concessions and renewables",
+   "type": "investment plan",
+   "sector": "Transport & infrastructure",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 3000000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "its 3 billion euro investment programme",
+   "value_url": "https://www.naftemporiki.gr/english/2141446/aktor-raises-650-mln-euros-in-capital-increase-backed-by-international-investors/",
+   "status": "planned",
+   "date": "2026-07-23",
+   "origin": "Greece",
+   "side": "domestic",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2141446/aktor-raises-650-mln-euros-in-capital-increase-backed-by-international-investors/",
+     "date": "2026-07-23"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 5,
+   "id": "aa42c2dba66c",
+   "investor": "PPA S.A.",
+   "parent": "",
+   "project": "Port of Piraeus infrastructure investment programme",
+   "title": "Piraeus Port Authority expects investments to exceed €1.4 billion",
+   "type": "investment plan",
+   "sector": "Ports & shipping",
+   "region": "Attica",
+   "location": "Piraeus",
+   "value_eur": 1400000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "total investments are expected to exceed 1.4 billion euros",
+   "value_url": "https://www.naftemporiki.gr/english/2103008/piraeus-port-is-resilient-record-performance-and-investments-of-1-4-billion-euros/",
+   "status": "planned",
+   "date": "2026-04-27",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2103008/piraeus-port-is-resilient-record-performance-and-investments-of-1-4-billion-euros/",
+     "date": "2026-04-27"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 6,
+   "id": "3375c29db7c6",
+   "investor": "ONEX and Hanwha Ocean",
+   "parent": "",
+   "project": "Elefsina shipbuilding, ship repair, port, logistics and defence manufacturing hub (Project Trident)",
+   "title": "ONEX and Hanwha Ocean sign MoU for €1.35 billion Elefsina shipbuilding hub",
+   "type": "investment plan",
+   "sector": "Ports & shipping",
+   "region": "Attica",
+   "location": "Elefsina, western Attica",
+   "value_eur": 1350000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "€1.35 billion ($1,5 billion) investment program",
+   "value_url": "https://greekreporter.com/2026/05/30/greece-us-south-korea-unveil-plan-elefsina-shipbuilding-hub/",
+   "status": "planned",
+   "date": "2026-03-20",
+   "origin": "South Korea",
+   "side": "foreign",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2088051/onex-and-hanwha-ocean-sign-landmark-defense-shipbuilding-deal/",
+     "date": "2026-03-20"
+    },
+    {
+     "name": "Greek Reporter",
+     "url": "https://greekreporter.com/2026/05/30/greece-us-south-korea-unveil-plan-elefsina-shipbuilding-hub/",
+     "date": "2026-05-29"
+    },
+    {
+     "name": "Naftemporiki",
+     "url": "https://www.naftemporiki.gr/english/2198415/onex-targets-a-stronger-greek-presence-on-the-global-shipbuilding-map/?utm_source=rss&utm_medium=rss&utm_campaign=onex-targets-a-stronger-greek-presence-on-the-global-shipbuilding-map",
+     "date": "2026-12-04"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 7,
+   "id": "64fc8e85531c",
+   "investor": "Athens International Airport",
+   "parent": "",
+   "project": "Airport expansion programme: multi-storey car park, aircraft stands, taxiways, VIP terminal",
+   "title": "Athens International Airport plans €1.3 billion expansion programme to 2032",
+   "type": "investment plan",
+   "sector": "Transport & infrastructure",
+   "region": "Attica",
+   "location": "Athens",
+   "value_eur": 1300000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "amounts to approximately 1.3 billion euros",
+   "value_url": "https://www.naftemporiki.gr/english/2100098/athens-international-airport-record-investments-totaling-1-3-billion-euros/",
+   "status": "under construction",
+   "date": "2026-04-20",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2100098/athens-international-airport-record-investments-totaling-1-3-billion-euros/",
+     "date": "2026-04-20"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 8,
+   "id": "61bb6a599da1",
+   "investor": "CVC Capital Partners",
+   "parent": "",
+   "project": "New shares in Public Power Corporation (PPC)",
+   "title": "CVC Capital Partners invests €1.2 billion in PPC's €4.25 billion capital increase",
+   "type": "listing or share sale",
+   "sector": "Energy",
+   "region": "Nationwide",
+   "location": "",
+   "value_eur": 1200000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "announced a €1.2 billion investment in the capital increase",
+   "value_url": "https://greekcitytimes.com/2026/10/05/greece-sees-foreign-investment-nearly-double-in-2026/",
+   "status": "completed",
+   "date": "2026-05-22",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Balkan Green Energy News",
+     "url": "https://balkangreenenergynews.com/greeces-ppc-group-raises-eur-4-5-billion-in-capital-offering/",
+     "date": "2026-05-22"
+    },
+    {
+     "name": "Greek City Times",
+     "url": "https://greekcitytimes.com/2026/10/05/greece-sees-foreign-investment-nearly-double-in-2026/",
+     "date": "2026-10-05"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 9,
+   "id": "b9d41a3ecb7c",
+   "investor": "Enaon",
+   "parent": "",
+   "project": "Expansion and digital transformation of natural gas distribution network, over 2,700 km of new pipelines",
+   "title": "Enaon plans €1bn investment in Greece's gas distribution network 2026-2032",
+   "type": "investment plan",
+   "sector": "Energy",
+   "region": "Nationwide",
+   "location": "",
+   "value_eur": 1000000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "plans to invest 1 billion euros between 2026 and 2032",
+   "value_url": "https://www.naftemporiki.gr/english/2143988/enaon-unveils-1-0-billion-euro-investment-plan-for-greeces-gas-distribution-network/",
+   "status": "announced",
+   "date": "2026-07-29",
+   "origin": "Italy",
+   "side": "foreign",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2143988/enaon-unveils-1-0-billion-euro-investment-plan-for-greeces-gas-distribution-network/",
+     "date": "2026-07-29"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 10,
+   "id": "57b5af33a697",
+   "investor": "Public Power Corporation (PPC) and Amazon Web Services (AWS)",
+   "parent": "",
+   "project": "300 MW data centre (expandable to 1 GW) at Agios Dimitrios; PPC provides site, buildings and energy infrastructure, AWS installs and operates IT",
+   "title": "PPC and AWS sign binding MoU for 300 MW data centre at Agios Dimitrios",
+   "type": "joint venture",
+   "sector": "Tech & data centres",
+   "region": "Western Macedonia",
+   "location": "Agios Dimitrios, Kozani",
+   "value_eur": 1000000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "Projected cost for each side is estimated at close to EUR 1 billion",
+   "value_url": "https://balkangreenenergynews.com/ppc-signs-deal-with-amazon-to-develop-300-mw-data-center/",
+   "status": "signed",
+   "date": "2026-09-18",
+   "origin": "Greece",
+   "side": "domestic",
+   "sources": [
+    {
+     "name": "Balkan Green Energy News",
+     "url": "https://balkangreenenergynews.com/ppc-signs-deal-with-amazon-to-develop-300-mw-data-center/",
+     "date": "2026-09-18"
+    },
+    {
+     "name": "Proto Thema (English)",
+     "url": "https://en.protothema.gr/2026/09/23/deputy-prime-minister-hails-ppc-and-amazon-data-centre-in-kozani-as-a-landmark-investment-for-greece/",
+     "date": "2026-09-23"
+    },
+    {
+     "source": "news",
+     "name": "To Vima",
+     "url": "https://www.tovima.com/finance/ppc-in-talks-for-2-5b-west-macedonia-data-hub/",
+     "date": "2026-02-20",
+     "milestone": "investment plan",
+     "title": "PPC plans €2.3 billion data centre at Agios Dimitrios power plant",
+     "value_eur": 2300000000.0,
+     "value_basis": "investment budget",
+     "status": "planned",
+     "rid": "news:664470722bd7ed690a2f:0"
+    },
+    {
+     "source": "news",
+     "name": "Keep Talking Greece",
+     "url": "https://www.keeptalkinggreece.com/2026/06/04/ai-data-centers-greece-investment/",
+     "date": "2026-06-04",
+     "milestone": "new facility",
+     "title": "PPC plans 300 MW AI data centre in Kozani",
+     "value_eur": 3500000000.0,
+     "value_basis": "investment budget",
+     "status": "planned",
+     "rid": "news:50d5f45cbfb7079c05fd:0"
+    },
+    {
+     "source": "news",
+     "name": "Naftemporiki",
+     "url": "https://www.naftemporiki.gr/english/2187971/greeces-data-centre-market-eyes-e10bn-in-investments/?utm_source=rss&utm_medium=rss&utm_campaign=greeces-data-centre-market-eyes-e10bn-in-investments",
+     "date": "2026-11-12",
+     "milestone": "new facility",
+     "title": "PPC and AWS plan 300 MW data centre at Agios Dimitrios, Kozani",
+     "value_eur": 1200000000.0,
+     "value_basis": "investment budget",
+     "status": "planned",
+     "rid": "news:c5b90a93f26796962618:0"
+    }
+   ],
+   "earlier": [
+    {
+     "value_eur": 3500000000.0,
+     "date": "2026-02-20",
+     "url": "https://www.keeptalkinggreece.com/2026/06/04/ai-data-centers-greece-investment/"
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "id": "ac4029def713",
+   "investor": "Eurobank",
+   "parent": "",
+   "project": "80% of Eurolife",
+   "title": "Eurobank to acquire 80% of Eurolife for €813 million",
+   "type": "acquisition",
+   "sector": "Financial services",
+   "region": "Nationwide",
+   "location": "",
+   "value_eur": 813000000.0,
+   "value_basis": "transaction value",
+   "value_quote": "acquisition of 80% of Eurolife by Eurobank for 813 million euros",
+   "value_url": "https://www.naftemporiki.gr/english/2087026/big-deals-reach-23-8-billion-euros-in-2025/",
+   "status": "announced",
+   "date": "2026-02-27",
+   "origin": "Greece",
+   "side": "domestic",
+   "sources": [
+    {
+     "name": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/02/27/eurobank-cyprus-profits-rise-as-lender-consolidates-island-presence",
+     "date": "2026-02-27"
+    },
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2087026/big-deals-reach-23-8-billion-euros-in-2025/",
+     "date": "2026-03-18"
+    },
+    {
+     "name": "European Commission merger notification M.12485 (Official Journal)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026M12485",
+     "date": "2026-07-01"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 12,
+   "id": "0773d5e95a69",
+   "investor": "Piraeus Bank",
+   "parent": "",
+   "project": "Technology investment, about €450 million of it for cybersecurity",
+   "title": "Piraeus Bank plans €800 million technology investment over four years",
+   "type": "investment plan",
+   "sector": "Public services",
+   "region": "Attica",
+   "location": "Zografou University Campus, Athens",
+   "value_eur": 800000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "The bank plans to invest €800 million in technology",
+   "value_url": "https://www.naftemporiki.gr/english/2203866/piraeus-bank-credit-expansion-exceeds-e3-billion/?utm_source=rss&utm_medium=rss&utm_campaign=piraeus-bank-credit-expansion-exceeds-e3-billion",
+   "status": "planned",
+   "date": "2026-12-14",
+   "origin": "Greece",
+   "side": "domestic",
+   "sources": [
+    {
+     "name": "sofokleousin.gr",
+     "url": "https://sofokleousin.gr/epixeiriseis/trapezes/alpha-bank-eurobank-ethniki-trapeza-kai-peiraios-stirizoun-to-ekp",
+     "date": "2026-12-14"
+    },
+    {
+     "name": "naftemporiki.gr",
+     "url": "https://www.naftemporiki.gr/english/2203866/piraeus-bank-credit-expansion-exceeds-e3-billion/?utm_source=rss&utm_medium=rss&utm_campaign=piraeus-bank-credit-expansion-exceeds-e3-billion",
+     "date": "2026-12-16"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 13,
+   "id": "061cc4937359",
+   "investor": "Chevron",
+   "parent": "",
+   "project": "Four offshore exploration blocks off Crete and the Peloponnese",
+   "title": "Chevron signs four offshore hydrocarbon concession agreements in Crete and Peloponnese areas",
+   "type": "concession",
+   "sector": "Energy",
+   "region": "Several regions",
+   "location": "South of Crete and the Peloponnese",
+   "value_eur": 790000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "investments in the Greek upstream sector amounting to €790 million",
+   "value_url": "https://www.ot.gr/2026/02/16/english-edition/hydrocarbons-e790-million-in-investments-bring-chevron-and-exxonmobil-to-greece/",
+   "status": "signed",
+   "date": "2026-02-16",
+   "origin": "United States",
+   "side": "foreign",
+   "sources": [
+    {
+     "name": "Greek Reporter",
+     "url": "https://greekreporter.com/2026/02/16/greece-signs-hydrocarbon-exploration-agreements-chevron-helleniq-energy/",
+     "date": "2026-02-16"
+    },
+    {
+     "name": "OT (Oikonomikos Taxydromos)",
+     "url": "https://www.ot.gr/2026/02/16/english-edition/hydrocarbons-e790-million-in-investments-bring-chevron-and-exxonmobil-to-greece/",
+     "date": "2026-02-16"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 14,
+   "id": "cd7085fe0c8d",
+   "investor": "Piraeus Bank",
+   "parent": "",
+   "project": "Bond loan for Ella Hotels and Resorts",
+   "title": "Piraeus Bank leads €710 million bond loan for H.I.G.'s Ella Hotels",
+   "type": "project financing",
+   "sector": "Hospitality & tourism",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 710000000.0,
+   "value_basis": "financing amount",
+   "value_quote": "€710 million bond loan in May 2026",
+   "value_url": "https://greektriplanner.me/insights/greece-hotel-transaction-market",
+   "status": "completed",
+   "date": "2026-05-01",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "greektriplanner.me",
+     "url": "https://greektriplanner.me/insights/greece-hotel-transaction-market",
+     "date": "2026-05-01"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 15,
+   "id": "9c9e707a3ca8",
+   "investor": "Piraeus Port Authority",
+   "parent": "",
+   "project": "11 mandatory Phase I investments at the Port of Piraeus, including cruise terminal expansion",
+   "title": "Piraeus Port Authority raises mandatory Phase I port investments to €699 million",
+   "type": "investment plan",
+   "sector": "Ports & shipping",
+   "region": "Attica",
+   "location": "Piraeus",
+   "value_eur": 699000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "has reached €699 million",
+   "value_url": "https://www.naftemporiki.gr/english/2205903/piraeus-port-authority-cost-of-mandatory-phase-i-investments-rises-to-e699-million/?utm_source=rss&utm_medium=rss&utm_campaign=piraeus-port-authority-cost-of-mandatory-phase-i-investments-rises-to-e699-million",
+   "status": "under construction",
+   "date": "2026-12-21",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "naftemporiki.gr",
+     "url": "https://www.naftemporiki.gr/english/2205903/piraeus-port-authority-cost-of-mandatory-phase-i-investments-rises-to-e699-million/?utm_source=rss&utm_medium=rss&utm_campaign=piraeus-port-authority-cost-of-mandatory-phase-i-investments-rises-to-e699-million",
+     "date": "2026-12-21"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 16,
+   "id": "d3c89a7c1aa1",
+   "investor": "VYP Group Ltd (Yoda Plc group)",
+   "parent": "",
+   "project": "Prodea asset disposals as part of hospitality portfolio restructuring",
+   "title": "VYP Group (Yoda Plc group) buys assets from Prodea in portfolio reorganisation",
+   "type": "acquisition",
+   "sector": "Real estate",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 676000000.0,
+   "value_basis": "transaction value",
+   "value_quote": "asset disposals totalling 676 million euros",
+   "value_url": "https://news.gtp.gr/2026/02/04/hospitality-six-key-hotel-deals-underscore-strong-investor-interest-in-greece/",
+   "status": "completed",
+   "date": "2026-02-04",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "ered.gr",
+     "url": "https://ered.gr/en/key-market-players-shaping-major-hotel-deals-in-2025/",
+     "date": ""
+    },
+    {
+     "name": "GTP",
+     "url": "https://news.gtp.gr/2026/02/04/hospitality-six-key-hotel-deals-underscore-strong-investor-interest-in-greece/",
+     "date": "2026-02-04"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 17,
+   "id": "fb9f5696ce21",
+   "investor": "BlackRock, Fiera Capital, Norges Bank Investment Management, Blackstone, OMERS and Greek shipping investors",
+   "parent": "",
+   "project": "57,777,778 new Aktor shares at €11.25 each",
+   "title": "Aktor raises €650m in share capital increase from international and Greek investors",
+   "type": "fund raising",
+   "sector": "Transport & infrastructure",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 650000000.0,
+   "value_basis": "transaction value",
+   "value_quote": "raise 650 million euros through its share capital increase",
+   "value_url": "https://www.naftemporiki.gr/english/2141446/aktor-raises-650-mln-euros-in-capital-increase-backed-by-international-investors/",
+   "status": "approved",
+   "date": "2026-07-22",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2141446/aktor-raises-650-mln-euros-in-capital-increase-backed-by-international-investors/",
+     "date": "2026-07-22"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 18,
+   "id": "187257dc511b",
+   "investor": "Blackstone",
+   "parent": "",
+   "project": "Majority stake in Skroutz, Greek online marketplace",
+   "title": "Blackstone to acquire majority stake in Skroutz from CVC Capital Partners",
+   "type": "acquisition",
+   "sector": "Retail & consumer",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 635000000.0,
+   "value_basis": "transaction value",
+   "value_quote": "values Skroutz at approximately €635 million ($746 million), including debt",
+   "value_url": "https://greekcitytimes.com/2026/05/12/blackstone-acquires-skroutz-greece/",
+   "status": "signed",
+   "date": "2026-05-11",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2108980/blackstone-acquires-skroutz-from-cvc/",
+     "date": "2026-05-11"
+    },
+    {
+     "name": "Greek City Times",
+     "url": "https://greekcitytimes.com/2026/05/12/blackstone-acquires-skroutz-greece/",
+     "date": "2026-05-12"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 19,
+   "id": "7a8cf8865b1b",
+   "investor": "OTE Group",
+   "parent": "",
+   "project": "Fibre-optic and digital infrastructure upgrade, 3.5 million households and businesses by 2030",
+   "title": "OTE plans annual investment of about €600 million in Greek digital infrastructure",
+   "type": "investment plan",
+   "sector": "Tech & data centres",
+   "region": "Nationwide",
+   "location": "",
+   "value_eur": 600000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "annual investment plan of around 600 million euros",
+   "value_url": "https://www.naftemporiki.gr/english/2087018/ote-group-begins-commercialization-of-optical-fiber-services-within-the-framework-of-the-ufbb-project/",
+   "status": "planned",
+   "date": "2026-03-18",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2087018/ote-group-begins-commercialization-of-optical-fiber-services-within-the-framework-of-the-ufbb-project/",
+     "date": "2026-03-18"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 20,
+   "id": "8e0b9bc8a91b",
+   "investor": "TITAN Cement",
+   "parent": "",
+   "project": "Establishment of an SME and construction of a large-scale carbon capture unit at the TITAN plant",
+   "title": "Establishment of an SME and construction of a large-scale carbon capture unit at the TITAN plant",
+   "type": "strategic investment",
+   "sector": "Industry & manufacturing",
+   "region": "Central Greece",
+   "location": "Kamari, Boeotia",
+   "value_eur": 583795381.0,
+   "value_basis": "project budget stated in the decision",
+   "value_quote": "(583.795.381,00 €)",
+   "value_url": "https://diavgeia.gov.gr/doc/ΨΠΚΡ46ΝΛΣΞ-ΘΩΨ",
+   "status": "approved",
+   "date": "2026-09-24",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Diavgeia, ΥΠΟΥΡΓΕΙΟ ΑΝΑΠΤΥΞΗΣ (ΑΔΑ ΨΠΚΡ46ΝΛΣΞ-ΘΩΨ)",
+     "url": "https://diavgeia.gov.gr/doc/ΨΠΚΡ46ΝΛΣΞ-ΘΩΨ",
+     "date": "2026-09-24"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 21,
+   "id": "65aa6958d39e",
+   "investor": "ION",
+   "parent": "",
+   "project": "Land at the Ellinikon for a research and innovation centre and residences",
+   "title": "ION to acquire Ellinikon land from LAMDA for €450 million under accepted binding offer",
+   "type": "acquisition",
+   "sector": "Real estate",
+   "region": "Attica",
+   "location": "The Ellinikon",
+   "value_eur": 450000000.0,
+   "value_basis": "transaction value",
+   "value_quote": "acquire land for €450 million",
+   "value_url": "https://www.naftemporiki.gr/english/2207731/lamda-development-welcomes-2027-with-investments-totaling-e1-6bn/?utm_source=rss&utm_medium=rss&utm_campaign=lamda-development-welcomes-2027-with-investments-totaling-e1-6bn",
+   "status": "announced",
+   "date": "2026-12-24",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2207731/lamda-development-welcomes-2027-with-investments-totaling-e1-6bn/?utm_source=rss&utm_medium=rss&utm_campaign=lamda-development-welcomes-2027-with-investments-totaling-e1-6bn",
+     "date": "2026-12-24"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 22,
+   "id": "58736120b7c5",
+   "investor": "Ella Resorts (HIG Capital investment arm)",
+   "parent": "",
+   "project": "Five additional resorts in Greece and upgrades to existing properties",
+   "title": "Ella Resorts plans €430m for five more Greek resorts and upgrades through 2030",
+   "type": "investment plan",
+   "sector": "Hospitality & tourism",
+   "region": "Several regions",
+   "location": "Kontogialos Beach, near Pelekas, Corfu",
+   "value_eur": 430000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "430 million euros for the development of five additional resorts in Greece",
+   "value_url": "https://news.gtp.gr/2026/11/27/ella-resorts-plans-e680-million-expansion-in-greece-spain-and-italy/",
+   "status": "announced",
+   "date": "2026-11-26",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "GTP (Greek Travel Pages)",
+     "url": "https://news.gtp.gr/2026/11/27/ella-resorts-plans-e680-million-expansion-in-greece-spain-and-italy/",
+     "date": "2026-11-26"
+    },
+    {
+     "name": "GTP",
+     "url": "https://news.gtp.gr/2026/12/23/ella-resorts-sets-the-scene-for-summer-2027-with-new-resort-and-experiences/",
+     "date": "2026-12-23"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 23,
+   "id": "db37f1606601",
+   "investor": "Metlen Energy & Metals",
+   "parent": "",
+   "project": "LEADER Phase 1: integrated bauxite, gallium and alumina production line",
+   "title": "LEADER Phase 1: integrated bauxite, gallium and alumina production line",
+   "type": "strategic investment",
+   "sector": "Industry & manufacturing",
+   "region": "Not stated",
+   "location": "Aluminium of Greece plant",
+   "value_eur": 340624145.18,
+   "value_basis": "project budget stated in the decision",
+   "value_quote": "(340.624.145,18 €)",
+   "value_url": "https://diavgeia.gov.gr/doc/ΨΠΨΨ46ΝΛΣΞ-ΙΦΥ",
+   "status": "approved",
+   "date": "2026-05-14",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema English",
+     "url": "https://en.protothema.gr/2026/05/14/ministry-of-development-gives-green-light-to-landmark-gallium-production-investment/",
+     "date": "2026-05-14"
+    },
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2144047/metlen-signs-long-term-gallium-supply-deal-with-leading-us-technology-company/",
+     "date": "2026-07-29"
+    },
+    {
+     "name": "Diavgeia, ΥΠΟΥΡΓΕΙΟ ΑΝΑΠΤΥΞΗΣ (ΑΔΑ ΨΠΨΨ46ΝΛΣΞ-ΙΦΥ)",
+     "url": "https://diavgeia.gov.gr/doc/ΨΠΨΨ46ΝΛΣΞ-ΙΦΥ",
+     "date": "2026-08-10"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 24,
+   "id": "36c6a75ec770",
+   "investor": "Ionian Hotel Enterprises (Ensofi Group 51%, Olayan Group-affiliated company 49%)",
+   "parent": "",
+   "project": "The Ilisian, former Hilton Athens: Conrad hotel and 55 branded residences",
+   "title": "Ionian Hotel Enterprises completes €340m Ilisian hotel and residences redevelopment in Athens",
+   "type": "new facility",
+   "sector": "Hospitality & tourism",
+   "region": "Attica",
+   "location": "Athens",
+   "value_eur": 340000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "valued at approximately 340 million euros, including the acquisition of the property",
+   "value_url": "https://www.tovima.com/finance/first-owners-take-delivery-of-homes-at-the-ilisian-in-athens/",
+   "status": "operating",
+   "date": "2026-04-23",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "To Vima",
+     "url": "https://www.tovima.com/finance/first-owners-take-delivery-of-homes-at-the-ilisian-in-athens/",
+     "date": "2026-04-23"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 25,
+   "id": "dd20800c9e76",
+   "investor": "Metka",
+   "parent": "",
+   "project": "Metka shares: 25 million new and 5 million existing, 125,236,000 shares admitted",
+   "title": "Metka lists on Athens Stock Exchange, raising €250m in capital increase; Metlen sells shares",
+   "type": "listing or share sale",
+   "sector": "Transport & infrastructure",
+   "region": "Attica",
+   "location": "Athens",
+   "value_eur": 250000000.0,
+   "value_basis": "transaction value",
+   "value_quote": "Metka raised gross proceeds of €250 million",
+   "value_url": "https://www.naftemporiki.gr/english/2194509/metka-makes-athens-stock-exchange-debut-with-e1-25-billion-valuation/?utm_source=rss&utm_medium=rss&utm_campaign=metka-makes-athens-stock-exchange-debut-with-e1-25-billion-valuation",
+   "status": "completed",
+   "date": "2026-11-26",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2194509/metka-makes-athens-stock-exchange-debut-with-e1-25-billion-valuation/?utm_source=rss&utm_medium=rss&utm_campaign=metka-makes-athens-stock-exchange-debut-with-e1-25-billion-valuation",
+     "date": "2026-11-26"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 26,
+   "id": "34385717dea3",
+   "investor": "Sani/Ikos Group",
+   "parent": "",
+   "project": "Ikos Kissamos five-star beachfront resort, 420 rooms, suites and bungalows",
+   "title": "Sani/Ikos Group opens five-star Ikos Kissamos resort in western Crete",
+   "type": "new facility",
+   "sector": "Hospitality & tourism",
+   "region": "Crete",
+   "location": "Kissamos, Crete",
+   "value_eur": 220000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "investment exceeding €220 million",
+   "value_url": "https://en.protothema.gr/2026/05/04/ikos-kissamos-opens-in-crete-the-islands-largest-luxury-hospitality-investment-welcomes-first-guests/",
+   "status": "operating",
+   "date": "2026-05-04",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema English",
+     "url": "https://en.protothema.gr/2026/05/04/ikos-kissamos-opens-in-crete-the-islands-largest-luxury-hospitality-investment-welcomes-first-guests/",
+     "date": "2026-05-04"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 27,
+   "id": "c10991656eaf",
+   "investor": "Invel Real Estate and Prodea Investments",
+   "parent": "",
+   "project": "2,000 flexible living housing units in residential complexes",
+   "title": "Invel Real Estate and Prodea develop 2,000 flexible-living housing units in Athens",
+   "type": "investment plan",
+   "sector": "Real estate",
+   "region": "Attica",
+   "location": "Athens",
+   "value_eur": 215000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "investment worth a total of 215 million euros",
+   "value_url": "https://www.naftemporiki.gr/english/2131575/invel-and-prodea-invest-in-flexible-living/",
+   "status": "under construction",
+   "date": "2026-07-01",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2131575/invel-and-prodea-invest-in-flexible-living/",
+     "date": "2026-07-01"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 28,
+   "id": "7a444797738b",
+   "investor": "MEVGAL",
+   "parent": "",
+   "project": "'Dairy Future' investment programme, expanded production capacity",
+   "title": "MEVGAL invests €161.64 million in 'Dairy Future' programme to expand yoghurt capacity",
+   "type": "investment plan",
+   "sector": "Agri-food",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 161640000.0,
+   "value_basis": "investment budget",
+   "value_quote": "its €161.64 million “Dairy Future” investment programme",
+   "value_url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+   "status": "announced",
+   "date": "2026-12-07",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+     "date": "2026-12-07"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 29,
+   "id": "700338b9833b",
+   "investor": "Kri Kri",
+   "parent": "",
+   "project": "Dairy production capacity expansion plan to 2030",
+   "title": "Kri Kri plans €127 million investment in production capacity through 2030",
+   "type": "investment plan",
+   "sector": "Agri-food",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 127000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "a €127 million plan through to 2030",
+   "value_url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+   "status": "announced",
+   "date": "2026-12-07",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+     "date": "2026-12-07"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 30,
+   "id": "f43827acb7f0",
+   "investor": "MYRINA VILLAGE Tourist and Hotel Enterprises Single-Member S.A.",
+   "parent": "",
+   "project": "PHĀEA-South Crete: Integrated Tourism Development Plan",
+   "title": "PHĀEA-South Crete: Integrated Tourism Development Plan",
+   "type": "strategic investment",
+   "sector": "Hospitality & tourism",
+   "region": "Crete",
+   "location": "South Crete",
+   "value_eur": 121110643.12,
+   "value_basis": "project budget stated in the decision",
+   "value_quote": "συνολικού προϋπολογισμού εκατόν είκοσι ενός εκατομμυρίων εκατόν δέκα χιλιάδων εξακοσίων σαράντα τριών ευρώ και δώδεκα λεπτών (121.110.643,12 €)",
+   "value_url": "https://diavgeia.gov.gr/doc/9ΡΣ846ΝΛΣΞ-0ΣΣ",
+   "status": "approved",
+   "date": "2026-03-11",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Diavgeia, ΥΠΟΥΡΓΕΙΟ ΑΝΑΠΤΥΞΗΣ (ΑΔΑ 9ΡΣ846ΝΛΣΞ-0ΣΣ)",
+     "url": "https://diavgeia.gov.gr/doc/9ΡΣ846ΝΛΣΞ-0ΣΣ",
+     "date": "2026-03-11"
+    },
+    {
+     "name": "Diavgeia, ΔΗΜΟΣ ΒΙΑΝΝΟΥ (ΑΔΑ ΡΖΚΚΩ94-Ξ5Λ)",
+     "url": "https://diavgeia.gov.gr/doc/ΡΖΚΚΩ94-Ξ5Λ",
+     "date": "2026-09-15"
+    },
+    {
+     "name": "Diavgeia, ΠΕΡΙΦΕΡΕΙΑ ΚΡΗΤΗΣ (ΑΔΑ 9ΔΧ17ΛΚ-9ΛΘ)",
+     "url": "https://diavgeia.gov.gr/doc/9ΔΧ17ΛΚ-9ΛΘ",
+     "date": "2026-09-29"
+    },
+    {
+     "name": "Diavgeia, ΠΕΡΙΦΕΡΕΙΑ ΚΡΗΤΗΣ (ΑΔΑ ΨΧΩ47ΛΚ-ΨΚΖ)",
+     "url": "https://diavgeia.gov.gr/doc/ΨΧΩ47ΛΚ-ΨΚΖ",
+     "date": "2026-10-01"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 31,
+   "id": "a499bdc820a1",
+   "investor": "Kolios",
+   "parent": "",
+   "project": "Dairy production capacity expansion in Kilkis",
+   "title": "Kolios invests €85 million in Kilkis dairy production",
+   "type": "investment plan",
+   "sector": "Agri-food",
+   "region": "Central Macedonia",
+   "location": "Kilkis",
+   "value_eur": 85000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "€85 million in investments in Kilkis",
+   "value_url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+   "status": "announced",
+   "date": "2026-12-07",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+     "date": "2026-12-07"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 32,
+   "id": "7451b91071c8",
+   "investor": "Sunlight Group",
+   "parent": "",
+   "project": "New battery box and container production units and four new battery component lines at Sunlight Technosystems",
+   "title": "Sunlight Group completes €75.6m investment at its Sunlight Technosystems plant in Kilkis",
+   "type": "new facility",
+   "sector": "Industry & manufacturing",
+   "region": "Central Macedonia",
+   "location": "Kilkis",
+   "value_eur": 75600000.0,
+   "value_basis": "investment budget",
+   "value_quote": "a €75.6 million strategic investment programme",
+   "value_url": "https://www.naftemporiki.gr/english/2187462/sunlight-group-e75-6-million-strategic-investment-in-kilkis/?utm_source=rss&utm_medium=rss&utm_campaign=sunlight-group-e75-6-million-strategic-investment-in-kilkis",
+   "status": "completed",
+   "date": "2026-11-11",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki",
+     "url": "https://www.naftemporiki.gr/english/2187462/sunlight-group-e75-6-million-strategic-investment-in-kilkis/?utm_source=rss&utm_medium=rss&utm_campaign=sunlight-group-e75-6-million-strategic-investment-in-kilkis",
+     "date": "2026-11-11"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 33,
+   "id": "cc36cb2d670c",
+   "investor": "Trade Estates REIC",
+   "parent": "",
+   "project": "Retail park of about 30,000 sq.m. gross leasable area with big-box stores and a hypermarket",
+   "title": "Trade Estates to develop €75 million retail park at The Ellinikon",
+   "type": "new facility",
+   "sector": "Real estate",
+   "region": "Attica",
+   "location": "Ellinikon",
+   "value_eur": 75000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "total investment by TRADE ESTATES REIC for the development of the Retail Park is estimated at approximately €75 million",
+   "value_url": "https://www.naftemporiki.gr/english/2206755/lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million/?utm_source=rss&utm_medium=rss&utm_campaign=lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million",
+   "status": "planned",
+   "date": "2026-03-19",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2087634/trade-estates-investments-of-132-million-euros-until-2028/",
+     "date": "2026-03-19"
+    },
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2206755/lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million/?utm_source=rss&utm_medium=rss&utm_campaign=lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million",
+     "date": "2026-12-22"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 34,
+   "id": "86b63286ea94",
+   "investor": "AGC investors",
+   "parent": "",
+   "project": "Four Seasons Resort Mykonos, 94 rooms and suites on a 60-acre site",
+   "title": "AGC investors open Four Seasons Resort Mykonos at Kalo Livadi",
+   "type": "new facility",
+   "sector": "Hospitality & tourism",
+   "region": "South Aegean",
+   "location": "Kalo Livadi, Mykonos",
+   "value_eur": 60000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "initial investment estimated at €60 million",
+   "value_url": "https://en.protothema.gr/2026/06/09/major-international-brands-double-down-on-mykonos-as-new-luxury-hospitality-projects-arrive/",
+   "status": "under construction",
+   "date": "2026-06-09",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema English",
+     "url": "https://en.protothema.gr/2026/06/09/major-international-brands-double-down-on-mykonos-as-new-luxury-hospitality-projects-arrive/",
+     "date": "2026-06-09"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 35,
+   "id": "eaaf680bf5fb",
+   "investor": "AKTOR Group",
+   "parent": "",
+   "project": "50% stake in DIORYGA GAS, developer of an LNG floating storage and regasification unit (FSRU)",
+   "title": "AKTOR acquires 50% of Motor Oil's Dioryga Gas floating LNG terminal company",
+   "type": "stake purchase",
+   "sector": "Energy",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 56000000.0,
+   "value_basis": "transaction value",
+   "value_quote": "total consideration for the transaction could reach up to €56 million",
+   "value_url": "https://www.naftemporiki.gr/english/2206611/aktor-group-acquires-50-stake-in-dioryga-gas/?utm_source=rss&utm_medium=rss&utm_campaign=aktor-group-acquires-50-stake-in-dioryga-gas",
+   "status": "signed",
+   "date": "2026-12-22",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2206611/aktor-group-acquires-50-stake-in-dioryga-gas/?utm_source=rss&utm_medium=rss&utm_campaign=aktor-group-acquires-50-stake-in-dioryga-gas",
+     "date": "2026-12-22"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 36,
+   "id": "b6c9d6524544",
+   "investor": "Premier Capital Greece",
+   "parent": "",
+   "project": "Expansion of McDonald's restaurant network, 19 new restaurants",
+   "title": "Premier Capital Greece plans €50m to open 19 new McDonald's restaurants",
+   "type": "investment plan",
+   "sector": "Retail & consumer",
+   "region": "Nationwide",
+   "location": "",
+   "value_eur": 50000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "a €50 million investment programme over the next five years",
+   "value_url": "https://www.naftemporiki.gr/english/2195037/mcdonalds-to-invest-e50m-in-greece-opening-19-new-restaurants/?utm_source=rss&utm_medium=rss&utm_campaign=mcdonalds-to-invest-e50m-in-greece-opening-19-new-restaurants",
+   "status": "announced",
+   "date": "2026-11-27",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2195037/mcdonalds-to-invest-e50m-in-greece-opening-19-new-restaurants/?utm_source=rss&utm_medium=rss&utm_campaign=mcdonalds-to-invest-e50m-in-greece-opening-19-new-restaurants",
+     "date": "2026-11-27"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 37,
+   "id": "1b3a7fb3ae6d",
+   "investor": "Praude Asset Management funds (cornerstone) and other institutional and retail investors",
+   "parent": "",
+   "project": "8,620,000 new Alter Ego Media shares at €5.80 each, listed on Euronext Athens",
+   "title": "Alter Ego Media completes €50 million capital increase with Praude-managed funds as cornerstone investors",
+   "type": "listing or share sale",
+   "sector": "Other",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 50000000.0,
+   "value_basis": "transaction value",
+   "value_quote": "raised approximately €50 million",
+   "value_url": "https://www.tovima.com/finance/alter-ego-media-enters-new-growth-era-after-raising-e50-million/",
+   "status": "completed",
+   "date": "2026-12-11",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2202584/alter-ego-media-successfully-completes-e50-million-capital-increase/?utm_source=rss&utm_medium=rss&utm_campaign=alter-ego-media-successfully-completes-e50-million-capital-increase",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "tovima.com",
+     "url": "https://www.tovima.com/finance/alter-ego-media-successfully-completes-capital-increase-raising-50mlne/",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "tovima.com",
+     "url": "https://www.tovima.com/finance/alter-ego-media-enters-new-growth-era-after-raising-e50-million/",
+     "date": "2026-12-18"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 38,
+   "id": "7304443d6560",
+   "investor": "FAGE",
+   "parent": "",
+   "project": "Expansion of Greek production facilities",
+   "title": "FAGE invests around €46 million in its Greek facilities",
+   "type": "investment plan",
+   "sector": "Agri-food",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 46000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "FAGE is investing around €46 million",
+   "value_url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+   "status": "announced",
+   "date": "2026-12-07",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+     "date": "2026-12-07"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 39,
+   "id": "061d7786b65b",
+   "investor": "Cretan Investment Group (CIG)",
+   "parent": "",
+   "project": "129-room four-star Hilton Garden Inn Athens Syngrou Avenue",
+   "title": "Cretan Investment Group buys Hilton Garden Inn Athens Syngrou in sale-and-leaseback",
+   "type": "acquisition",
+   "sector": "Hospitality & tourism",
+   "region": "Attica",
+   "location": "Syngrou Avenue, Athens",
+   "value_eur": 45000000.0,
+   "value_basis": "transaction value",
+   "value_quote": "valued at approximately 45 million euros",
+   "value_url": "https://news.gtp.gr/2026/02/04/hospitality-six-key-hotel-deals-underscore-strong-investor-interest-in-greece/",
+   "status": "completed",
+   "date": "2026-01-07",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "ered.gr",
+     "url": "https://ered.gr/en/key-market-players-shaping-major-hotel-deals-in-2025/",
+     "date": ""
+    },
+    {
+     "name": "GTP",
+     "url": "https://news.gtp.gr/2026/01/07/cretan-investment-group-acquires-hilton-garden-inn-athens-syggrou-avenue/",
+     "date": "2026-01-07"
+    },
+    {
+     "name": "GTP",
+     "url": "https://news.gtp.gr/2026/02/04/hospitality-six-key-hotel-deals-underscore-strong-investor-interest-in-greece/",
+     "date": "2026-02-04"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 40,
+   "id": "64710757d4c8",
+   "investor": "Premia Properties",
+   "parent": "",
+   "project": "Sfakia A.E. and Drymos A.E., owners of the Mare Monte and Kournas Village hotels (22,340 sq m gross area), to be leased for 20 years to Nordic Leisure Travel Group",
+   "title": "Premia Properties agrees to buy Mare Monte and Kournas Village hotels in Chania, Crete",
+   "type": "acquisition",
+   "sector": "Hospitality & tourism",
+   "region": "Crete",
+   "location": "Georgioupoli, Chania",
+   "value_eur": 39500000.0,
+   "value_basis": "transaction value",
+   "value_quote": "έναντι συνολικού τιμήματος 39,5 εκατ. ευρώ",
+   "value_url": "https://www.topontiki.gr/2026/11/20/business-premia-properties-nees-ependisis-575-ekat-evro-stin-kriti-ke-xenodochiako-chartofilakio-570-ekat-evro/",
+   "status": "signed",
+   "date": "2026-11-20",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "To Pontiki",
+     "url": "https://www.topontiki.gr/2026/11/20/business-premia-properties-nees-ependisis-575-ekat-evro-stin-kriti-ke-xenodochiako-chartofilakio-570-ekat-evro/",
+     "date": "2026-11-20"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 41,
+   "id": "6f9f818093ea",
+   "investor": "Stavros Nendos SA",
+   "parent": "",
+   "project": "New bakery plant",
+   "title": "Stavros Nendos SA builds bakery plant for baguettes and kaiser rolls in Thessaloniki",
+   "type": "new facility",
+   "sector": "Agri-food",
+   "region": "Central Macedonia",
+   "location": "Thessaloniki",
+   "value_eur": 34950000.0,
+   "value_basis": "investment budget",
+   "value_quote": "The €34.95 million project",
+   "value_url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+   "status": "approved",
+   "date": "2026-10-02",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema (English)",
+     "url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+     "date": "2026-10-02"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 42,
+   "id": "260af3d61384",
+   "investor": "Team Fortress",
+   "parent": "",
+   "project": "Data centre",
+   "title": "Team Fortress carries out data centre investment in Ioannina",
+   "type": "new facility",
+   "sector": "Tech & data centres",
+   "region": "Epirus",
+   "location": "Ioannina",
+   "value_eur": 33800000.0,
+   "value_basis": "investment budget",
+   "value_quote": "a similar €33.8 million investment",
+   "value_url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+   "status": "approved",
+   "date": "2026-10-02",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema (English)",
+     "url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+     "date": "2026-10-02"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 43,
+   "id": "7ebb8ab5eb02",
+   "investor": "Trade Estates REIC",
+   "parent": "",
+   "project": "Four horizontal properties for a retail park in The Ellinikon Commercial Hub",
+   "title": "Trade Estates buys Ellinikon retail park properties from Lamda Development's Hellinikon",
+   "type": "acquisition",
+   "sector": "Real estate",
+   "region": "Attica",
+   "location": "The Ellinikon",
+   "value_eur": 31000000.0,
+   "value_basis": "transaction value",
+   "value_quote": "total transaction consideration amounts to €31 million",
+   "value_url": "https://www.naftemporiki.gr/english/2206755/lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million/?utm_source=rss&utm_medium=rss&utm_campaign=lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million",
+   "status": "signed",
+   "date": "2026-12-22",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2206755/lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million/?utm_source=rss&utm_medium=rss&utm_campaign=lamda-development-trade-estates-final-agreement-for-retail-park-at-the-ellinikon-with-total-investment-at-e75-million",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2207731/lamda-development-welcomes-2027-with-investments-totaling-e1-6bn/?utm_source=rss&utm_medium=rss&utm_campaign=lamda-development-welcomes-2027-with-investments-totaling-e1-6bn",
+     "date": "2026-12-24"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 44,
+   "id": "9e6f37ca0a3d",
+   "investor": "Nexus Data",
+   "parent": "",
+   "project": "Data centre",
+   "title": "Nexus Data pursues data centre project in Kastoria",
+   "type": "new facility",
+   "sector": "Tech & data centres",
+   "region": "Western Macedonia",
+   "location": "Kastoria",
+   "value_eur": 26670000.0,
+   "value_basis": "investment budget",
+   "value_quote": "Nexus Data is pursuing a €26.67 million project",
+   "value_url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+   "status": "approved",
+   "date": "2026-10-02",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema (English)",
+     "url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+     "date": "2026-10-02"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 45,
+   "id": "48364a858171",
+   "investor": "Dodoni",
+   "parent": "",
+   "project": "Dairy production capacity expansion",
+   "title": "Dodoni invests more than €25 million to expand dairy production",
+   "type": "investment plan",
+   "sector": "Agri-food",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 25000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "Dodoni, with more than €25 million",
+   "value_url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+   "status": "announced",
+   "date": "2026-12-07",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+     "date": "2026-12-07"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 46,
+   "id": "fa6aaa39baf9",
+   "investor": "General Mills Hellas",
+   "parent": "",
+   "project": "Diversification of output at existing plant",
+   "title": "General Mills Hellas invests to diversify output at its Boeotia plant",
+   "type": "investment plan",
+   "sector": "Agri-food",
+   "region": "Central Greece",
+   "location": "Boeotia",
+   "value_eur": 23580000.0,
+   "value_basis": "investment budget",
+   "value_quote": "is investing €23.58 million to diversify output at its existing plant",
+   "value_url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+   "status": "approved",
+   "date": "2026-10-02",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema (English)",
+     "url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+     "date": "2026-10-02"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 47,
+   "id": "b4f8c44d7e87",
+   "investor": "Thrace Nonwovens & Geosynthetics",
+   "parent": "",
+   "project": "Expansion of nonwoven fabrics plant",
+   "title": "Thrace Nonwovens & Geosynthetics expands nonwoven fabrics plant at Magiko, Xanthi",
+   "type": "investment plan",
+   "sector": "Industry & manufacturing",
+   "region": "Eastern Macedonia and Thrace",
+   "location": "Magiko, Xanthi",
+   "value_eur": 22940000.0,
+   "value_basis": "investment budget",
+   "value_quote": "is investing €22.94 million in expanding its nonwoven fabrics plant",
+   "value_url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+   "status": "approved",
+   "date": "2026-10-02",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema (English)",
+     "url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+     "date": "2026-10-02"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 48,
+   "id": "b2e8ab6b166b",
+   "investor": "Water Science and Technology",
+   "parent": "",
+   "project": "New aluminium bottle plant",
+   "title": "Water Science and Technology builds aluminium bottle plant in Komotini industrial zone",
+   "type": "new facility",
+   "sector": "Industry & manufacturing",
+   "region": "Eastern Macedonia and Thrace",
+   "location": "Komotini, Rhodope",
+   "value_eur": 21770000.0,
+   "value_basis": "investment budget",
+   "value_quote": "The €21.77 million project",
+   "value_url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+   "status": "approved",
+   "date": "2026-10-02",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema (English)",
+     "url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+     "date": "2026-10-02"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 49,
+   "id": "5863692afa67",
+   "investor": "Farma Koukaki",
+   "parent": "",
+   "project": "Dairy production capacity expansion",
+   "title": "Farma Koukaki invests €20 million to expand yoghurt production",
+   "type": "investment plan",
+   "sector": "Agri-food",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 20000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "Farma Koukaki, with €20 million",
+   "value_url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+   "status": "announced",
+   "date": "2026-12-07",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+     "date": "2026-12-07"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 50,
+   "id": "5719980af7ca",
+   "investor": "Maxi",
+   "parent": "",
+   "project": "Expanded toilet paper and related products production",
+   "title": "Maxi invests to raise toilet paper output in Pieria",
+   "type": "investment plan",
+   "sector": "Industry & manufacturing",
+   "region": "Central Macedonia",
+   "location": "Pieria",
+   "value_eur": 16740000.0,
+   "value_basis": "investment budget",
+   "value_quote": "is pursuing a €16.74 million project",
+   "value_url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+   "status": "approved",
+   "date": "2026-10-02",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema (English)",
+     "url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+     "date": "2026-10-02"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 51,
+   "id": "04d65e79f496",
+   "investor": "Chubb Business Services EMEA",
+   "parent": "",
+   "project": "Expansion of existing IT design and development centre",
+   "title": "Chubb Business Services EMEA expands IT design and development centre in Thessaloniki",
+   "type": "investment plan",
+   "sector": "Tech & data centres",
+   "region": "Central Macedonia",
+   "location": "Thessaloniki",
+   "value_eur": 15530000.0,
+   "value_basis": "investment budget",
+   "value_quote": "is spending €15.53 million expanding its existing IT design and development centre",
+   "value_url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+   "status": "approved",
+   "date": "2026-10-02",
+   "origin": "United States",
+   "side": "foreign",
+   "sources": [
+    {
+     "name": "Proto Thema (English)",
+     "url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+     "date": "2026-10-02"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 52,
+   "id": "648fb75a60ce",
+   "investor": "Motor Oil",
+   "parent": "",
+   "project": "Sour water stripper and amine recovery unit at refinery",
+   "title": "Motor Oil expands two refinery units at Agioi Theodoroi, Corinthia",
+   "type": "investment plan",
+   "sector": "Energy",
+   "region": "Peloponnese",
+   "location": "Agioi Theodoroi, Corinthia",
+   "value_eur": 15230000.0,
+   "value_basis": "investment budget",
+   "value_quote": "is investing €15.23 million in Corinthia",
+   "value_url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+   "status": "approved",
+   "date": "2026-10-02",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema (English)",
+     "url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+     "date": "2026-10-02"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 53,
+   "id": "dbdd87be67cd",
+   "investor": "Exalco",
+   "parent": "",
+   "project": "Expanded aluminium extrusion capacity",
+   "title": "Exalco expands aluminium extrusion production capacity in Larissa",
+   "type": "investment plan",
+   "sector": "Industry & manufacturing",
+   "region": "Thessaly",
+   "location": "Larissa",
+   "value_eur": 15180000.0,
+   "value_basis": "investment budget",
+   "value_quote": "is putting €15.18 million into expanding production capacity",
+   "value_url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+   "status": "approved",
+   "date": "2026-10-02",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Proto Thema (English)",
+     "url": "https://en.protothema.gr/2026/10/02/greece-approves-e6-6bn-of-private-investment-set-to-create-21000-jobs/",
+     "date": "2026-10-02"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 54,
+   "id": "b0561ab7cee4",
+   "investor": "FrieslandCampina Hellas",
+   "parent": "",
+   "project": "Dairy production capacity expansion in Patras",
+   "title": "FrieslandCampina Hellas invests more than €10 million in Patras",
+   "type": "investment plan",
+   "sector": "Agri-food",
+   "region": "Western Greece",
+   "location": "Patras",
+   "value_eur": 10000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "with more than €10 million in Patras",
+   "value_url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+   "status": "announced",
+   "date": "2026-12-07",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+     "date": "2026-12-07"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 55,
+   "id": "e1ec94ad90dc",
+   "investor": "Evrofarma",
+   "parent": "",
+   "project": "Dairy production capacity expansion",
+   "title": "Evrofarma invests €7.2 million to expand dairy production",
+   "type": "investment plan",
+   "sector": "Agri-food",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 7200000.0,
+   "value_basis": "investment budget",
+   "value_quote": "Evrofarma, with €7.2 million",
+   "value_url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+   "status": "announced",
+   "date": "2026-12-07",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Naftemporiki English",
+     "url": "https://www.naftemporiki.gr/english/2199413/billion-euro-battle-for-greek-yoghurt-as-global-demand-surges/?utm_source=rss&utm_medium=rss&utm_campaign=billion-euro-battle-for-greek-yoghurt-as-global-demand-surges",
+     "date": "2026-12-07"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 56,
+   "id": "0597c4e011fc",
+   "investor": "Lavipharm",
+   "parent": "",
+   "project": "Manufacturing upgrades and new transdermal systems production line",
+   "title": "Lavipharm invests €7 million in manufacturing, including new transdermal production line",
+   "type": "investment plan",
+   "sector": "Health & pharma",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 7000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "€7 million in manufacturing investments",
+   "value_url": "https://www.naftemporiki.gr/english/2186987/lavipharm-investments-and-acquisitions-drive-growth-and-international-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=lavipharm-investments-and-acquisitions-drive-growth-and-international-expansion",
+   "status": "announced",
+   "date": "2026-11-10",
+   "origin": "Greece",
+   "side": "domestic",
+   "sources": [
+    {
+     "name": "Naftemporiki",
+     "url": "https://www.naftemporiki.gr/english/2186987/lavipharm-investments-and-acquisitions-drive-growth-and-international-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=lavipharm-investments-and-acquisitions-drive-growth-and-international-expansion",
+     "date": "2026-11-10"
+    }
+   ],
+   "earlier": []
+  }
+ ]
+}

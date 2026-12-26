@@ -1,0 +1,2881 @@
+{
+ "about": "Every chart on greece2040.com: canonical page, embed page, PNG and CSV. Free to reuse under CC BY 4.0 with credit to Greece 2040 (greece2040.com).",
+ "licence": "https://creativecommons.org/licenses/by/4.0/",
+ "since": "2026-12-26",
+ "updated": "2026-12-26",
+ "charts": [
+  {
+   "slug": "credit-credit",
+   "src": "pillar",
+   "title": "Bank lending to Greek businesses has grown faster than in the euro area every year since 2022",
+   "sub": "Loans to non-financial corporations, adjusted for sales and securitisation, % change on a year earlier · December of each year, 2012–2025, and September 2026",
+   "source": "ECB Data Portal, BSI dataset, series BSI.M.GR.N.A.A20T.A.I.U2.2240.Z01.A and BSI.M.U2.N.A.A20T.A.I.U2.2240.Z01.A",
+   "source_urls": [
+    "https://data.ecb.europa.eu/data/datasets/BSI"
+   ],
+   "topics": [
+    "public-finances",
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/credit.html#chart-credit",
+   "host_title": "Credit ratings, bond yields and the banks",
+   "current": true,
+   "page": "https://greece2040.com/charts/credit-credit.html",
+   "embed": "https://greece2040.com/charts/embed/credit-credit.html",
+   "png": "https://greece2040.com/charts/img/credit-credit.png",
+   "csv": "https://greece2040.com/charts/data/credit-credit.csv",
+   "first_seen": "2026-12-26",
+   "version": "8390abbfae23",
+   "updated": "2026-12-26",
+   "embed_h": 579,
+   "png_w": 2000,
+   "png_h": 1388
+  },
+  {
+   "slug": "credit-npl",
+   "src": "pillar",
+   "title": "Almost half of Greek bank loans were bad in 2017; by 2025 it was 3%",
+   "sub": "Non-performing loans, % of gross loans · annual, 2008–2025",
+   "source": "IMF Financial Soundness Indicators via World Bank FB.AST.NPER.ZS",
+   "source_urls": [
+    "https://data.worldbank.org/indicator/FB.AST.NPER.ZS?locations=GR"
+   ],
+   "topics": [
+    "public-finances",
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/credit.html#chart-npl",
+   "host_title": "Credit ratings, bond yields and the banks",
+   "current": true,
+   "page": "https://greece2040.com/charts/credit-npl.html",
+   "embed": "https://greece2040.com/charts/embed/credit-npl.html",
+   "png": "https://greece2040.com/charts/img/credit-npl.png",
+   "csv": "https://greece2040.com/charts/data/credit-npl.csv",
+   "first_seen": "2026-12-26",
+   "version": "389e53c87a30",
+   "updated": "2026-12-26",
+   "embed_h": 534,
+   "png_w": 2000,
+   "png_h": 1275
+  },
+  {
+   "slug": "credit-recent",
+   "src": "pillar",
+   "title": "Greek and German 10-year yields since 2022",
+   "sub": "10-year government bond yield, % · monthly averages, Jan 2022 – Oct 2026",
+   "source": "Eurostat irt_lt_mcby_m",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table"
+   ],
+   "topics": [
+    "public-finances",
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/credit.html#chart-recent",
+   "host_title": "Credit ratings, bond yields and the banks",
+   "current": true,
+   "page": "https://greece2040.com/charts/credit-recent.html",
+   "embed": "https://greece2040.com/charts/embed/credit-recent.html",
+   "png": "https://greece2040.com/charts/img/credit-recent.png",
+   "csv": "https://greece2040.com/charts/data/credit-recent.csv",
+   "first_seen": "2026-12-26",
+   "version": "c3df6680d87d",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "credit-spread",
+   "src": "pillar",
+   "title": "The extra yield on Greek 10-year bonds over Germany's fell from 21 points to under 1",
+   "sub": "10-year government bond yield minus Germany's, percentage points · annual averages, 2000–2025",
+   "source": "Eurostat irt_lt_mcby_a (EMU convergence criterion bond yields)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_a/default/table"
+   ],
+   "topics": [
+    "public-finances",
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/credit.html#chart-spread",
+   "host_title": "Credit ratings, bond yields and the banks",
+   "current": true,
+   "page": "https://greece2040.com/charts/credit-spread.html",
+   "embed": "https://greece2040.com/charts/embed/credit-spread.html",
+   "png": "https://greece2040.com/charts/img/credit-spread.png",
+   "csv": "https://greece2040.com/charts/data/credit-spread.csv",
+   "first_seen": "2026-12-26",
+   "version": "8ea911779865",
+   "updated": "2026-12-26",
+   "embed_h": 534,
+   "png_w": 2000,
+   "png_h": 1275
+  },
+  {
+   "slug": "credit-yield",
+   "src": "pillar",
+   "title": "Greek 10-year yields peaked at 29% in the month of the debt restructuring",
+   "sub": "10-year government bond yield, % · monthly averages, Jan 2008 – Oct 2026",
+   "source": "Eurostat irt_lt_mcby_m",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table"
+   ],
+   "topics": [
+    "public-finances",
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/credit.html#chart-yield",
+   "host_title": "Credit ratings, bond yields and the banks",
+   "current": true,
+   "page": "https://greece2040.com/charts/credit-yield.html",
+   "embed": "https://greece2040.com/charts/embed/credit-yield.html",
+   "png": "https://greece2040.com/charts/img/credit-yield.png",
+   "csv": "https://greece2040.com/charts/data/credit-yield.csv",
+   "first_seen": "2026-12-26",
+   "version": "a350696ee7f4",
+   "updated": "2026-12-26",
+   "embed_h": 534,
+   "png_w": 2000,
+   "png_h": 1275
+  },
+  {
+   "slug": "energy-capacity",
+   "src": "pillar",
+   "title": "Solar capacity has taken off since 2020",
+   "sub": "Installed capacity, gigawatts (GW) · 2010–2025",
+   "source": "Ember yearly electricity data",
+   "source_urls": [
+    "https://ember-energy.org/data/yearly-electricity-data/"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/pillars/energy.html#chart-capacity",
+   "host_title": "Greece is almost out of lignite, and now exports electricity",
+   "current": true,
+   "page": "https://greece2040.com/charts/energy-capacity.html",
+   "embed": "https://greece2040.com/charts/embed/energy-capacity.html",
+   "png": "https://greece2040.com/charts/img/energy-capacity.png",
+   "csv": "https://greece2040.com/charts/data/energy-capacity.csv",
+   "first_seen": "2026-12-26",
+   "version": "04aad3cc504c",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "energy-lignite",
+   "src": "pillar",
+   "title": "Lignite's share of Greek electricity has fallen from 54% to under 5%",
+   "sub": "Coal (lignite) share of electricity generation, % · 2010–2025",
+   "source": "Ember yearly electricity data",
+   "source_urls": [
+    "https://ember-energy.org/data/yearly-electricity-data/"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/pillars/energy.html#chart-lignite",
+   "host_title": "Greece is almost out of lignite, and now exports electricity",
+   "current": true,
+   "page": "https://greece2040.com/charts/energy-lignite.html",
+   "embed": "https://greece2040.com/charts/embed/energy-lignite.html",
+   "png": "https://greece2040.com/charts/img/energy-lignite.png",
+   "csv": "https://greece2040.com/charts/data/energy-lignite.csv",
+   "first_seen": "2026-12-26",
+   "version": "deee3d4f71f4",
+   "updated": "2026-12-26",
+   "embed_h": 486,
+   "png_w": 2000,
+   "png_h": 1155
+  },
+  {
+   "slug": "energy-mix",
+   "src": "pillar",
+   "title": "Greek electricity mix: lignite out, wind, solar and gas in",
+   "sub": "Share of electricity generation by source, % · 2010–2025",
+   "source": "Ember yearly electricity data",
+   "source_urls": [
+    "https://ember-energy.org/data/yearly-electricity-data/"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/pillars/energy.html#chart-mix",
+   "host_title": "Greece is almost out of lignite, and now exports electricity",
+   "current": true,
+   "page": "https://greece2040.com/charts/energy-mix.html",
+   "embed": "https://greece2040.com/charts/embed/energy-mix.html",
+   "png": "https://greece2040.com/charts/img/energy-mix.png",
+   "csv": "https://greece2040.com/charts/data/energy-mix.csv",
+   "first_seen": "2026-12-26",
+   "version": "5bec495a3738",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "energy-trade",
+   "src": "pillar",
+   "title": "From importer to exporter",
+   "sub": "Net electricity imports, terawatt-hours (TWh); below zero means net exports · 2010–2025",
+   "source": "Ember yearly electricity data, matching IPTO physical flows for 2025",
+   "source_urls": [
+    "https://ember-energy.org/data/yearly-electricity-data/"
+   ],
+   "topics": [
+    "energy",
+    "trade"
+   ],
+   "host": "https://greece2040.com/pillars/energy.html#chart-trade",
+   "host_title": "Greece is almost out of lignite, and now exports electricity",
+   "current": true,
+   "page": "https://greece2040.com/charts/energy-trade.html",
+   "embed": "https://greece2040.com/charts/embed/energy-trade.html",
+   "png": "https://greece2040.com/charts/img/energy-trade.png",
+   "csv": "https://greece2040.com/charts/data/energy-trade.csv",
+   "first_seen": "2026-12-26",
+   "version": "03f1cce0478d",
+   "updated": "2026-12-26",
+   "embed_h": 468,
+   "png_w": 2000,
+   "png_h": 1110
+  },
+  {
+   "slug": "energy-wholesale",
+   "src": "pillar",
+   "title": "Wholesale power prices, Greece and the EU",
+   "sub": "Average day-ahead wholesale price, euros per megawatt-hour (€/MWh) · 2015–2025",
+   "source": "Ember European wholesale electricity price data",
+   "source_urls": [
+    "https://ember-energy.org/data/european-wholesale-electricity-price-data/"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/pillars/energy.html#chart-wholesale",
+   "host_title": "Greece is almost out of lignite, and now exports electricity",
+   "current": true,
+   "page": "https://greece2040.com/charts/energy-wholesale.html",
+   "embed": "https://greece2040.com/charts/embed/energy-wholesale.html",
+   "png": "https://greece2040.com/charts/img/energy-wholesale.png",
+   "csv": "https://greece2040.com/charts/data/energy-wholesale.csv",
+   "first_seen": "2026-12-26",
+   "version": "f4dea0fe8d1e",
+   "updated": "2026-12-26",
+   "embed_h": 531,
+   "png_w": 2000,
+   "png_h": 1268
+  },
+  {
+   "slug": "energy-ws-eu",
+   "src": "pillar",
+   "title": "Wind and solar: Greece pulled ahead of the EU",
+   "sub": "Wind and solar share of electricity generation, % · 2010–2025",
+   "source": "Ember yearly electricity data",
+   "source_urls": [
+    "https://ember-energy.org/data/yearly-electricity-data/"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/pillars/energy.html#chart-ws-eu",
+   "host_title": "Greece is almost out of lignite, and now exports electricity",
+   "current": true,
+   "page": "https://greece2040.com/charts/energy-ws-eu.html",
+   "embed": "https://greece2040.com/charts/embed/energy-ws-eu.html",
+   "png": "https://greece2040.com/charts/img/energy-ws-eu.png",
+   "csv": "https://greece2040.com/charts/data/energy-ws-eu.csv",
+   "first_seen": "2026-12-26",
+   "version": "a43bba10acaa",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "growth-contrib",
+   "src": "pillar",
+   "title": "Consumers, investment and exports drove growth",
+   "sub": "Contributions to real GDP growth, percentage points, summed over 2021–2025",
+   "source": "Eurostat, nama_10_gdp, unit \"contribution to GDP growth\" (CON_PPCH_PRE)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [
+    "investment",
+    "trade"
+   ],
+   "host": "https://greece2040.com/pillars/growth.html#c-contrib",
+   "host_title": "Greece is growing faster than the euro area",
+   "current": true,
+   "page": "https://greece2040.com/charts/growth-contrib.html",
+   "embed": "https://greece2040.com/charts/embed/growth-contrib.html",
+   "png": "https://greece2040.com/charts/img/growth-contrib.png",
+   "csv": "https://greece2040.com/charts/data/growth-contrib.csv",
+   "first_seen": "2026-12-26",
+   "version": "3264c1d9624b",
+   "updated": "2026-12-26",
+   "embed_h": 534,
+   "png_w": 2000,
+   "png_h": 1275
+  },
+  {
+   "slug": "growth-exp",
+   "src": "pillar",
+   "title": "Greece's exports have nearly doubled as a share of GDP since 2010",
+   "sub": "Exports of goods and services, % of GDP · 2000–2025",
+   "source": "Eurostat, nama_10_gdp, P6, current prices",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [
+    "trade"
+   ],
+   "host": "https://greece2040.com/pillars/growth.html#c-exp",
+   "host_title": "Greece is growing faster than the euro area",
+   "current": true,
+   "page": "https://greece2040.com/charts/growth-exp.html",
+   "embed": "https://greece2040.com/charts/embed/growth-exp.html",
+   "png": "https://greece2040.com/charts/img/growth-exp.png",
+   "csv": "https://greece2040.com/charts/data/growth-exp.csv",
+   "first_seen": "2026-12-26",
+   "version": "08855a82453e",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "growth-gfcf",
+   "src": "pillar",
+   "title": "Greek investment collapsed after 2008 and has climbed back towards the euro-area rate",
+   "sub": "Gross fixed capital formation, % of GDP · 2000–2025",
+   "source": "Eurostat, nama_10_gdp, P51G, current prices",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [
+    "investment"
+   ],
+   "host": "https://greece2040.com/pillars/growth.html#c-gfcf",
+   "host_title": "Greece is growing faster than the euro area",
+   "current": true,
+   "page": "https://greece2040.com/charts/growth-gfcf.html",
+   "embed": "https://greece2040.com/charts/embed/growth-gfcf.html",
+   "png": "https://greece2040.com/charts/img/growth-gfcf.png",
+   "csv": "https://greece2040.com/charts/data/growth-gfcf.csv",
+   "first_seen": "2026-12-26",
+   "version": "a3a3d4602dfa",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "growth-growth",
+   "src": "pillar",
+   "title": "Greece has outgrown the euro area in every year since 2021",
+   "sub": "Real GDP growth, % change on the previous year · 2017–2025",
+   "source": "Eurostat, nama_10_gdp",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/growth.html#c-growth",
+   "host_title": "Greece is growing faster than the euro area",
+   "current": true,
+   "page": "https://greece2040.com/charts/growth-growth.html",
+   "embed": "https://greece2040.com/charts/embed/growth-growth.html",
+   "png": "https://greece2040.com/charts/img/growth-growth.png",
+   "csv": "https://greece2040.com/charts/data/growth-growth.csv",
+   "first_seen": "2026-12-26",
+   "version": "54f9e763a26d",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "growth-level",
+   "src": "pillar",
+   "title": "Greek output has climbed 18% from its 2013 low",
+   "sub": "Real GDP, index 2008 = 100 · 2000–2025",
+   "source": "Eurostat, nama_10_gdp, chain-linked volumes (2020), our index",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/growth.html#c-level",
+   "host_title": "Greece is growing faster than the euro area",
+   "current": true,
+   "page": "https://greece2040.com/charts/growth-level.html",
+   "embed": "https://greece2040.com/charts/embed/growth-level.html",
+   "png": "https://greece2040.com/charts/img/growth-level.png",
+   "csv": "https://greece2040.com/charts/data/growth-level.csv",
+   "first_seen": "2026-12-26",
+   "version": "6478e74f6b6a",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "growth-lp",
+   "src": "pillar",
+   "title": "Greek output per hour, % of the EU average, 2000–2025",
+   "sub": "GDP per hour worked in purchasing power standards, EU27 = 100 · 2000–2025",
+   "source": "Eurostat, nama_10_lp_ulc, NLPR_HW",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/pillars/growth.html#c-lp",
+   "host_title": "Greece is growing faster than the euro area",
+   "current": true,
+   "page": "https://greece2040.com/charts/growth-lp.html",
+   "embed": "https://greece2040.com/charts/embed/growth-lp.html",
+   "png": "https://greece2040.com/charts/img/growth-lp.png",
+   "csv": "https://greece2040.com/charts/data/growth-lp.csv",
+   "first_seen": "2026-12-26",
+   "version": "e471b34d1b7d",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "growth-man",
+   "src": "pillar",
+   "title": "Greek factories have outgrown the euro area since 2021",
+   "sub": "Manufacturing production volume, index 2021 = 100, calendar adjusted · 2010–2025",
+   "source": "Eurostat, sts_inpr_a",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_a/default/table"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/growth.html#c-man",
+   "host_title": "Greece is growing faster than the euro area",
+   "current": true,
+   "page": "https://greece2040.com/charts/growth-man.html",
+   "embed": "https://greece2040.com/charts/embed/growth-man.html",
+   "png": "https://greece2040.com/charts/img/growth-man.png",
+   "csv": "https://greece2040.com/charts/data/growth-man.csv",
+   "first_seen": "2026-12-26",
+   "version": "3cfc56f8a1fa",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "growth-outlook",
+   "src": "pillar",
+   "title": "Greek growth is forecast to stay above the euro area",
+   "sub": "Real GDP growth, % · actual 2022–2025, European Commission forecast 2026–2028 (dashed)",
+   "source": "Eurostat nama_10_gdp (actual); European Commission Autumn 2026 forecast (2026–2028)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+    "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/greece/economic-forecast-greece_en"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/growth.html#c-outlook",
+   "host_title": "Greece is growing faster than the euro area",
+   "current": true,
+   "page": "https://greece2040.com/charts/growth-outlook.html",
+   "embed": "https://greece2040.com/charts/embed/growth-outlook.html",
+   "png": "https://greece2040.com/charts/img/growth-outlook.png",
+   "csv": "https://greece2040.com/charts/data/growth-outlook.csv",
+   "first_seen": "2026-12-26",
+   "version": "d6897a21a0f9",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "growth-pps",
+   "src": "pillar",
+   "title": "Greek income per head is climbing back towards the EU average",
+   "sub": "GDP per head in purchasing power standards, EU27 = 100 · 2000–2025",
+   "source": "Eurostat, nama_10_pc",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/pillars/growth.html#c-pps",
+   "host_title": "Greece is growing faster than the euro area",
+   "current": true,
+   "page": "https://greece2040.com/charts/growth-pps.html",
+   "embed": "https://greece2040.com/charts/embed/growth-pps.html",
+   "png": "https://greece2040.com/charts/img/growth-pps.png",
+   "csv": "https://greece2040.com/charts/data/growth-pps.csv",
+   "first_seen": "2026-12-26",
+   "version": "3a24cf7eb845",
+   "updated": "2026-12-26",
+   "embed_h": 534,
+   "png_w": 2000,
+   "png_h": 1275
+  },
+  {
+   "slug": "health-avoid",
+   "src": "pillar",
+   "title": "Avoidable deaths in Greece are back below pre-pandemic levels",
+   "sub": "Preventable plus treatable deaths under 75, per 100,000 people, age-standardised · 2011–2023",
+   "source": "Eurostat, hlth_cd_apr",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_apr/default/table"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/health.html#chart-avoid",
+   "host_title": "Health and life expectancy",
+   "current": true,
+   "page": "https://greece2040.com/charts/health-avoid.html",
+   "embed": "https://greece2040.com/charts/embed/health-avoid.html",
+   "png": "https://greece2040.com/charts/img/health-avoid.png",
+   "csv": "https://greece2040.com/charts/data/health-avoid.csv",
+   "first_seen": "2026-12-26",
+   "version": "4b79b2f7ed72",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "health-gdp",
+   "src": "pillar",
+   "title": "Health spending has risen from its 2014 low of 7.9% of GDP",
+   "sub": "Current health expenditure, all payers, % of GDP · 2010–2024",
+   "source": "Eurostat, hlth_sha11_hf",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/hlth_sha11_hf/default/table"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/health.html#chart-gdp",
+   "host_title": "Health and life expectancy",
+   "current": true,
+   "page": "https://greece2040.com/charts/health-gdp.html",
+   "embed": "https://greece2040.com/charts/embed/health-gdp.html",
+   "png": "https://greece2040.com/charts/img/health-gdp.png",
+   "csv": "https://greece2040.com/charts/data/health-gdp.csv",
+   "first_seen": "2026-12-26",
+   "version": "a569bf7e20ca",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "health-le",
+   "src": "pillar",
+   "title": "Life expectancy in Greece has been above the EU average every year since 2005",
+   "sub": "Life expectancy at birth, years · 2005–2024",
+   "source": "Eurostat, demo_mlexpec",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/health.html#chart-le",
+   "host_title": "Health and life expectancy",
+   "current": true,
+   "page": "https://greece2040.com/charts/health-le.html",
+   "embed": "https://greece2040.com/charts/embed/health-le.html",
+   "png": "https://greece2040.com/charts/img/health-le.png",
+   "csv": "https://greece2040.com/charts/data/health-le.csv",
+   "first_seen": "2026-12-26",
+   "version": "de562e411798",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "health-staff",
+   "src": "pillar",
+   "title": "Greece has about 50% more doctors than the EU average",
+   "sub": "Doctors and nurses per 1,000 people · 2023 or nearest year",
+   "source": "OECD and European Observatory on Health Systems and Policies, Greece: Country Health Profile 2025, from OECD Data Explorer",
+   "source_urls": [
+    "https://health.ec.europa.eu/document/download/b9b4092c-b357-4ae3-8d82-d9a252e7e159_en?filename=2025_chp_gr_english.pdf"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/health.html#chart-staff",
+   "host_title": "Health and life expectancy",
+   "current": true,
+   "page": "https://greece2040.com/charts/health-staff.html",
+   "embed": "https://greece2040.com/charts/embed/health-staff.html",
+   "png": "https://greece2040.com/charts/img/health-staff.png",
+   "csv": "https://greece2040.com/charts/data/health-staff.csv",
+   "first_seen": "2026-12-26",
+   "version": "b86eeef4410e",
+   "updated": "2026-12-26",
+   "embed_h": 531,
+   "png_w": 2000,
+   "png_h": 1268
+  },
+  {
+   "slug": "infrastructure-aia",
+   "src": "pillar",
+   "title": "Athens airport passed 34 million passengers in 2025",
+   "sub": "Passengers per year, millions · 2015–2025",
+   "source": "Athens International Airport traffic statistics; 2025 per AIA via Greek Reporter",
+   "source_urls": [],
+   "topics": [
+    "tourism"
+   ],
+   "host": "https://greece2040.com/pillars/infrastructure.html#chart-aia",
+   "host_title": "Infrastructure and big projects",
+   "current": true,
+   "page": "https://greece2040.com/charts/infrastructure-aia.html",
+   "embed": "https://greece2040.com/charts/embed/infrastructure-aia.html",
+   "png": "https://greece2040.com/charts/img/infrastructure-aia.png",
+   "csv": "https://greece2040.com/charts/data/infrastructure-aia.csv",
+   "first_seen": "2026-12-26",
+   "version": "6d7661d34901",
+   "updated": "2026-12-26",
+   "embed_h": 468,
+   "png_w": 2000,
+   "png_h": 1110
+  },
+  {
+   "slug": "infrastructure-govinv",
+   "src": "pillar",
+   "title": "Greek public investment has risen above the euro-area level",
+   "sub": "General government gross fixed capital formation, % of GDP · 2005–2025",
+   "source": "Eurostat gov_10a_main",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en"
+   ],
+   "topics": [
+    "investment"
+   ],
+   "host": "https://greece2040.com/pillars/infrastructure.html#chart-govinv",
+   "host_title": "Infrastructure and big projects",
+   "current": true,
+   "page": "https://greece2040.com/charts/infrastructure-govinv.html",
+   "embed": "https://greece2040.com/charts/embed/infrastructure-govinv.html",
+   "png": "https://greece2040.com/charts/img/infrastructure-govinv.png",
+   "csv": "https://greece2040.com/charts/data/infrastructure-govinv.csv",
+   "first_seen": "2026-12-26",
+   "version": "ef0b58933623",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "infrastructure-output",
+   "src": "pillar",
+   "title": "Construction output has risen by about half since 2021",
+   "sub": "Production in construction, index 2021=100, calendar adjusted · 2005–2025",
+   "source": "Eurostat sts_copr_a",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/sts_copr_a/default/table?lang=en"
+   ],
+   "topics": [
+    "property"
+   ],
+   "host": "https://greece2040.com/pillars/infrastructure.html#chart-output",
+   "host_title": "Infrastructure and big projects",
+   "current": true,
+   "page": "https://greece2040.com/charts/infrastructure-output.html",
+   "embed": "https://greece2040.com/charts/embed/infrastructure-output.html",
+   "png": "https://greece2040.com/charts/img/infrastructure-output.png",
+   "csv": "https://greece2040.com/charts/data/infrastructure-output.csv",
+   "first_seen": "2026-12-26",
+   "version": "2f16d95d4051",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "infrastructure-permits",
+   "src": "pillar",
+   "title": "New homes permitted: from near zero back to the 2010 level",
+   "sub": "Dwellings in building permits issued, thousands · 2005–2025",
+   "source": "Eurostat sts_cobp_a, from ELSTAT",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/sts_cobp_a/default/table?lang=en"
+   ],
+   "topics": [
+    "property"
+   ],
+   "host": "https://greece2040.com/pillars/infrastructure.html#chart-permits",
+   "host_title": "Infrastructure and big projects",
+   "current": true,
+   "page": "https://greece2040.com/charts/infrastructure-permits.html",
+   "embed": "https://greece2040.com/charts/embed/infrastructure-permits.html",
+   "png": "https://greece2040.com/charts/img/infrastructure-permits.png",
+   "csv": "https://greece2040.com/charts/data/infrastructure-permits.csv",
+   "first_seen": "2026-12-26",
+   "version": "2a9b7912ca45",
+   "updated": "2026-12-26",
+   "embed_h": 468,
+   "png_w": 2000,
+   "png_h": 1110
+  },
+  {
+   "slug": "investment-countries",
+   "src": "pillar",
+   "title": "The UK sent the most money into Greece in 2025",
+   "sub": "Net FDI inflows into Greece by immediate investor country, € million · 2025 (provisional)",
+   "source": "Bank of Greece, net FDI flows in Greece by geographical allocation",
+   "source_urls": [
+    "https://www.bankofgreece.gr/RelatedDocuments/BPM6_FDI_HOME_BY_COUNTRY.xls"
+   ],
+   "topics": [
+    "investment"
+   ],
+   "host": "https://greece2040.com/pillars/investment.html#chart-countries",
+   "host_title": "Foreign direct investment in Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/investment-countries.html",
+   "embed": "https://greece2040.com/charts/embed/investment-countries.html",
+   "png": "https://greece2040.com/charts/img/investment-countries.png",
+   "csv": "https://greece2040.com/charts/data/investment-countries.csv",
+   "first_seen": "2026-12-26",
+   "version": "65007162bd84",
+   "updated": "2026-12-26",
+   "embed_h": 541,
+   "png_w": 2000,
+   "png_h": 1293
+  },
+  {
+   "slug": "investment-flows",
+   "src": "pillar",
+   "title": "Net foreign direct investment into Greece reached €12.6bn in 2025",
+   "sub": "Net inflows of direct investment into Greece, € billion · 2015–2025",
+   "source": "Eurostat bop_fdi6_flow, data reported by the Bank of Greece",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/bop_fdi6_flow/default/table"
+   ],
+   "topics": [
+    "investment"
+   ],
+   "host": "https://greece2040.com/pillars/investment.html#chart-flows",
+   "host_title": "Foreign direct investment in Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/investment-flows.html",
+   "embed": "https://greece2040.com/charts/embed/investment-flows.html",
+   "png": "https://greece2040.com/charts/img/investment-flows.png",
+   "csv": "https://greece2040.com/charts/data/investment-flows.csv",
+   "first_seen": "2026-12-26",
+   "version": "8734237e163b",
+   "updated": "2026-12-26",
+   "embed_h": 489,
+   "png_w": 2000,
+   "png_h": 1163
+  },
+  {
+   "slug": "investment-sectors",
+   "src": "pillar",
+   "title": "Electricity, real estate and finance led 2025's inflows",
+   "sub": "Net FDI inflows into Greece by sector of the Greek company, € million · 2025 (provisional)",
+   "source": "Bank of Greece, net FDI flows in Greece by industry",
+   "source_urls": [
+    "https://www.bankofgreece.gr/RelatedDocuments/BPM6_FDI_HOME_BY_ACTIVITY.xls"
+   ],
+   "topics": [
+    "investment",
+    "property",
+    "energy"
+   ],
+   "host": "https://greece2040.com/pillars/investment.html#chart-sectors",
+   "host_title": "Foreign direct investment in Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/investment-sectors.html",
+   "embed": "https://greece2040.com/charts/embed/investment-sectors.html",
+   "png": "https://greece2040.com/charts/img/investment-sectors.png",
+   "csv": "https://greece2040.com/charts/data/investment-sectors.csv",
+   "first_seen": "2026-12-26",
+   "version": "c2ef24437c04",
+   "updated": "2026-12-26",
+   "embed_h": 541,
+   "png_w": 2000,
+   "png_h": 1293
+  },
+  {
+   "slug": "investment-stock",
+   "src": "pillar",
+   "title": "Foreign-owned capital has nearly tripled as a share of the economy since 2015",
+   "sub": "Inward FDI stock in Greece, % of GDP · 2013–2025",
+   "source": "Eurostat bop_fdi6_pos and nama_10_gdp; ratio calculated by Greece 2040",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/bop_fdi6_pos/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [
+    "investment"
+   ],
+   "host": "https://greece2040.com/pillars/investment.html#chart-stock",
+   "host_title": "Foreign direct investment in Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/investment-stock.html",
+   "embed": "https://greece2040.com/charts/embed/investment-stock.html",
+   "png": "https://greece2040.com/charts/img/investment-stock.png",
+   "csv": "https://greece2040.com/charts/data/investment-stock.csv",
+   "first_seen": "2026-12-26",
+   "version": "1d54488b2322",
+   "updated": "2026-12-26",
+   "embed_h": 489,
+   "png_w": 2000,
+   "png_h": 1163
+  },
+  {
+   "slug": "investment-type",
+   "src": "pillar",
+   "title": "Takeovers made up 41% of 2025's foreign direct investment",
+   "sub": "Composition of net FDI inflows into Greece, % of total · 2025 (provisional)",
+   "source": "Bank of Greece, Foreign Direct Investment 2025 at a glance (Oct 2026)",
+   "source_urls": [
+    "https://www.bankofgreece.gr/en/statistics/external-sector/direct-investment"
+   ],
+   "topics": [
+    "investment"
+   ],
+   "host": "https://greece2040.com/pillars/investment.html#chart-type",
+   "host_title": "Foreign direct investment in Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/investment-type.html",
+   "embed": "https://greece2040.com/charts/embed/investment-type.html",
+   "png": "https://greece2040.com/charts/img/investment-type.png",
+   "csv": "https://greece2040.com/charts/data/investment-type.csv",
+   "first_seen": "2026-12-26",
+   "version": "3a68e99e8b8c",
+   "updated": "2026-12-26",
+   "embed_h": 365,
+   "png_w": 2000,
+   "png_h": 853
+  },
+  {
+   "slug": "investment-ultimate",
+   "src": "pillar",
+   "title": "Switzerland, the UK and Germany are the largest ultimate owners",
+   "sub": "Inward FDI stock in Greece by ultimate investor country, € billion · end-2025",
+   "source": "Eurostat bop_fdi6_pos, ultimate counterpart",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/bop_fdi6_pos/default/table"
+   ],
+   "topics": [
+    "investment"
+   ],
+   "host": "https://greece2040.com/pillars/investment.html#chart-ultimate",
+   "host_title": "Foreign direct investment in Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/investment-ultimate.html",
+   "embed": "https://greece2040.com/charts/embed/investment-ultimate.html",
+   "png": "https://greece2040.com/charts/img/investment-ultimate.png",
+   "csv": "https://greece2040.com/charts/data/investment-ultimate.csv",
+   "first_seen": "2026-12-26",
+   "version": "78fa8b32ba5a",
+   "updated": "2026-12-26",
+   "embed_h": 541,
+   "png_w": 2000,
+   "png_h": 1293
+  },
+  {
+   "slug": "jobs-employment",
+   "src": "pillar",
+   "title": "The employment rate has risen 18.5 points since 2013",
+   "sub": "Employed people as % of the population aged 20–64 · 2009–2025 (axis starts at 50%)",
+   "source": "Eurostat lfsi_emp_a; series break in 2021",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table?lang=en"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/jobs.html#chart-employment",
+   "host_title": "Jobs, unemployment and wages",
+   "current": true,
+   "page": "https://greece2040.com/charts/jobs-employment.html",
+   "embed": "https://greece2040.com/charts/embed/jobs-employment.html",
+   "png": "https://greece2040.com/charts/img/jobs-employment.png",
+   "csv": "https://greece2040.com/charts/data/jobs-employment.csv",
+   "first_seen": "2026-12-26",
+   "version": "6ceff7e34e67",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "jobs-ltu",
+   "src": "pillar",
+   "title": "Long-term unemployment has fallen by more than two thirds since 2014",
+   "sub": "Unemployed for 12 months or more, % of the labour force aged 15–74 · 2009–2025",
+   "source": "Eurostat une_ltu_a",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/une_ltu_a/default/table?lang=en"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/jobs.html#chart-ltu",
+   "host_title": "Jobs, unemployment and wages",
+   "current": true,
+   "page": "https://greece2040.com/charts/jobs-ltu.html",
+   "embed": "https://greece2040.com/charts/embed/jobs-ltu.html",
+   "png": "https://greece2040.com/charts/img/jobs-ltu.png",
+   "csv": "https://greece2040.com/charts/data/jobs-ltu.csv",
+   "first_seen": "2026-12-26",
+   "version": "b8f93041b1fc",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "jobs-monthly",
+   "src": "pillar",
+   "title": "The monthly unemployment rate is trending down",
+   "sub": "Unemployment rate, % of the labour force, seasonally adjusted, monthly · Jan 2025–Sep 2026",
+   "source": "Eurostat une_rt_m",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/jobs.html#chart-monthly",
+   "host_title": "Jobs, unemployment and wages",
+   "current": true,
+   "page": "https://greece2040.com/charts/jobs-monthly.html",
+   "embed": "https://greece2040.com/charts/embed/jobs-monthly.html",
+   "png": "https://greece2040.com/charts/img/jobs-monthly.png",
+   "csv": "https://greece2040.com/charts/data/jobs-monthly.csv",
+   "first_seen": "2026-12-26",
+   "version": "d4ab299d1eca",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "jobs-mw-real",
+   "src": "pillar",
+   "title": "The minimum wage, nominal and after inflation",
+   "sub": "Minimum wage, € a month, average over each year: nominal, and in 2025 prices · 2012–2026 (2026 = January–October)",
+   "source": "Greece 2040 calculation from the statutory rates and Eurostat HICP prc_hicp_minr",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/jobs.html#chart-mw-real",
+   "host_title": "Jobs, unemployment and wages",
+   "current": true,
+   "page": "https://greece2040.com/charts/jobs-mw-real.html",
+   "embed": "https://greece2040.com/charts/embed/jobs-mw-real.html",
+   "png": "https://greece2040.com/charts/img/jobs-mw-real.png",
+   "csv": "https://greece2040.com/charts/data/jobs-mw-real.csv",
+   "first_seen": "2026-12-26",
+   "version": "e2e992d41a45",
+   "updated": "2026-12-26",
+   "embed_h": 513,
+   "png_w": 2000,
+   "png_h": 1223
+  },
+  {
+   "slug": "jobs-mw-steps",
+   "src": "pillar",
+   "title": "Seven rises since 2019 have taken the minimum wage from €586 to €920",
+   "sub": "Statutory minimum wage, € a month gross, paid 14 times a year, at each change · 2011–2026",
+   "source": "Eurostat earn_mw_cur converted to 14 payments; Ministerial Decision 8934/2026 for April 2026",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table?lang=en"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/jobs.html#chart-mw-steps",
+   "host_title": "Jobs, unemployment and wages",
+   "current": true,
+   "page": "https://greece2040.com/charts/jobs-mw-steps.html",
+   "embed": "https://greece2040.com/charts/embed/jobs-mw-steps.html",
+   "png": "https://greece2040.com/charts/img/jobs-mw-steps.png",
+   "csv": "https://greece2040.com/charts/data/jobs-mw-steps.csv",
+   "first_seen": "2026-12-26",
+   "version": "ed386bb35802",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "jobs-neet",
+   "src": "pillar",
+   "title": "The NEET rate has more than halved since 2013",
+   "sub": "Young people aged 15–29 not in employment, education or training, % of the age group · 2008–2025",
+   "source": "Eurostat edat_lfse_20; series breaks in 2021 and 2024",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_20/default/table?lang=en"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/jobs.html#chart-neet",
+   "host_title": "Jobs, unemployment and wages",
+   "current": true,
+   "page": "https://greece2040.com/charts/jobs-neet.html",
+   "embed": "https://greece2040.com/charts/embed/jobs-neet.html",
+   "png": "https://greece2040.com/charts/img/jobs-neet.png",
+   "csv": "https://greece2040.com/charts/data/jobs-neet.csv",
+   "first_seen": "2026-12-26",
+   "version": "f618b14ac178",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "jobs-unemployment",
+   "src": "pillar",
+   "title": "Greek unemployment has fallen to within 2.5 points of the euro area",
+   "sub": "Unemployment rate, % of the labour force aged 15–74, annual average · 2009–2025",
+   "source": "Eurostat une_rt_a, euro area of 21 countries",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=en"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/jobs.html#chart-unemployment",
+   "host_title": "Jobs, unemployment and wages",
+   "current": true,
+   "page": "https://greece2040.com/charts/jobs-unemployment.html",
+   "embed": "https://greece2040.com/charts/embed/jobs-unemployment.html",
+   "png": "https://greece2040.com/charts/img/jobs-unemployment.png",
+   "csv": "https://greece2040.com/charts/data/jobs-unemployment.csv",
+   "first_seen": "2026-12-26",
+   "version": "6d189325e580",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "jobs-women",
+   "src": "pillar",
+   "title": "Greek women's employment has climbed fastest since 2019",
+   "sub": "Employment rate of women, % of women aged 20–64 · 2009–2025 (axis starts at 40%)",
+   "source": "Eurostat lfsi_emp_a",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table?lang=en"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/jobs.html#chart-women",
+   "host_title": "Jobs, unemployment and wages",
+   "current": true,
+   "page": "https://greece2040.com/charts/jobs-women.html",
+   "embed": "https://greece2040.com/charts/embed/jobs-women.html",
+   "png": "https://greece2040.com/charts/img/jobs-women.png",
+   "csv": "https://greece2040.com/charts/data/jobs-women.csv",
+   "first_seen": "2026-12-26",
+   "version": "1c6a792ae389",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "jobs-youth",
+   "src": "pillar",
+   "title": "Youth unemployment is now within four points of the EU",
+   "sub": "Unemployment rate, % of the labour force aged 15–24, annual average · 2009–2025",
+   "source": "Eurostat une_rt_a",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=en"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/jobs.html#chart-youth",
+   "host_title": "Jobs, unemployment and wages",
+   "current": true,
+   "page": "https://greece2040.com/charts/jobs-youth.html",
+   "embed": "https://greece2040.com/charts/embed/jobs-youth.html",
+   "png": "https://greece2040.com/charts/img/jobs-youth.png",
+   "csv": "https://greece2040.com/charts/data/jobs-youth.csv",
+   "first_seen": "2026-12-26",
+   "version": "a73a1408499b",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "public-finances-balance",
+   "src": "pillar",
+   "title": "The budget balance went from −15.4% in 2009 to +2.0% in 2025",
+   "sub": "General government net lending (+) or net borrowing (−), % of GDP · 2008–2025",
+   "source": "Eurostat gov_10dd_edpt1, October 2026 EDP notification",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table"
+   ],
+   "topics": [
+    "public-finances",
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/public-finances.html#chart-balance",
+   "host_title": "Greek public debt and the budget",
+   "current": true,
+   "page": "https://greece2040.com/charts/public-finances-balance.html",
+   "embed": "https://greece2040.com/charts/embed/public-finances-balance.html",
+   "png": "https://greece2040.com/charts/img/public-finances-balance.png",
+   "csv": "https://greece2040.com/charts/data/public-finances-balance.csv",
+   "first_seen": "2026-12-26",
+   "version": "df459275ff18",
+   "updated": "2026-12-26",
+   "embed_h": 507,
+   "png_w": 2000,
+   "png_h": 1208
+  },
+  {
+   "slug": "public-finances-comp",
+   "src": "pillar",
+   "title": "Euro-area rescue loans are still the largest part of central government debt",
+   "sub": "Central government debt by instrument, € billion · 31 Oct 2026",
+   "source": "Ministry of Finance, 2027 Budget Explanatory Report, Table 4.4",
+   "source_urls": [
+    "https://minfin.gov.gr/kratikos-proypologismos-2027/"
+   ],
+   "topics": [
+    "public-finances",
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/public-finances.html#chart-comp",
+   "host_title": "Greek public debt and the budget",
+   "current": true,
+   "page": "https://greece2040.com/charts/public-finances-comp.html",
+   "embed": "https://greece2040.com/charts/embed/public-finances-comp.html",
+   "png": "https://greece2040.com/charts/img/public-finances-comp.png",
+   "csv": "https://greece2040.com/charts/data/public-finances-comp.csv",
+   "first_seen": "2026-12-26",
+   "version": "db78a8fc862b",
+   "updated": "2026-12-26",
+   "embed_h": 469,
+   "png_w": 2000,
+   "png_h": 1113
+  },
+  {
+   "slug": "public-finances-debt",
+   "src": "pillar",
+   "title": "Greek public debt rose to 209.4% of GDP in 2020 and has since fallen to 145.4%",
+   "sub": "General government gross debt, % of GDP · 2000–2025, annual",
+   "source": "Eurostat gov_10dd_edpt1, October 2026 EDP notification",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table"
+   ],
+   "topics": [
+    "public-finances"
+   ],
+   "host": "https://greece2040.com/pillars/public-finances.html#chart-debt",
+   "host_title": "Greek public debt and the budget",
+   "current": true,
+   "page": "https://greece2040.com/charts/public-finances-debt.html",
+   "embed": "https://greece2040.com/charts/embed/public-finances-debt.html",
+   "png": "https://greece2040.com/charts/img/public-finances-debt.png",
+   "csv": "https://greece2040.com/charts/data/public-finances-debt.csv",
+   "first_seen": "2026-12-26",
+   "version": "5eccfbcb2589",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "public-finances-drivers",
+   "src": "pillar",
+   "title": "Growth and inflation did most of the work",
+   "sub": "Contribution to the change in the debt ratio, percentage points of GDP, sum of 2021–2025 · negative = reduces debt",
+   "source": "Greece 2040 calculation from Eurostat gov_10dd_edpt1 (debt, net lending, interest) and nama_10_gdp (nominal GDP, real growth)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [
+    "public-finances"
+   ],
+   "host": "https://greece2040.com/pillars/public-finances.html#chart-drivers",
+   "host_title": "Greek public debt and the budget",
+   "current": true,
+   "page": "https://greece2040.com/charts/public-finances-drivers.html",
+   "embed": "https://greece2040.com/charts/embed/public-finances-drivers.html",
+   "png": "https://greece2040.com/charts/img/public-finances-drivers.png",
+   "csv": "https://greece2040.com/charts/data/public-finances-drivers.csv",
+   "first_seen": "2026-12-26",
+   "version": "c02c62b80ebe",
+   "updated": "2026-12-26",
+   "embed_h": 526,
+   "png_w": 2000,
+   "png_h": 1255
+  },
+  {
+   "slug": "public-finances-euros",
+   "src": "pillar",
+   "title": "Debt in euros was flat after 2020 while the economy grew by half",
+   "sub": "General government gross debt and nominal GDP, € billion, current prices · 2007–2025",
+   "source": "Eurostat gov_10dd_edpt1 (debt) and nama_10_gdp",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [
+    "public-finances"
+   ],
+   "host": "https://greece2040.com/pillars/public-finances.html#chart-euros",
+   "host_title": "Greek public debt and the budget",
+   "current": true,
+   "page": "https://greece2040.com/charts/public-finances-euros.html",
+   "embed": "https://greece2040.com/charts/embed/public-finances-euros.html",
+   "png": "https://greece2040.com/charts/img/public-finances-euros.png",
+   "csv": "https://greece2040.com/charts/data/public-finances-euros.csv",
+   "first_seen": "2026-12-26",
+   "version": "cbb11e995e6a",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "public-finances-forecast",
+   "src": "pillar",
+   "title": "Forecasters see Greek debt falling towards 110–130% of GDP",
+   "sub": "General government gross debt, % of GDP · actual 2022–2025, forecasts 2026–2031 (dashed)",
+   "source": "Eurostat gov_10dd_edpt1 (actual); IMF World Economic Outlook, Oct 2026; European Commission Autumn 2026 forecast (17 Nov 2026); Greek Ministry of Finance, 2027 State Budget (20 Nov",
+   "source_urls": [
+    "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/GRC",
+    "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/greece/economic-forecast-greece_en",
+    "https://minfin.gov.gr/kratikos-proypologismos-2027/"
+   ],
+   "topics": [
+    "public-finances"
+   ],
+   "host": "https://greece2040.com/pillars/public-finances.html#chart-forecast",
+   "host_title": "Greek public debt and the budget",
+   "current": true,
+   "page": "https://greece2040.com/charts/public-finances-forecast.html",
+   "embed": "https://greece2040.com/charts/embed/public-finances-forecast.html",
+   "png": "https://greece2040.com/charts/img/public-finances-forecast.png",
+   "csv": "https://greece2040.com/charts/data/public-finances-forecast.csv",
+   "first_seen": "2026-12-26",
+   "version": "5d1452de0157",
+   "updated": "2026-12-26",
+   "embed_h": 552,
+   "png_w": 2000,
+   "png_h": 1320
+  },
+  {
+   "slug": "public-finances-interest",
+   "src": "pillar",
+   "title": "Greece's interest bill has fallen to 3.1% of GDP from 7.7% in 2011",
+   "sub": "Interest payable by general government, % of GDP · 2008–2025",
+   "source": "Eurostat gov_10dd_edpt1 (D41, interest payable, accrual basis), October 2026 EDP notification",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table"
+   ],
+   "topics": [
+    "public-finances"
+   ],
+   "host": "https://greece2040.com/pillars/public-finances.html#chart-interest",
+   "host_title": "Greek public debt and the budget",
+   "current": true,
+   "page": "https://greece2040.com/charts/public-finances-interest.html",
+   "embed": "https://greece2040.com/charts/embed/public-finances-interest.html",
+   "png": "https://greece2040.com/charts/img/public-finances-interest.png",
+   "csv": "https://greece2040.com/charts/data/public-finances-interest.csv",
+   "first_seen": "2026-12-26",
+   "version": "86574ce8724b",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "public-finances-primary",
+   "src": "pillar",
+   "title": "A primary surplus of 5.1% of GDP in 2025, after a 10.3% primary deficit in 2009",
+   "sub": "Primary balance and headline balance, % of GDP · 2000–2025",
+   "source": "Greece 2040 calculation from Eurostat gov_10dd_edpt1: primary balance = net lending (B9) plus interest payable (D41), divided by nominal GDP from nama_10_gdp",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [
+    "public-finances"
+   ],
+   "host": "https://greece2040.com/pillars/public-finances.html#chart-primary",
+   "host_title": "Greek public debt and the budget",
+   "current": true,
+   "page": "https://greece2040.com/charts/public-finances-primary.html",
+   "embed": "https://greece2040.com/charts/embed/public-finances-primary.html",
+   "png": "https://greece2040.com/charts/img/public-finances-primary.png",
+   "csv": "https://greece2040.com/charts/data/public-finances-primary.csv",
+   "first_seen": "2026-12-26",
+   "version": "ff4622501056",
+   "updated": "2026-12-26",
+   "embed_h": 534,
+   "png_w": 2000,
+   "png_h": 1275
+  },
+  {
+   "slug": "stock-market-capgdp",
+   "src": "pillar",
+   "title": "The market is worth a far larger slice of the economy than in 2011",
+   "sub": "Market value of domestic listed companies, % of GDP · 2001–2025",
+   "source": "World Bank, CM.MKT.LCAP.GD.ZS",
+   "source_urls": [
+    "https://data.worldbank.org/indicator/CM.MKT.LCAP.GD.ZS?locations=GR"
+   ],
+   "topics": [
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/stock-market.html#chart-capgdp",
+   "host_title": "The Athens stock market and developed-market status",
+   "current": true,
+   "page": "https://greece2040.com/charts/stock-market-capgdp.html",
+   "embed": "https://greece2040.com/charts/embed/stock-market-capgdp.html",
+   "png": "https://greece2040.com/charts/img/stock-market-capgdp.png",
+   "csv": "https://greece2040.com/charts/data/stock-market-capgdp.csv",
+   "first_seen": "2026-12-26",
+   "version": "466916036bd1",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "stock-market-foreign",
+   "src": "pillar",
+   "title": "Foreign investors now do most of the trading in Athens",
+   "sub": "Foreign investors' share of cash-market trading value, % · 2021–April 2026",
+   "source": "Euronext Athens Market Profile, April 2026 (data to 30 Apr 2026)",
+   "source_urls": [
+    "https://athens.euronext.com/sites/default/files/2026-05/20260430_ENX_Athens_MarketProfile_EN.pdf"
+   ],
+   "topics": [
+    "banking",
+    "investment"
+   ],
+   "host": "https://greece2040.com/pillars/stock-market.html#chart-foreign",
+   "host_title": "The Athens stock market and developed-market status",
+   "current": true,
+   "page": "https://greece2040.com/charts/stock-market-foreign.html",
+   "embed": "https://greece2040.com/charts/embed/stock-market-foreign.html",
+   "png": "https://greece2040.com/charts/img/stock-market-foreign.png",
+   "csv": "https://greece2040.com/charts/data/stock-market-foreign.csv",
+   "first_seen": "2026-12-26",
+   "version": "be09eb5f148f",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "stock-market-index",
+   "src": "pillar",
+   "title": "The Athens General Index, from the 2007 peak to the 2016 low and back",
+   "sub": "Index points, year-end close · 2007–2025, plus the 11 Feb 2016 low and the 20 Nov 2026 close",
+   "source": "Euronext Athens (year-end closes for 2007, 2020 and 2025; 2016 low from the ATHEX Daily Official List); other closes from daily data via Yahoo Finance GD.AT, cross-checked with Tra",
+   "source_urls": [
+    "https://query1.finance.yahoo.com/v8/finance/chart/GD.AT"
+   ],
+   "topics": [
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/stock-market.html#chart-index",
+   "host_title": "The Athens stock market and developed-market status",
+   "current": true,
+   "page": "https://greece2040.com/charts/stock-market-index.html",
+   "embed": "https://greece2040.com/charts/embed/stock-market-index.html",
+   "png": "https://greece2040.com/charts/img/stock-market-index.png",
+   "csv": "https://greece2040.com/charts/data/stock-market-index.csv",
+   "first_seen": "2026-12-26",
+   "version": "6beab87f590d",
+   "updated": "2026-12-26",
+   "embed_h": 573,
+   "png_w": 2000,
+   "png_h": 1373
+  },
+  {
+   "slug": "stock-market-sectors",
+   "src": "pillar",
+   "title": "Banks are by far the largest sector",
+   "sub": "Share of total market capitalisation by sector, % · 30 Apr 2026",
+   "source": "Euronext Athens Market Profile, April 2026",
+   "source_urls": [
+    "https://athens.euronext.com/sites/default/files/2026-05/20260430_ENX_Athens_MarketProfile_EN.pdf"
+   ],
+   "topics": [
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/stock-market.html#chart-sectors",
+   "host_title": "The Athens stock market and developed-market status",
+   "current": true,
+   "page": "https://greece2040.com/charts/stock-market-sectors.html",
+   "embed": "https://greece2040.com/charts/embed/stock-market-sectors.html",
+   "png": "https://greece2040.com/charts/img/stock-market-sectors.png",
+   "csv": "https://greece2040.com/charts/data/stock-market-sectors.csv",
+   "first_seen": "2026-12-26",
+   "version": "c4fed7ab84bc",
+   "updated": "2026-12-26",
+   "embed_h": 541,
+   "png_w": 2000,
+   "png_h": 1293
+  },
+  {
+   "slug": "stock-market-top",
+   "src": "pillar",
+   "title": "The ten largest companies listed in Athens",
+   "sub": "Market capitalisation, € billion · 30 Oct 2026",
+   "source": "Euronext Athens Monthly Statistics Bulletin, October 2026, main market. * Also listed in London",
+   "source_urls": [
+    "https://athens.euronext.com/sites/default/files/2026-11/Issue%20%282026-10%29.pdf"
+   ],
+   "topics": [
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/stock-market.html#chart-top",
+   "host_title": "The Athens stock market and developed-market status",
+   "current": true,
+   "page": "https://greece2040.com/charts/stock-market-top.html",
+   "embed": "https://greece2040.com/charts/embed/stock-market-top.html",
+   "png": "https://greece2040.com/charts/img/stock-market-top.png",
+   "csv": "https://greece2040.com/charts/data/stock-market-top.csv",
+   "first_seen": "2026-12-26",
+   "version": "5d72618be045",
+   "updated": "2026-12-26",
+   "embed_h": 459,
+   "png_w": 2000,
+   "png_h": 1088
+  },
+  {
+   "slug": "stock-market-years",
+   "src": "pillar",
+   "title": "Five positive years after a decade of swings",
+   "sub": "Annual change in the Athens General Index, % · 2011–2025",
+   "source": "year-end closes from Euronext Athens and Yahoo Finance GD.AT; 2025 change as published in the Euronext Athens Market Insights 2025",
+   "source_urls": [
+    "https://query1.finance.yahoo.com/v8/finance/chart/GD.AT",
+    "https://athens.euronext.com/sites/default/files/2026-01/251231_Markets_Insights_Report_Dec25_Ver0_84.pdf"
+   ],
+   "topics": [
+    "banking"
+   ],
+   "host": "https://greece2040.com/pillars/stock-market.html#chart-years",
+   "host_title": "The Athens stock market and developed-market status",
+   "current": true,
+   "page": "https://greece2040.com/charts/stock-market-years.html",
+   "embed": "https://greece2040.com/charts/embed/stock-market-years.html",
+   "png": "https://greece2040.com/charts/img/stock-market-years.png",
+   "csv": "https://greece2040.com/charts/data/stock-market-years.csv",
+   "first_seen": "2026-12-26",
+   "version": "c859d2dd4779",
+   "updated": "2026-12-26",
+   "embed_h": 534,
+   "png_w": 2000,
+   "png_h": 1275
+  },
+  {
+   "slug": "talent-flows",
+   "src": "pillar",
+   "title": "Greek citizens leaving and arriving each year",
+   "sub": "Greek citizens emigrating from and immigrating to Greece, persons per year · 2010–2024",
+   "source": "Eurostat migr_emi1ctz and migr_imm1ctz, citizenship: reporting country; ELSTAT estimates",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/migr_emi1ctz/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/migr_imm1ctz/default/table"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/talent.html#chart-flows",
+   "host_title": "Brain drain and brain regain",
+   "current": true,
+   "page": "https://greece2040.com/charts/talent-flows.html",
+   "embed": "https://greece2040.com/charts/embed/talent-flows.html",
+   "png": "https://greece2040.com/charts/img/talent-flows.png",
+   "csv": "https://greece2040.com/charts/data/talent-flows.csv",
+   "first_seen": "2026-12-26",
+   "version": "6a79c0214926",
+   "updated": "2026-12-26",
+   "embed_h": 534,
+   "png_w": 2000,
+   "png_h": 1275
+  },
+  {
+   "slug": "talent-net",
+   "src": "pillar",
+   "title": "Net migration of Greek citizens",
+   "sub": "Greek citizens arriving minus Greek citizens leaving, persons per year · 2010–2024",
+   "source": "Eurostat migr_imm1ctz minus migr_emi1ctz, Greek citizens; computed by Greece 2040",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/migr_imm1ctz/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/migr_emi1ctz/default/table"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/talent.html#chart-net",
+   "host_title": "Brain drain and brain regain",
+   "current": true,
+   "page": "https://greece2040.com/charts/talent-net.html",
+   "embed": "https://greece2040.com/charts/embed/talent-net.html",
+   "png": "https://greece2040.com/charts/img/talent-net.png",
+   "csv": "https://greece2040.com/charts/data/talent-net.csv",
+   "first_seen": "2026-12-26",
+   "version": "9a34f1f102b7",
+   "updated": "2026-12-26",
+   "embed_h": 489,
+   "png_w": 2000,
+   "png_h": 1163
+  },
+  {
+   "slug": "talent-pay",
+   "src": "pillar",
+   "title": "Take-home pay, adjusted for prices",
+   "sub": "Annual net earnings, single person without children on the average wage, purchasing power standards · 2025",
+   "source": "Eurostat earn_nt_net (PPS, P1_NCH_AW100)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/earn_nt_net/default/table"
+   ],
+   "topics": [
+    "labour",
+    "energy"
+   ],
+   "host": "https://greece2040.com/pillars/talent.html#chart-pay",
+   "host_title": "Brain drain and brain regain",
+   "current": true,
+   "page": "https://greece2040.com/charts/talent-pay.html",
+   "embed": "https://greece2040.com/charts/embed/talent-pay.html",
+   "png": "https://greece2040.com/charts/img/talent-pay.png",
+   "csv": "https://greece2040.com/charts/data/talent-pay.csv",
+   "first_seen": "2026-12-26",
+   "version": "fcccd0d8de95",
+   "updated": "2026-12-26",
+   "embed_h": 295,
+   "png_w": 2000,
+   "png_h": 678
+  },
+  {
+   "slug": "talent-tert",
+   "src": "pillar",
+   "title": "Young adults with a degree",
+   "sub": "Tertiary attainment, age 25–34, % · 2005–2025",
+   "source": "Eurostat edat_lfse_03 (ISCED 5–8)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/talent.html#chart-tert",
+   "host_title": "Brain drain and brain regain",
+   "current": true,
+   "page": "https://greece2040.com/charts/talent-tert.html",
+   "embed": "https://greece2040.com/charts/embed/talent-tert.html",
+   "png": "https://greece2040.com/charts/img/talent-tert.png",
+   "csv": "https://greece2040.com/charts/data/talent-tert.csv",
+   "first_seen": "2026-12-26",
+   "version": "04320df22c2e",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "talent-tert-eu",
+   "src": "pillar",
+   "title": "Young adults with a degree, selected EU countries",
+   "sub": "Tertiary attainment, age 25–34, %, selected EU countries · 2025",
+   "source": "Eurostat edat_lfse_03, 2025",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/talent.html#chart-tert-eu",
+   "host_title": "Brain drain and brain regain",
+   "current": true,
+   "page": "https://greece2040.com/charts/talent-tert-eu.html",
+   "embed": "https://greece2040.com/charts/embed/talent-tert-eu.html",
+   "png": "https://greece2040.com/charts/img/talent-tert-eu.png",
+   "csv": "https://greece2040.com/charts/data/talent-tert-eu.csv",
+   "first_seen": "2026-12-26",
+   "version": "7f492a3cdce0",
+   "updated": "2026-12-26",
+   "embed_h": 487,
+   "png_w": 2000,
+   "png_h": 1158
+  },
+  {
+   "slug": "talent-wa",
+   "src": "pillar",
+   "title": "The working-age population has been falling since 2010",
+   "sub": "Residents aged 20–64, millions, on 1 January · 2005–2025, with Eurostat's baseline projection to 2040",
+   "source": "Eurostat demo_pjangroup (recorded) and proj_23np (baseline projection, made in 2023)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/demo_pjangroup/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/proj_23np/default/table"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/talent.html#chart-wa",
+   "host_title": "Brain drain and brain regain",
+   "current": true,
+   "page": "https://greece2040.com/charts/talent-wa.html",
+   "embed": "https://greece2040.com/charts/embed/talent-wa.html",
+   "png": "https://greece2040.com/charts/img/talent-wa.png",
+   "csv": "https://greece2040.com/charts/data/talent-wa.csv",
+   "first_seen": "2026-12-26",
+   "version": "4168be2ead35",
+   "updated": "2026-12-26",
+   "embed_h": 534,
+   "png_w": 2000,
+   "png_h": 1275
+  },
+  {
+   "slug": "talent-youth",
+   "src": "pillar",
+   "title": "Youth unemployment has fallen by two-thirds since 2013",
+   "sub": "Unemployment rate, age 15–24, % of the labour force · 2009–2025",
+   "source": "Eurostat une_rt_a",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/talent.html#chart-youth",
+   "host_title": "Brain drain and brain regain",
+   "current": true,
+   "page": "https://greece2040.com/charts/talent-youth.html",
+   "embed": "https://greece2040.com/charts/embed/talent-youth.html",
+   "png": "https://greece2040.com/charts/img/talent-youth.png",
+   "csv": "https://greece2040.com/charts/data/talent-youth.csv",
+   "first_seen": "2026-12-26",
+   "version": "adeba0df7596",
+   "updated": "2026-12-26",
+   "embed_h": 516,
+   "png_w": 2000,
+   "png_h": 1230
+  },
+  {
+   "slug": "tech-ai",
+   "src": "pillar",
+   "title": "AI use by people and by companies",
+   "sub": "People: % of individuals 16–74 using generative AI in the last 3 months · Companies: % of firms with 10+ staff using any AI · 2025",
+   "source": "Eurostat isoc_ai_iaiu and isoc_eb_ai",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/tech.html#chart-ai",
+   "host_title": "Startups and the tech sector",
+   "current": true,
+   "page": "https://greece2040.com/charts/tech-ai.html",
+   "embed": "https://greece2040.com/charts/embed/tech-ai.html",
+   "png": "https://greece2040.com/charts/img/tech-ai.png",
+   "csv": "https://greece2040.com/charts/data/tech-ai.csv",
+   "first_seen": "2026-12-26",
+   "version": "7b365280c7d5",
+   "updated": "2026-12-26",
+   "embed_h": 496,
+   "png_w": 2000,
+   "png_h": 1180
+  },
+  {
+   "slug": "tech-egov",
+   "src": "pillar",
+   "title": "Share of people who interacted with public authorities online",
+   "sub": "% of individuals aged 16–74, last 12 months · 2022–2025",
+   "source": "Eurostat isoc_ciegi_ac, indicator I_IUGOV1",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/isoc_ciegi_ac/default/table"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/tech.html#chart-egov",
+   "host_title": "Startups and the tech sector",
+   "current": true,
+   "page": "https://greece2040.com/charts/tech-egov.html",
+   "embed": "https://greece2040.com/charts/embed/tech-egov.html",
+   "png": "https://greece2040.com/charts/img/tech-egov.png",
+   "csv": "https://greece2040.com/charts/data/tech-egov.csv",
+   "first_seen": "2026-12-26",
+   "version": "90c3ba8178f4",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "tech-egov-rank",
+   "src": "pillar",
+   "title": "Online contact with public authorities, EU countries",
+   "sub": "% of individuals aged 16–74 · 2025",
+   "source": "Eurostat isoc_ciegi_ac, I_IUGOV1",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/isoc_ciegi_ac/default/table"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/tech.html#chart-egov-rank",
+   "host_title": "Startups and the tech sector",
+   "current": true,
+   "page": "https://greece2040.com/charts/tech-egov-rank.html",
+   "embed": "https://greece2040.com/charts/embed/tech-egov-rank.html",
+   "png": "https://greece2040.com/charts/img/tech-egov-rank.png",
+   "csv": "https://greece2040.com/charts/data/tech-egov-rank.csv",
+   "first_seen": "2026-12-26",
+   "version": "29f02b31ed07",
+   "updated": "2026-12-26",
+   "embed_h": 952,
+   "png_w": 2000,
+   "png_h": 2320
+  },
+  {
+   "slug": "tech-funding",
+   "src": "pillar",
+   "title": "Money raised by Greek startups, by year",
+   "sub": "€ million, reported minimums · 2019–2025 · debt financing included from 2021",
+   "source": "Found.ation, Startups in Greece 2023–24 (2019–2023), 2024–25 report and FWD Greece: Innovation Pulse 2025–26 as reported by Naftemporiki (2024, 2025)",
+   "source_urls": [
+    "https://professionalschool.eitdigital.eu/fileadmin/2024/publications/Foundation-Startups-in-Greece-report-2023-2024.pdf",
+    "https://naftemporiki.gr/english/1855496/start-ups-funding-for-greek-startups-to-reach-555-million-euros-in-2024"
+   ],
+   "topics": [
+    "public-finances"
+   ],
+   "host": "https://greece2040.com/pillars/tech.html#chart-funding",
+   "host_title": "Startups and the tech sector",
+   "current": true,
+   "page": "https://greece2040.com/charts/tech-funding.html",
+   "embed": "https://greece2040.com/charts/embed/tech-funding.html",
+   "png": "https://greece2040.com/charts/img/tech-funding.png",
+   "csv": "https://greece2040.com/charts/data/tech-funding.csv",
+   "first_seen": "2026-12-26",
+   "version": "68ee0795c13a",
+   "updated": "2026-12-26",
+   "embed_h": 507,
+   "png_w": 2000,
+   "png_h": 1208
+  },
+  {
+   "slug": "tech-gva",
+   "src": "pillar",
+   "title": "ICT sector's share of the economy",
+   "sub": "Information and communication (NACE J), % of total gross value added · 2010–2025",
+   "source": "Eurostat nama_10_a10; Greece 2024–25 provisional",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10/default/table"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/pillars/tech.html#chart-gva",
+   "host_title": "Startups and the tech sector",
+   "current": true,
+   "page": "https://greece2040.com/charts/tech-gva.html",
+   "embed": "https://greece2040.com/charts/embed/tech-gva.html",
+   "png": "https://greece2040.com/charts/img/tech-gva.png",
+   "csv": "https://greece2040.com/charts/data/tech-gva.csv",
+   "first_seen": "2026-12-26",
+   "version": "2114fe5d5af8",
+   "updated": "2026-12-26",
+   "embed_h": 495,
+   "png_w": 2000,
+   "png_h": 1178
+  },
+  {
+   "slug": "tech-itspt",
+   "src": "pillar",
+   "title": "ICT specialists as a share of all workers",
+   "sub": "% of total employment · 2012–2025",
+   "source": "Eurostat isoc_sks_itspt; EU figures are Eurostat estimates; break in series in 2021",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/pillars/tech.html#chart-itspt",
+   "host_title": "Startups and the tech sector",
+   "current": true,
+   "page": "https://greece2040.com/charts/tech-itspt.html",
+   "embed": "https://greece2040.com/charts/embed/tech-itspt.html",
+   "png": "https://greece2040.com/charts/img/tech-itspt.png",
+   "csv": "https://greece2040.com/charts/data/tech-itspt.csv",
+   "first_seen": "2026-12-26",
+   "version": "a6dc27bd9351",
+   "updated": "2026-12-26",
+   "embed_h": 513,
+   "png_w": 2000,
+   "png_h": 1223
+  },
+  {
+   "slug": "tourism-arrivals",
+   "src": "pillar",
+   "title": "Visitors from abroad have risen two and a half times since 2010",
+   "sub": "Inbound travellers (non-residents), excluding cruise passengers, millions · 2010–2025",
+   "source": "Bank of Greece, Number of inbound travellers by country of origin",
+   "source_urls": [
+    "https://www.bankofgreece.gr/en/statistics/external-sector/balance-of-payments/travel-services"
+   ],
+   "topics": [
+    "tourism"
+   ],
+   "host": "https://greece2040.com/pillars/tourism.html#chart-arrivals",
+   "host_title": "Tourism",
+   "current": true,
+   "page": "https://greece2040.com/charts/tourism-arrivals.html",
+   "embed": "https://greece2040.com/charts/embed/tourism-arrivals.html",
+   "png": "https://greece2040.com/charts/img/tourism-arrivals.png",
+   "csv": "https://greece2040.com/charts/data/tourism-arrivals.csv",
+   "first_seen": "2026-12-26",
+   "version": "17e7eecf12f9",
+   "updated": "2026-12-26",
+   "embed_h": 526,
+   "png_w": 2000,
+   "png_h": 1255
+  },
+  {
+   "slug": "tourism-hotelinv",
+   "src": "pillar",
+   "title": "Hotel investment reached a new high in 2025",
+   "sub": "Investment spending by Greek hotels, € billion · 2019–2025",
+   "source": "Hellenic Chamber of Hotels / ITEP, Annual Survey for the Hotel Sector 2025 (Aug 2026)",
+   "source_urls": [
+    "https://www.itep.gr/wp-content/uploads/2026/08/AS_2025_brief_en.pdf"
+   ],
+   "topics": [
+    "tourism",
+    "investment"
+   ],
+   "host": "https://greece2040.com/pillars/tourism.html#chart-hotelinv",
+   "host_title": "Tourism",
+   "current": true,
+   "page": "https://greece2040.com/charts/tourism-hotelinv.html",
+   "embed": "https://greece2040.com/charts/embed/tourism-hotelinv.html",
+   "png": "https://greece2040.com/charts/img/tourism-hotelinv.png",
+   "csv": "https://greece2040.com/charts/data/tourism-hotelinv.csv",
+   "first_seen": "2026-12-26",
+   "version": "f6886175288a",
+   "updated": "2026-12-26",
+   "embed_h": 468,
+   "png_w": 2000,
+   "png_h": 1110
+  },
+  {
+   "slug": "tourism-markets",
+   "src": "pillar",
+   "title": "Germany and the UK send the most visitors",
+   "sub": "Inbound travellers by country of origin, excluding cruise, millions · 2025",
+   "source": "Bank of Greece, travel services December 2025 (24 Feb 2026)",
+   "source_urls": [
+    "https://www.bankofgreece.gr/en/news-and-media/press-office/news-list/news?announcement=8b98e553-4142-4291-9d5e-640d14f3bbcb"
+   ],
+   "topics": [
+    "tourism"
+   ],
+   "host": "https://greece2040.com/pillars/tourism.html#chart-markets",
+   "host_title": "Tourism",
+   "current": true,
+   "page": "https://greece2040.com/charts/tourism-markets.html",
+   "embed": "https://greece2040.com/charts/embed/tourism-markets.html",
+   "png": "https://greece2040.com/charts/img/tourism-markets.png",
+   "csv": "https://greece2040.com/charts/data/tourism-markets.csv",
+   "first_seen": "2026-12-26",
+   "version": "72a932eac3d4",
+   "updated": "2026-12-26",
+   "embed_h": 323,
+   "png_w": 2000,
+   "png_h": 748
+  },
+  {
+   "slug": "tourism-peers",
+   "src": "pillar",
+   "title": "Tourism matters more to Greece than to Spain or Italy",
+   "sub": "Travel receipts as a share of GDP, % · 2025",
+   "source": "Eurostat bop_its6_det (travel, credit) and nama_10_gdp; our calculation",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [
+    "tourism"
+   ],
+   "host": "https://greece2040.com/pillars/tourism.html#chart-peers",
+   "host_title": "Tourism",
+   "current": true,
+   "page": "https://greece2040.com/charts/tourism-peers.html",
+   "embed": "https://greece2040.com/charts/embed/tourism-peers.html",
+   "png": "https://greece2040.com/charts/img/tourism-peers.png",
+   "csv": "https://greece2040.com/charts/data/tourism-peers.csv",
+   "first_seen": "2026-12-26",
+   "version": "e57d7250158c",
+   "updated": "2026-12-26",
+   "embed_h": 432,
+   "png_w": 2000,
+   "png_h": 1020
+  },
+  {
+   "slug": "tourism-receipts",
+   "src": "pillar",
+   "title": "Travel receipts have more than doubled since 2010, despite the pandemic collapse",
+   "sub": "Travel receipts from non-residents, € billion, current prices · 2010–2025",
+   "source": "Bank of Greece, via Eurostat bop_its6_det. 2025 provisional",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   ],
+   "topics": [
+    "tourism"
+   ],
+   "host": "https://greece2040.com/pillars/tourism.html#chart-receipts",
+   "host_title": "Tourism",
+   "current": true,
+   "page": "https://greece2040.com/charts/tourism-receipts.html",
+   "embed": "https://greece2040.com/charts/embed/tourism-receipts.html",
+   "png": "https://greece2040.com/charts/img/tourism-receipts.png",
+   "csv": "https://greece2040.com/charts/data/tourism-receipts.csv",
+   "first_seen": "2026-12-26",
+   "version": "64a6edc80b0a",
+   "updated": "2026-12-26",
+   "embed_h": 489,
+   "png_w": 2000,
+   "png_h": 1163
+  },
+  {
+   "slug": "tourism-regions",
+   "src": "pillar",
+   "title": "Mainland regions are growing faster than the big islands",
+   "sub": "Change in nights spent in tourist accommodation, all guests, % · 2019 to 2025",
+   "source": "Eurostat tour_occ_nin2",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nin2/default/table"
+   ],
+   "topics": [
+    "tourism",
+    "regions"
+   ],
+   "host": "https://greece2040.com/pillars/tourism.html#chart-regions",
+   "host_title": "Tourism",
+   "current": true,
+   "page": "https://greece2040.com/charts/tourism-regions.html",
+   "embed": "https://greece2040.com/charts/embed/tourism-regions.html",
+   "png": "https://greece2040.com/charts/img/tourism-regions.png",
+   "csv": "https://greece2040.com/charts/data/tourism-regions.csv",
+   "first_seen": "2026-12-26",
+   "version": "b551cd0a0681",
+   "updated": "2026-12-26",
+   "embed_h": 405,
+   "png_w": 2000,
+   "png_h": 953
+  },
+  {
+   "slug": "tourism-season",
+   "src": "pillar",
+   "title": "Bigger summers and wider shoulders",
+   "sub": "Nights spent by non-residents in tourist accommodation, millions per month · 2010 and 2025",
+   "source": "Eurostat tour_occ_nim",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nim/default/table"
+   ],
+   "topics": [
+    "tourism"
+   ],
+   "host": "https://greece2040.com/pillars/tourism.html#chart-season",
+   "host_title": "Tourism",
+   "current": true,
+   "page": "https://greece2040.com/charts/tourism-season.html",
+   "embed": "https://greece2040.com/charts/embed/tourism-season.html",
+   "png": "https://greece2040.com/charts/img/tourism-season.png",
+   "csv": "https://greece2040.com/charts/data/tourism-season.csv",
+   "first_seen": "2026-12-26",
+   "version": "b26d1c2c9cdd",
+   "updated": "2026-12-26",
+   "embed_h": 534,
+   "png_w": 2000,
+   "png_h": 1275
+  },
+  {
+   "slug": "who-bought-greece-2026-12-26",
+   "src": "pipeline",
+   "title": "Who Bought Greece: week to 26 Dec 2026",
+   "sub": "This week: 7 deals, 5 private investment projects and approvals, 10 public contracts, PPPs and concessions; 16 state a value, together €7.17bn.",
+   "source": "Diavgeia, TED, Enterprise Greece, Growthfund, Greece 2.0 and news reports",
+   "source_urls": [],
+   "topics": [
+    "investment",
+    "property",
+    "energy",
+    "tourism",
+    "trade",
+    "regions"
+   ],
+   "host": "https://greece2040.com/pipeline/#weekly",
+   "host_title": "Open Greece Investment Pipeline",
+   "current": true,
+   "page": "https://greece2040.com/charts/who-bought-greece-2026-12-26.html",
+   "embed": "https://greece2040.com/charts/embed/who-bought-greece-2026-12-26.html",
+   "png": "https://greece2040.com/charts/img/who-bought-greece-2026-12-26.png",
+   "csv": "https://greece2040.com/charts/data/who-bought-greece-2026-12-26.csv",
+   "first_seen": "2026-12-26",
+   "version": "34adcb9429a5",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-ai-2030",
+   "src": "plans",
+   "title": "Firms using artificial intelligence: the 2030 target and the latest figure",
+   "sub": "2025: 8.9%, against 15.7% on a straight line from 2.6% in 2021 to 32.0% by 2030.",
+   "source": "Eurostat (isoc_eb_ai)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+    "https://digitalstrategy.gov.gr/website/static/website/assets/uploads/digital_decade_national_roadmap.pdf"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/plans/#t-ai_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-ai-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-ai-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-ai-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-ai-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "932ea3e08812",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-cloud-2030",
+   "src": "plans",
+   "title": "Firms using sophisticated or intermediate cloud services: the 2030 target and the latest figure",
+   "sub": "2025: 21.2%, against 33.3% on a straight line from 15.2% in 2021 to 56.0% by 2030.",
+   "source": "Eurostat (isoc_cicce_use)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/isoc_cicce_use/default/table",
+    "https://digitalstrategy.gov.gr/website/static/website/assets/uploads/digital_decade_national_roadmap.pdf"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/plans/#t-cloud_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-cloud-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-cloud-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-cloud-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-cloud-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "a68cd221aece",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-debt-path-2028",
+   "src": "plans",
+   "title": "Government debt: the 2028 target and the latest figure",
+   "sub": "2025: 145.4% of GDP, against 149.1% of GDP in the plan's own path for 2025 (133.4% of GDP by 2028).",
+   "source": "Eurostat (gov_10dd_edpt1)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+    "https://economy-finance.ec.europa.eu/document/download/213c9529-ad9b-4bea-ba99-f33b0700e615_en?filename=national_medium-term_fiscal-structural_plan_greece.pdf"
+   ],
+   "topics": [
+    "public-finances"
+   ],
+   "host": "https://greece2040.com/plans/#t-debt_path_2028",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-debt-path-2028.html",
+   "embed": "https://greece2040.com/charts/embed/plans-debt-path-2028.html",
+   "png": "https://greece2040.com/charts/img/plans-debt-path-2028.png",
+   "csv": "https://greece2040.com/charts/data/plans-debt-path-2028.csv",
+   "first_seen": "2026-12-26",
+   "version": "04a13ba827dc",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-digital-skills-2030",
+   "src": "plans",
+   "title": "Adults with at least basic digital skills: the 2030 target and the latest figure",
+   "sub": "2026: 52.5%, against 62.2% on a straight line from 52.5% in 2021 to 70.0% by 2030.",
+   "source": "Eurostat (isoc_sk_dskl_i21)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/isoc_sk_dskl_i21/default/table",
+    "https://digitalstrategy.gov.gr/website/static/website/assets/uploads/digital_decade_national_roadmap.pdf"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/plans/#t-digital_skills_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-digital-skills-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-digital-skills-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-digital-skills-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-digital-skills-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "ec78e2fe151b",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-fdi-inflows-2030",
+   "src": "plans",
+   "title": "Foreign direct investment inflows: the 2030 target and the latest figure",
+   "sub": "Latest data are for 2024, the plan's baseline year or earlier.",
+   "source": "Eurostat (bop_fdi6_flow)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/bop_fdi6_flow/default/table",
+    "https://www.mfa.gr/media/2026/06/ΣΤΡΑΤΗΓΙΚΟ-ΣΧΕΔΙΟ-ΕΞΩΣΤΡΕΦΕΙΑΣ-STRATEGIC-EXTROVERSION-PLAN-2026-2030_June2026.pdf"
+   ],
+   "topics": [
+    "investment"
+   ],
+   "host": "https://greece2040.com/plans/#t-fdi_inflows_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-fdi-inflows-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-fdi-inflows-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-fdi-inflows-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-fdi-inflows-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "897e8d825381",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-final-energy-2030",
+   "src": "plans",
+   "title": "Final energy consumption: the 2030 target and the latest figure",
+   "sub": "2025: 16.7 Mtoe, against 15.9 Mtoe on a straight line from 16.3 Mtoe in 2022 to 15.2 Mtoe by 2030.",
+   "source": "Eurostat (sdg_07_11)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/sdg_07_11/default/table",
+    "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/plans/#t-final_energy_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-final-energy-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-final-energy-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-final-energy-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-final-energy-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "4c582181172b",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-ghg-2030",
+   "src": "plans",
+   "title": "Net greenhouse gas emissions vs 1990: the 2030 target and the latest figure",
+   "sub": "2025: −35.3% vs 1990, against −38.6% vs 1990 on a straight line from −28.7% vs 1990 in 2022 to −55.0% vs 1990 by 2030.",
+   "source": "Eurostat (sdg_13_10)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/sdg_13_10/default/table",
+    "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/plans/#t-ghg_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-ghg-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-ghg-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-ghg-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-ghg-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "caaca20e73ca",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-goods-exports-2030",
+   "src": "plans",
+   "title": "Goods exports: the 2030 target and the latest figure",
+   "sub": "2025: €48.7bn, against €53.3bn on a straight line from €50.0bn in 2024 to €70.0bn by 2030.",
+   "source": "Eurostat (ext_lt_intratrd)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/ext_lt_intratrd/default/table",
+    "https://www.mfa.gr/media/2026/06/ΣΤΡΑΤΗΓΙΚΟ-ΣΧΕΔΙΟ-ΕΞΩΣΤΡΕΦΕΙΑΣ-STRATEGIC-EXTROVERSION-PLAN-2026-2030_June2026.pdf"
+   ],
+   "topics": [
+    "trade"
+   ],
+   "host": "https://greece2040.com/plans/#t-goods_exports_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-goods-exports-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-goods-exports-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-goods-exports-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-goods-exports-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "f3d25fd44863",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-ict-specialists-2030",
+   "src": "plans",
+   "title": "ICT specialists in employment: the 2030 target and the latest figure",
+   "sub": "2025: 110.4k, against 131.9k on a straight line from 93.4k in 2021 to 180.0k by 2030.",
+   "source": "Eurostat (isoc_sks_itspt)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table",
+    "https://digitalstrategy.gov.gr/website/static/website/assets/uploads/digital_decade_national_roadmap.pdf"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/plans/#t-ict_specialists_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-ict-specialists-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-ict-specialists-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-ict-specialists-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-ict-specialists-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "dfd02616b271",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-import-dependency-2030",
+   "src": "plans",
+   "title": "Energy import dependency: the 2030 target and the latest figure",
+   "sub": "2025: 76.9%, against 73.9% on a straight line from 78.6% in 2022 to 66.0% by 2030.",
+   "source": "Eurostat (nrg_ind_id)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table",
+    "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf"
+   ],
+   "topics": [
+    "energy",
+    "trade"
+   ],
+   "host": "https://greece2040.com/plans/#t-import_dependency_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-import-dependency-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-import-dependency-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-import-dependency-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-import-dependency-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "ce3e2029b44b",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-lignite-exit",
+   "src": "plans",
+   "title": "Lignite power generation: the 2029 target and the latest figure",
+   "sub": "2025: 2.7 TWh, against 3.3 TWh on a straight line from 5.8 TWh in 2022 to 0.0 TWh by 2029.",
+   "source": "Eurostat (nrg_bal_peh)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+    "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/plans/#t-lignite_exit",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-lignite-exit.html",
+   "embed": "https://greece2040.com/charts/embed/plans-lignite-exit.html",
+   "png": "https://greece2040.com/charts/img/plans-lignite-exit.png",
+   "csv": "https://greece2040.com/charts/data/plans-lignite-exit.csv",
+   "first_seen": "2026-12-26",
+   "version": "2fa95e7ba18f",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-minimum-wage-2028",
+   "src": "plans",
+   "title": "Statutory minimum wage: the 2028 target and the latest figure",
+   "sub": "Latest data are for 2026, the plan's baseline year or earlier.",
+   "source": "Eurostat (earn_mw_cur)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table",
+    "https://minfin.gov.gr/wp-content/uploads/2026/11/Εισηγητική-Έκθεση-Προϋπολογισμού-2027.pdf"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/plans/#t-minimum_wage_2028",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-minimum-wage-2028.html",
+   "embed": "https://greece2040.com/charts/embed/plans-minimum-wage-2028.html",
+   "png": "https://greece2040.com/charts/img/plans-minimum-wage-2028.png",
+   "csv": "https://greece2040.com/charts/data/plans-minimum-wage-2028.csv",
+   "first_seen": "2026-12-26",
+   "version": "fb5379908718",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-offshore-wind-2030",
+   "src": "plans",
+   "title": "Installed offshore wind capacity: the 2030 target and the latest figure",
+   "sub": "2024: 0.0 GW, against 0.0 GW in the plan's own path for 2024 (1.9 GW by 2030).",
+   "source": "Eurostat (nrg_inf_epcrw)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epcrw/default/table",
+    "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/plans/#t-offshore_wind_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-offshore-wind-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-offshore-wind-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-offshore-wind-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-offshore-wind-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "10dad7cd4d4e",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-onshore-wind-2030",
+   "src": "plans",
+   "title": "Installed onshore wind capacity: the 2030 target and the latest figure",
+   "sub": "2024: 5.4 GW, against 6.2 GW in the plan's own path for 2024 (8.9 GW by 2030).",
+   "source": "Eurostat (nrg_inf_epcrw)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epcrw/default/table",
+    "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/plans/#t-onshore_wind_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-onshore-wind-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-onshore-wind-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-onshore-wind-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-onshore-wind-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "4dc7221ce297",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-primary-balance-path-2028",
+   "src": "plans",
+   "title": "Primary budget balance: the 2028 target and the latest figure",
+   "sub": "2025: 5.1% of GDP, against 2.5% of GDP in the plan's own path for 2025 (2.4% of GDP by 2028).",
+   "source": "Eurostat (gov_10dd_edpt1)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+    "https://economy-finance.ec.europa.eu/document/download/213c9529-ad9b-4bea-ba99-f33b0700e615_en?filename=national_medium-term_fiscal-structural_plan_greece.pdf"
+   ],
+   "topics": [
+    "public-finances"
+   ],
+   "host": "https://greece2040.com/plans/#t-primary_balance_path_2028",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-primary-balance-path-2028.html",
+   "embed": "https://greece2040.com/charts/embed/plans-primary-balance-path-2028.html",
+   "png": "https://greece2040.com/charts/img/plans-primary-balance-path-2028.png",
+   "csv": "https://greece2040.com/charts/data/plans-primary-balance-path-2028.csv",
+   "first_seen": "2026-12-26",
+   "version": "28960796abb3",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-res-electricity-2030",
+   "src": "plans",
+   "title": "Renewables share of electricity: the 2030 target and the latest figure",
+   "sub": "2025: 54.6%, against 58.6% in the plan's own path for 2025 (75.7% by 2030).",
+   "source": "Eurostat (nrg_ind_ren)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+    "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/plans/#t-res_electricity_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-res-electricity-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-res-electricity-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-res-electricity-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-res-electricity-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "aa98384c2f0d",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-res-heating-2030",
+   "src": "plans",
+   "title": "Renewables share of heating and cooling: the 2030 target and the latest figure",
+   "sub": "2025: 26.7%, against 39.8% in the plan's own path for 2025 (52.6% by 2030).",
+   "source": "Eurostat (nrg_ind_ren)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+    "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/plans/#t-res_heating_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-res-heating-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-res-heating-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-res-heating-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-res-heating-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "279f3c8f2915",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-res-share-2030",
+   "src": "plans",
+   "title": "Renewables share of energy: the 2030 target and the latest figure",
+   "sub": "2025: 23.7%, against 30.9% in the plan's own path for 2025 (43.0% by 2030).",
+   "source": "Eurostat (nrg_ind_ren)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+    "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/plans/#t-res_share_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-res-share-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-res-share-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-res-share-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-res-share-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "50c3a69d0424",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-res-transport-2030",
+   "src": "plans",
+   "title": "Renewables share of transport energy: the 2030 target and the latest figure",
+   "sub": "2025: 0.2%, against 4.4% in the plan's own path for 2025 (13.4% by 2030).",
+   "source": "Eurostat (nrg_ind_ren)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+    "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/plans/#t-res_transport_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-res-transport-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-res-transport-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-res-transport-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-res-transport-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "3a78d56d7db0",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-sme-digital-2030",
+   "src": "plans",
+   "title": "Small and medium firms with basic digital intensity: the 2030 target and the latest figure",
+   "sub": "2025: 56.0%, against 56.4% on a straight line from 37.6% in 2021 to 80.0% by 2030.",
+   "source": "Eurostat (isoc_e_dii)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_dii/default/table",
+    "https://digitalstrategy.gov.gr/website/static/website/assets/uploads/digital_decade_national_roadmap.pdf"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/plans/#t-sme_digital_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-sme-digital-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-sme-digital-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-sme-digital-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-sme-digital-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "48e09130e789",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "plans-solar-capacity-2030",
+   "src": "plans",
+   "title": "Installed solar PV capacity: the 2030 target and the latest figure",
+   "sub": "2024: 8.8 GW, against 7.5 GW in the plan's own path for 2024 (13.5 GW by 2030).",
+   "source": "Eurostat (nrg_inf_epcrw)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epcrw/default/table",
+    "https://commission.europa.eu/document/download/b2fbbef4-ee32-44fc-acce-49737bf492c8_el?filename=EL%20%E2%80%93%20FINAL%20UPDATED%20NECP%202021-2030%20%28Greek%29.pdf"
+   ],
+   "topics": [
+    "energy"
+   ],
+   "host": "https://greece2040.com/plans/#t-solar_capacity_2030",
+   "host_title": "Plans tracker",
+   "current": true,
+   "page": "https://greece2040.com/charts/plans-solar-capacity-2030.html",
+   "embed": "https://greece2040.com/charts/embed/plans-solar-capacity-2030.html",
+   "png": "https://greece2040.com/charts/img/plans-solar-capacity-2030.png",
+   "csv": "https://greece2040.com/charts/data/plans-solar-capacity-2030.csv",
+   "first_seen": "2026-12-26",
+   "version": "1aefc1c684a7",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-bond-yield-trend",
+   "src": "scorecard",
+   "title": "Greece's 10-year bond yield is now below France's for the first time",
+   "sub": "Greece's 10-year government bond yield has been below France's since June 2026: 4.19% against 4.81% in November 2026; it first moved below in August 2025, the first time in data going back to September 1992.",
+   "source": "Eurostat (irt_lt_mcby_m)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table"
+   ],
+   "topics": [
+    "public-finances"
+   ],
+   "host": "https://greece2040.com/scorecard/#findings",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-bond-yield-trend.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-bond-yield-trend.html",
+   "png": "https://greece2040.com/charts/img/scorecard-bond-yield-trend.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-bond-yield-trend.csv",
+   "first_seen": "2026-12-26",
+   "version": "779586bb3fe2",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-construction-output-change",
+   "src": "scorecard",
+   "title": "Greece's construction output: the EU's largest fall since 2010",
+   "sub": "Greece's construction output fell by 56.2% between 2010 and 2025, the largest fall among 26 EU countries (EU: +7.9%).",
+   "source": "Eurostat (sts_copr_a)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/sts_copr_a/default/table"
+   ],
+   "topics": [
+    "property"
+   ],
+   "host": "https://greece2040.com/scorecard/#weak",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-construction-output-change.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-construction-output-change.html",
+   "png": "https://greece2040.com/charts/img/scorecard-construction-output-change.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-construction-output-change.csv",
+   "first_seen": "2026-12-26",
+   "version": "106ede166ae9",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-employment-rate-change",
+   "src": "scorecard",
+   "title": "Greece's employment rate rose more than any other EU country's since 2019",
+   "sub": "Greece's employment rate (ages 20-64) rose from 60.8% in 2019 to 71.0% in 2025, the largest rise among 27 EU countries (EU: +3.4 percentage points).",
+   "source": "Eurostat (lfsi_emp_a)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/scorecard/#findings",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-employment-rate-change.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-employment-rate-change.html",
+   "png": "https://greece2040.com/charts/img/scorecard-employment-rate-change.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-employment-rate-change.csv",
+   "first_seen": "2026-12-26",
+   "version": "47aca5dd6b32",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-gfcf-gdp-change",
+   "src": "scorecard",
+   "title": "Greece's investment rose more than any other EU country's since 2019",
+   "sub": "Greece's investment rose from 11.0% of GDP in 2019 to 18.0% of GDP in 2025, the largest rise among 27 EU countries (EU: -0.5 percentage points).",
+   "source": "Eurostat (nama_10_gdp)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [
+    "investment"
+   ],
+   "host": "https://greece2040.com/scorecard/#findings",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-gfcf-gdp-change.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-gfcf-gdp-change.html",
+   "png": "https://greece2040.com/charts/img/scorecard-gfcf-gdp-change.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-gfcf-gdp-change.csv",
+   "first_seen": "2026-12-26",
+   "version": "0fc89f5299b5",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-gov-debt-level",
+   "src": "scorecard",
+   "title": "Greece has the EU's highest government debt",
+   "sub": "Greece's government debt was 145.4% of GDP in 2025, the highest of 27 EU countries (EU: 81.5% of GDP).",
+   "source": "Eurostat (gov_10dd_edpt1)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table"
+   ],
+   "topics": [
+    "public-finances"
+   ],
+   "host": "https://greece2040.com/scorecard/#weak",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-gov-debt-level.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-gov-debt-level.html",
+   "png": "https://greece2040.com/charts/img/scorecard-gov-debt-level.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-gov-debt-level.csv",
+   "first_seen": "2026-12-26",
+   "version": "4ba9558a983a",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-housing-overburden-change",
+   "src": "scorecard",
+   "title": "The EU's biggest fall in housing cost overburden since 2019",
+   "sub": "Greece's share of people spending over 40% of disposable income on housing fell from 36.2% in 2019 to 26.4% in 2025, the largest fall among 27 EU countries (EU: -1.8 percentage points).",
+   "source": "Eurostat (ilc_lvho07a)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table"
+   ],
+   "topics": [
+    "property"
+   ],
+   "host": "https://greece2040.com/scorecard/#findings",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-housing-overburden-change.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-housing-overburden-change.html",
+   "png": "https://greece2040.com/charts/img/scorecard-housing-overburden-change.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-housing-overburden-change.csv",
+   "first_seen": "2026-12-26",
+   "version": "bde2f16e3007",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-housing-overburden-level",
+   "src": "scorecard",
+   "title": "Greece has the EU's highest housing cost overburden",
+   "sub": "Greece's share of people spending over 40% of disposable income on housing was 26.4% in 2025, the highest of 27 EU countries (EU: 7.6%).",
+   "source": "Eurostat (ilc_lvho07a)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table"
+   ],
+   "topics": [
+    "property"
+   ],
+   "host": "https://greece2040.com/scorecard/#weak",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-housing-overburden-level.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-housing-overburden-level.html",
+   "png": "https://greece2040.com/charts/img/scorecard-housing-overburden-level.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-housing-overburden-level.csv",
+   "first_seen": "2026-12-26",
+   "version": "caf03664ea8e",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-npl-ratio-change",
+   "src": "scorecard",
+   "title": "The EU's biggest fall in bad-loan ratio since Q2 2019",
+   "sub": "Greece's non-performing loan ratio fell from 39.6% in Q2 2019 to 2.7% in Q2 2026, the largest fall among 27 EU countries.",
+   "source": "ECB (CBD2)",
+   "source_urls": [
+    "https://data.ecb.europa.eu/data/datasets/CBD2"
+   ],
+   "topics": [
+    "banking"
+   ],
+   "host": "https://greece2040.com/scorecard/#findings",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-npl-ratio-change.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-npl-ratio-change.html",
+   "png": "https://greece2040.com/charts/img/scorecard-npl-ratio-change.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-npl-ratio-change.csv",
+   "first_seen": "2026-12-26",
+   "version": "3fd68fa92824",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-productivity-pps-change",
+   "src": "scorecard",
+   "title": "Greece's productivity: the EU's largest fall since 2010",
+   "sub": "Greece's output per hour worked fell from 71.9% of the EU average in 2010 to 54.1% of the EU average in 2025, the largest fall among 27 EU countries.",
+   "source": "Eurostat (nama_10_lp_ulc)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/scorecard/#weak",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-productivity-pps-change.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-productivity-pps-change.html",
+   "png": "https://greece2040.com/charts/img/scorecard-productivity-pps-change.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-productivity-pps-change.csv",
+   "first_seen": "2026-12-26",
+   "version": "7894c88fc117",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-real-comp-change",
+   "src": "scorecard",
+   "title": "Greece's real pay: the EU's largest fall since 2010",
+   "sub": "Greece's real pay per employee fell by 27.7% between 2010 and 2025, the largest fall among 27 EU countries (EU: +4.9%).",
+   "source": "Eurostat, Greece 2040 calculation",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_ainr/default/table"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/scorecard/#weak",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-real-comp-change.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-real-comp-change.html",
+   "png": "https://greece2040.com/charts/img/scorecard-real-comp-change.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-real-comp-change.csv",
+   "first_seen": "2026-12-26",
+   "version": "94079d66a6af",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-real-gdp-change",
+   "src": "scorecard",
+   "title": "Greece's real GDP: the EU's largest fall since 2007",
+   "sub": "Greece's real GDP fell by 13.8% between 2007 and 2025, the largest fall among 27 EU countries (EU: +21.6%).",
+   "source": "Eurostat (nama_10_gdp)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [],
+   "host": "https://greece2040.com/scorecard/#weak",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-real-gdp-change.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-real-gdp-change.html",
+   "png": "https://greece2040.com/charts/img/scorecard-real-gdp-change.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-real-gdp-change.csv",
+   "first_seen": "2026-12-26",
+   "version": "c5d89f4d5753",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "scorecard-unemployment-change",
+   "src": "scorecard",
+   "title": "The EU's biggest fall in unemployment since October 2019",
+   "sub": "Greece's unemployment rate fell from 17.4% in October 2019 to 7.7% in October 2026, the largest fall among 26 EU countries (EU: -0.5 percentage points).",
+   "source": "Eurostat (une_rt_m)",
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table"
+   ],
+   "topics": [
+    "labour"
+   ],
+   "host": "https://greece2040.com/scorecard/#findings",
+   "host_title": "Scorecard: Greece against the EU",
+   "current": true,
+   "page": "https://greece2040.com/charts/scorecard-unemployment-change.html",
+   "embed": "https://greece2040.com/charts/embed/scorecard-unemployment-change.html",
+   "png": "https://greece2040.com/charts/img/scorecard-unemployment-change.png",
+   "csv": "https://greece2040.com/charts/data/scorecard-unemployment-change.csv",
+   "first_seen": "2026-12-26",
+   "version": "f41bb771353d",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  }
+ ]
+}

@@ -25,6 +25,12 @@
 - [Plans tracker](https://greece2040.com/plans/): 21 numeric targets from official Greek government plans, each with its status against the latest official data and the quote it comes from.
 - [Open data](https://greece2040.com/data/): CSV and JSON downloads of the Scorecard, the Investment Pipeline and the Plans tracker, under CC BY 4.0.
 - [About](https://greece2040.com/about.html): What Greece 2040 is, its independence and editorial policy (no payment for coverage), methods and AI policy, corrections and the editor.
+- [Charts](https://greece2040.com/charts/): 111 charts on Greece's economy with PNG, CSV, embed code and a citation line each; catalogue in charts/charts.json; CC BY 4.0.
+- [Topic feeds](https://greece2040.com/feeds/): RSS feeds per topic (labour, property, investment, public finances, energy, tourism, banking, trade, regions).
+- [Made for you](https://greece2040.com/for/): Ready-made data pages for each Greek region, Greece's partner countries and its key sectors, with embeddable charts, CSVs and PDFs (CC BY 4.0).
+- [Greece 2040 Investment 100](https://greece2040.com/lists/investment-100/): The largest private investments disclosed in Greece in 2026, ranked by stated value, each with its source.
+- [Greece vs your country](https://greece2040.com/compare/): Greece compared with 60 countries on 15 IMF and World Bank indicators.
+- [Greece 2040 Index: method](https://greece2040.com/method/index/): One yearly 0-100 number from 10 official indicators, Greece against its own past since 2008. 2025: 75.1 (highest); low 24.0 in 2013.
 
 ## Other pages
 
