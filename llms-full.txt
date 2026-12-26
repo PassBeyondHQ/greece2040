@@ -310,12 +310,12 @@ Greece is rated BBB, investment grade, after more than a decade as junk. Scope a
 - €4.7bn profit in 2025: The four big banks: from bailouts to dividends (https://greece2040.com/pillars/credit.html#banks)
 - Moody's outlook positive: What to watch (https://greece2040.com/pillars/credit.html#what-to-watch)
 
-### Jobs, unemployment and wages (https://greece2040.com/pillars/jobs.html, updated 2026-11-23)
+### Jobs, unemployment and wages (https://greece2040.com/pillars/jobs.html, updated 2026-12-26)
 
-Greek unemployment fell from 27.8% in 2013 to 8.9% in 2025, and the monthly rate reached 7.4% in August 2026, the lowest since May 2008 (Eurostat). A record 71.0% of 20–64 year-olds are in work and the minimum wage is €920.
+Greek unemployment fell from 27.8% in 2013 to 8.9% in 2025, and the monthly rate reached 7.7% in October 2026, the lowest since November 2008 (Eurostat). A record 71.0% of 20–64 year-olds are in work and the minimum wage is €920.
 
 - 27.8% → 8.9%: Unemployment is down by two thirds since 2013 (https://greece2040.com/pillars/jobs.html#unemployment)
-- 7.4%: August 2026 brought the lowest monthly rate since May 2008 (https://greece2040.com/pillars/jobs.html#lowest-since-2008)
+- 7.7%: October 2026 brought the lowest monthly rate since November 2008 (https://greece2040.com/pillars/jobs.html#lowest-since-2008)
 - 5.0%: Long-term unemployment is down from 17.5% to 5.0% (https://greece2040.com/pillars/jobs.html#long-term)
 - 71.0%: A record share of adults is in work (https://greece2040.com/pillars/jobs.html#employment-rate)
 - 42.9% → 62.3%: Women account for most of the gain in jobs (https://greece2040.com/pillars/jobs.html#women)
@@ -439,8 +439,8 @@ Greeks now live longer than the average European: life expectancy at birth reach
 - [Switzerland, the UK and Germany are the largest ultimate owners](https://greece2040.com/charts/investment-ultimate.html): Inward FDI stock in Greece by ultimate investor country, € billion · end-2025 Data: Eurostat bop_fdi6_pos, ultimate counterpart.
 - [The employment rate has risen 18.5 points since 2013](https://greece2040.com/charts/jobs-employment.html): Employed people as % of the population aged 20–64 · 2009–2025 (axis starts at 50%) Data: Eurostat lfsi_emp_a; series break in 2021.
 - [Long-term unemployment has fallen by more than two thirds since 2014](https://greece2040.com/charts/jobs-ltu.html): Unemployed for 12 months or more, % of the labour force aged 15–74 · 2009–2025 Data: Eurostat une_ltu_a.
-- [The monthly unemployment rate is trending down](https://greece2040.com/charts/jobs-monthly.html): Unemployment rate, % of the labour force, seasonally adjusted, monthly · Jan 2025–Sep 2026 Data: Eurostat une_rt_m.
-- [The minimum wage, nominal and after inflation](https://greece2040.com/charts/jobs-mw-real.html): Minimum wage, € a month, average over each year: nominal, and in 2025 prices · 2012–2026 (2026 = January–October) Data: Greece 2040 calculation from the statutory rates and Eurostat HICP prc_hicp_minr.
+- [The monthly unemployment rate is trending down](https://greece2040.com/charts/jobs-monthly.html): Unemployment rate, % of the labour force, seasonally adjusted, monthly · Jan 2025–Oct 2026 Data: Eurostat une_rt_m.
+- [The minimum wage, nominal and after inflation](https://greece2040.com/charts/jobs-mw-real.html): Minimum wage, € a month, average over each year: nominal, and in 2025 prices · 2012–2026 (2026 = January–November) Data: Greece 2040 calculation from the statutory rates and Eurostat HICP prc_hicp_minr.
 - [Seven rises since 2019 have taken the minimum wage from €586 to €920](https://greece2040.com/charts/jobs-mw-steps.html): Statutory minimum wage, € a month gross, paid 14 times a year, at each change · 2011–2026 Data: Eurostat earn_mw_cur converted to 14 payments; Ministerial Decision 8934/2026 for April 2026.
 - [The NEET rate has more than halved since 2013](https://greece2040.com/charts/jobs-neet.html): Young people aged 15–29 not in employment, education or training, % of the age group · 2008–2025 Data: Eurostat edat_lfse_20; series breaks in 2021 and 2024.
 - [Greek unemployment has fallen to within 2.5 points of the euro area](https://greece2040.com/charts/jobs-unemployment.html): Unemployment rate, % of the labour force aged 15–74, annual average · 2009–2025 Data: Eurostat une_rt_a, euro area of 21 countries.

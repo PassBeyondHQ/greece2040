@@ -901,7 +901,7 @@
    "png": "https://greece2040.com/charts/img/jobs-employment.png",
    "csv": "https://greece2040.com/charts/data/jobs-employment.csv",
    "first_seen": "2026-12-26",
-   "version": "6ceff7e34e67",
+   "version": "ca936c03744b",
    "updated": "2026-12-26",
    "embed_h": 495,
    "png_w": 2000,
@@ -937,7 +937,7 @@
    "slug": "jobs-monthly",
    "src": "pillar",
    "title": "The monthly unemployment rate is trending down",
-   "sub": "Unemployment rate, % of the labour force, seasonally adjusted, monthly · Jan 2025–Sep 2026",
+   "sub": "Unemployment rate, % of the labour force, seasonally adjusted, monthly · Jan 2025–Oct 2026",
    "source": "Eurostat une_rt_m",
    "source_urls": [
     "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en"
@@ -953,7 +953,7 @@
    "png": "https://greece2040.com/charts/img/jobs-monthly.png",
    "csv": "https://greece2040.com/charts/data/jobs-monthly.csv",
    "first_seen": "2026-12-26",
-   "version": "d4ab299d1eca",
+   "version": "0a5a5ebe334c",
    "updated": "2026-12-26",
    "embed_h": 495,
    "png_w": 2000,
@@ -963,7 +963,7 @@
    "slug": "jobs-mw-real",
    "src": "pillar",
    "title": "The minimum wage, nominal and after inflation",
-   "sub": "Minimum wage, € a month, average over each year: nominal, and in 2025 prices · 2012–2026 (2026 = January–October)",
+   "sub": "Minimum wage, € a month, average over each year: nominal, and in 2025 prices · 2012–2026 (2026 = January–November)",
    "source": "Greece 2040 calculation from the statutory rates and Eurostat HICP prc_hicp_minr",
    "source_urls": [
     "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en"
@@ -979,11 +979,11 @@
    "png": "https://greece2040.com/charts/img/jobs-mw-real.png",
    "csv": "https://greece2040.com/charts/data/jobs-mw-real.csv",
    "first_seen": "2026-12-26",
-   "version": "e2e992d41a45",
+   "version": "e99cc467ce96",
    "updated": "2026-12-26",
-   "embed_h": 513,
+   "embed_h": 535,
    "png_w": 2000,
-   "png_h": 1223
+   "png_h": 1278
   },
   {
    "slug": "jobs-mw-steps",
@@ -1031,7 +1031,7 @@
    "png": "https://greece2040.com/charts/img/jobs-neet.png",
    "csv": "https://greece2040.com/charts/data/jobs-neet.csv",
    "first_seen": "2026-12-26",
-   "version": "f618b14ac178",
+   "version": "baa670535ffd",
    "updated": "2026-12-26",
    "embed_h": 495,
    "png_w": 2000,
@@ -1083,7 +1083,7 @@
    "png": "https://greece2040.com/charts/img/jobs-women.png",
    "csv": "https://greece2040.com/charts/data/jobs-women.csv",
    "first_seen": "2026-12-26",
-   "version": "1c6a792ae389",
+   "version": "0e466f0b5e50",
    "updated": "2026-12-26",
    "embed_h": 495,
    "png_w": 2000,

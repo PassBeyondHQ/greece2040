@@ -322,7 +322,7 @@ window.G40_PILLARS = [
   "slug": "jobs",
   "title": "Jobs, unemployment and wages",
   "category": "Jobs",
-  "summary": "Greek unemployment fell from 27.8% in 2013 to 8.9% in 2025, and the monthly rate reached 7.4% in August 2026, the lowest since May 2008 (Eurostat). A record 71.0% of 20–64 year-olds are in work and the minimum wage is €920.",
+  "summary": "Greek unemployment fell from 27.8% in 2013 to 8.9% in 2025, and the monthly rate reached 7.7% in October 2026, the lowest since November 2008 (Eurostat). A record 71.0% of 20–64 year-olds are in work and the minimum wage is €920.",
   "tags": [
    "unemployment",
    "employment",
@@ -333,7 +333,7 @@ window.G40_PILLARS = [
    "productivity",
    "women in work"
   ],
-  "updated": "2026-11-23",
+  "updated": "2026-12-26",
   "sections": [
    {
     "id": "unemployment",
@@ -342,8 +342,8 @@ window.G40_PILLARS = [
    },
    {
     "id": "lowest-since-2008",
-    "title": "August 2026 brought the lowest monthly rate since May 2008",
-    "number": "7.4%"
+    "title": "October 2026 brought the lowest monthly rate since November 2008",
+    "number": "7.7%"
    },
    {
     "id": "long-term",
