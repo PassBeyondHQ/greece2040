@@ -58,6 +58,7 @@ Greece 2040, <page title>, <URL>, data: <official source>, accessed <date>. Ever
 - [Made for you](https://greece2040.com/for/): Ready-made data pages for each Greek region, Greece's partner countries and its key sectors, with embeddable charts, CSVs and PDFs (CC BY 4.0).
 - [Greece 2040 Investment 100](https://greece2040.com/lists/investment-100/): The largest private investments disclosed in Greece in 2026, ranked by stated value, each with its source.
 - [Greece vs your country](https://greece2040.com/compare/): Greece compared with 60 countries on 15 IMF and World Bank indicators.
+- [FDI target tracker](https://greece2040.com/plan-tracker/fdi/): Net FDI inflows were €12.6bn in 2025 (provisional), above the straight-line path to the plan's ~€10bn for 2030 (€7.5bn for 2025).
 - [Answers](https://greece2040.com/answers/): Sourced answers, rebuilt daily: What is Greece's debt-to-GDP ratio?; Does Greece have a budget surplus?; What is Greece's 10-year bond yield?; How fast is Greece's economy growing?; What is the unemployment rate in Greece?; What is the average salary in Greece?; What is the minimum wage in Greece?; What is Greece's inflation rate?; and more.
 - [Greece 2040 Index: method](https://greece2040.com/method/index/): One yearly 0-100 number from 10 official indicators, Greece against its own past since 2008. 2025: 75.1 (highest); low 24.0 in 2013.
 
