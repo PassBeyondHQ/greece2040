@@ -1,0 +1,309 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040 Investment Radar: Water and waste",
+ "home_page_url": "https://greece2040.com/radar/alerts/",
+ "feed_url": "https://greece2040.com/radar/feeds/sector-water_waste.json",
+ "language": "en",
+ "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
+ "items": [
+  {
+   "id": "kimdis:26SYMV020539945",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020539945",
+   "title": "€1.8m contract: External water supply networks of South Santorini.",
+   "content_text": "Municipal Water Supply and Sewerage Company of Thira (DEYA). (South Aegean), 2026-12-23. Value €1.8m excluding VAT. Contractor: ΤΕΧΝΗΜΑ ΑΙΓΑΙΟΥ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020539945 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "South Aegean"
+   ],
+   "_radar": {
+    "value_eur": 1841923.48,
+    "kind": "contract",
+    "buyer": "Δ.Ε.Υ.Α ΘΗΡΑΣ",
+    "region": "EL42",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "pde_national"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020530062",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020530062",
+   "title": "€7.7m contract: Σύμβαση υπηρεσίας \"Επεξεργασία και Υγειονομική Ταφή απορριμμάτων στο ΧΥΤ Καβάλας\"",
+   "content_text": "DIAAMATH AAE (Eastern Macedonia and Thrace), 2026-12-22. Value €7.7m excluding VAT. Contractor: ΜΕΣΟΓΕΙΟΣ AQUA ΜΟΝ.ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020530062 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Eastern Macedonia and Thrace"
+   ],
+   "_radar": {
+    "value_eur": 7735916.26,
+    "kind": "contract",
+    "buyer": "ΔΙΑΑΜΑΘ ΑΑΕ",
+    "region": "EL51",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020511133",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020511133",
+   "title": "€1.1m award: Απόφαση 256-2026 Δ.Σ. Δ.Ε.Υ.Α.Α.:''Έγκριση τροποποίησης της σύμβασης με τίτλο: «Διαχείριση δικτύων ύδρευσης στις Δ.Ε. Συμπολιτείας και Ερινε",
+   "content_text": "Municipality of Aegialia (Western Greece), 2026-12-22. Value €1.1m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020511133 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Western Greece"
+   ],
+   "_radar": {
+    "value_eur": 1060518.0,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ ΑΠΟΧΕΤΕΥΣΗΣ ΑΙΓΙΑΛΕΙΑΣ",
+    "region": "EL63",
+    "municipality": "Αιγιαλείας",
+    "sector": "water_waste",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020514432",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020514432",
+   "title": "€2.2m award: ΤΡΟΠΟΠΟΙΗΣΗ ΣΥΜΒΑΣΗΣ ΚΑΘΑΡΙΟΤΗΤΑΣ",
+   "content_text": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΜΥΤΙΛΗΝΗΣ 'ΒΟΣΤΑΝΕΙΟ' (North Aegean), 2026-12-21. Value €2.2m excluding VAT. Contractor: ΑΝΟΔΙΚΗ SERVICES Ε.Π.Ε. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020514432 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "North Aegean"
+   ],
+   "_radar": {
+    "value_eur": 2219841.72,
+    "kind": "award",
+    "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΜΥΤΙΛΗΝΗΣ 'ΒΟΣΤΑΝΕΙΟ'",
+    "region": "EL41",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020495787",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020495787",
+   "title": "€1.2m contract: ΣΥΜΒΑΣΗ ΓΙΑ ΓΙΑ ΤΗΝ ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ Α) ΚΑΘΑΡΙΟΤΗΤΑΣ ΤΩΝ ΚΤΙΡΙΑΚΩΝ ΕΓΚΑΤΑΣΤΑΣΕΩΝ ΚΑΙ ΤΟΥ ΠΕΡΙΒΑΛΛΟΝΤΟΣ ΧΩΡΟΥ, B) ΣΥΝΤΗΡΗΣΗΣ ΠΡΑΣΙΝΟΥ, ΕΥΠΡΕΠ",
+   "content_text": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΚΕΡΚΥΡΑΣ (Ionian Islands), 2026-12-19. Value €1.2m excluding VAT. Contractor: ΑΝΟΔΙΚΗ ΥΠΗΡΕΣΙΕΣ ΔΙΑΧΕΙΡΙΣΗΣ ΠΕΡΙΒΑΛΛΟΝΤΟΣ, ΟΙΚΟΝΟΜΙΑΣ, ΔΙΟΙΚΗΣΗΣ Ε.Π.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020495787 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Ionian Islands"
+   ],
+   "_radar": {
+    "value_eur": 1171740.0,
+    "kind": "contract",
+    "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΚΕΡΚΥΡΑΣ",
+    "region": "EL62",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020501921",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020501921",
+   "title": "€3.6m award: Καθαρισμός ρεμάτων Περιφερειακής Ενότητας Ανατολικής Αττικής 2026-2028",
+   "content_text": "Region of Attica (Attica), 2026-12-18. Value €3.6m excluding VAT. Contractor: ΦΡΑΤΕΚ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020501921 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 3629032.26,
+    "kind": "award",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020518892",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020518892",
+   "title": "€1.5m award: παροχή υπηρεσιών καθαριότητας του Πανεπιστημίου Δυτ. Μακεδονίας σε Κοζάνη & Φλώρινα, για χρονικό διάστημα τριών ετών",
+   "content_text": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ (National / not stated), 2026-12-16. Value €1.5m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020518892 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 1452156.5,
+    "kind": "award",
+    "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
+    "region": null,
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020462570",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020462570",
+   "title": "€1.1m contract: ΣΥΜΒΑΣΗ ΠΑΡΟΧΗΣ ΥΠΗΡΕΣΙΑΣ: Υπηρεσία διατήρησης παροχετευτικής ικανότητας ρεμάτων Π.Ε. Κεντρικού, Νότιου, Δυτικού και Βόρειου Τομέα Αθήνας (2",
+   "content_text": "Region of Attica (Attica), 2026-12-16. Value €1.1m excluding VAT. Contractor: ΖΙΤΑΚΑΤ ΑΝΩΝΥΜΗ ΤΕΧΝΙΚΗ ΕΜΠΟΡΙΚΗ ΒΙΟΜΗΧΑΝΙΚΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020462570 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1125009.21,
+    "kind": "contract",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020460631",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460631",
+   "title": "€1.1m contract: ΔΙΑΧΕΙΡΙΣΗ ΟΓΚΩΔΩΝ ΑΠΟΒΛΗΤΩΝ & ΑΠΟΒΛΗΤΩΝ ΕΚΣΚΑΦΩΝ ΚΑΤΑΣΚΕΥΩΝ ΚΑΙ ΚΑΤΕΔΑΦΙΣΕΩΝ (Α.Ε.Κ.Κ.)",
+   "content_text": "Municipality of Korinthos (Peloponnese), 2026-12-16. Value €1.1m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460631 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Peloponnese"
+   ],
+   "_radar": {
+    "value_eur": 1070025.0,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΚΟΡΙΝΘΙΩΝ",
+    "region": "EL65",
+    "municipality": "Κορινθίων",
+    "sector": "water_waste",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020450543",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020450543",
+   "title": "€4.6m contract: 2026/18 IPIROTIKI FACILITY SERVICES AE Υπηρεσιών Καθαριότητας",
+   "content_text": "ΠΑΝΕΠΙΣΤΗΜΙΑΚΟ ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ ΑΧΕΠΑ (Central Macedonia), 2026-12-15. Value €4.6m excluding VAT. Contractor: IPIROTIKI FACILITY SERVICES AE. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020450543 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Central Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 4629868.8,
+    "kind": "contract",
+    "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΑΚΟ ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ ΑΧΕΠΑ",
+    "region": "EL52",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020458229",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020458229",
+   "title": "€2.9m award: ΑΠΟΣΠΑΣΜΑ ΠΡΑΚΤΙΚΟΥ 55, 55η ΤΑΚΤΙΚΗ ΣΥΝΕΔΡΙΑΣΗ ΤΗΣ ΠΕΡΙΦΕΡΕΙΑΚΗΣ ΕΠΙΤΡΟΠΗΣ ΤΗΣ ΠΕΡΙΦΕΡΕΙΑΣ ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ",
+   "content_text": "Region of Western Macedonia (Western Greece), 2026-12-15. Value €2.9m excluding VAT. Contractor: Β. ΒΛΑΣΤΑΡΑΣ Α.Τ.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020458229 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Western Greece"
+   ],
+   "_radar": {
+    "value_eur": 2890107.85,
+    "kind": "award",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ",
+    "region": "EL63",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020460236",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460236",
+   "title": "€4.2m contract: ΣΥΜΒΑΣΗ ΕΡΓΟΥ \"ΕΠΕΚΤΑΣΗ ΛΙΜΕΝΑ ΛΕΙΨΩΝ ΚΑΤΑΣΚΕΥΗ ΑΠΟΒΑΘΡΑΣ Ο/Γ ΣΚΑΦΩΝ ΣΤΗ ΘΕΣΗ ΚΑΒΙ",
+   "content_text": "Ministry of Maritime Affairs and Insular Policy (South Aegean), 2026-12-14. Value €4.2m excluding VAT. Contractor: «SICAP ΑΝΩΝΥΜΗ ΤΕΧΝΙΚΗ ΕΤΑΙΡΕΙΑ», με δ.τ. «SICAP ATE». Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460236 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-14T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "South Aegean"
+   ],
+   "_radar": {
+    "value_eur": 4193548.39,
+    "kind": "contract",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ",
+    "region": "EL42",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "pde_national"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020452724",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020452724",
+   "title": "€2.1m contract: ΤΡΟΠΟΠΟΙΗΣΗ ΤΗΣ ΥΠ. ΑΡΙΘ. 1189/2026 ΣΥΜΒΑΣΗΣ (ΚΑΘΑΡΙΟΤΗΤΑ ΠΕΡΙΦ. ΚΕΝΤΡ. ΑΠΟΚΕΝΤΥΡ.) ΑΑΔΕ",
+   "content_text": "ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΕΣΟΔΩΝ ΑΑΔΕ (Attica), 2026-12-14. Value €2.1m excluding VAT. Contractor: ΦΑΣΜΑ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020452724 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-14T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 2060257.31,
+    "kind": "contract",
+    "buyer": "ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΕΣΟΔΩΝ ΑΑΔΕ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  }
+ ]
+}

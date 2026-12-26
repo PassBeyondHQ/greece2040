@@ -15,8 +15,7 @@
   <url><loc>https://greece2040.com/pillars/infrastructure.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://greece2040.com/pillars/health.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://greece2040.com/scorecard/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-  <url><loc>https://greece2040.com/pipeline/weekly/2026-12-26.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://greece2040.com/pipeline/weekly/2026-12-25.html</loc><lastmod>2026-12-25</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/pipeline/weekly/2026-12-27.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://greece2040.com/pipeline/weekly/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://greece2040.com/pipeline/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://greece2040.com/plans/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -28,7 +27,34 @@
   <url><loc>https://greece2040.com/lists/regions-ranked/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://greece2040.com/subscribe/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://greece2040.com/plan-tracker/fdi/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://greece2040.com/media/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://greece2040.com/partners/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://greece2040.com/releases/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://greece2040.com/method/index/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://greece2040.com/radar/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://greece2040.com/radar/infrastructure/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/attica/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/north-aegean/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/south-aegean/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/crete/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/eastern-macedonia-thrace/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/central-macedonia/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/western-macedonia/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/epirus/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/thessaly/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/ionian-islands/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/western-greece/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/central-greece/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/regions/peloponnese/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://greece2040.com/radar/alerts/</loc><lastmod>2026-12-26</lastmod><changefreq>hourly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://greece2040.com/radar/delivery/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://greece2040.com/radar/sectors/energy/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://greece2040.com/radar/sectors/infrastructure/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://greece2040.com/radar/sectors/construction/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://greece2040.com/radar/sectors/health/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://greece2040.com/radar/sectors/tech/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://greece2040.com/radar/method/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://greece2040.com/local/regions/attica/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority><xhtml:link rel="alternate" hreflang="en" href="https://greece2040.com/local/regions/attica/"/><xhtml:link rel="alternate" hreflang="el" href="https://greece2040.com/el/perifereies/attiki/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://greece2040.com/local/regions/attica/"/></url>
   <url><loc>https://greece2040.com/local/regions/north-aegean/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority><xhtml:link rel="alternate" hreflang="en" href="https://greece2040.com/local/regions/north-aegean/"/><xhtml:link rel="alternate" hreflang="el" href="https://greece2040.com/el/perifereies/voreio-aigaio/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://greece2040.com/local/regions/north-aegean/"/></url>
   <url><loc>https://greece2040.com/local/regions/south-aegean/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority><xhtml:link rel="alternate" hreflang="en" href="https://greece2040.com/local/regions/south-aegean/"/><xhtml:link rel="alternate" hreflang="el" href="https://greece2040.com/el/perifereies/notio-aigaio/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://greece2040.com/local/regions/south-aegean/"/></url>

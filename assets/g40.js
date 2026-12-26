@@ -64,5 +64,18 @@
     if (/(^|\.)(x\.com|twitter\.com|linkedin\.com|bsky\.app|threads\.net|facebook\.com|reddit\.com|wa\.me|whatsapp\.com|t\.me)$/.test(u.hostname) && /share|intent|submit|send/.test(u.href)) { ev('share-' + u.hostname, location.pathname); return; }
     if (u.origin !== location.origin && /^https?:/.test(u.protocol)) ev('outbound-' + u.hostname, u.href);
   });
+  // grouped site menus (<details class="nv-g">): one open at a time; Escape or a click outside closes them
+  document.addEventListener('toggle', function (evt) {
+    var d = evt.target; if (!d.classList || !d.classList.contains('nv-g') || !d.open) return;
+    document.querySelectorAll('details.nv-g[open]').forEach(function (o) { if (o !== d) o.open = false; });
+  }, true);
+  document.addEventListener('keydown', function (evt) {
+    if (evt.key !== 'Escape') return; var o = document.querySelector('details.nv-g[open]'); if (!o) return;
+    o.open = false; var s = o.querySelector('summary'); if (s) s.focus();
+  });
+  document.addEventListener('click', function (evt) {
+    if (evt.target.closest && evt.target.closest('details.nv-g')) return;
+    document.querySelectorAll('details.nv-g[open]').forEach(function (o) { o.open = false; });
+  });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill); else fill();
 })();

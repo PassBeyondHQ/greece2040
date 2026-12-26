@@ -1,0 +1,33 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040 Investment Radar: North Aegean",
+ "home_page_url": "https://greece2040.com/radar/alerts/",
+ "feed_url": "https://greece2040.com/radar/feeds/region-north-aegean.json",
+ "language": "en",
+ "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
+ "items": [
+  {
+   "id": "kimdis:26AWRD020514432",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020514432",
+   "title": "€2.2m award: ΤΡΟΠΟΠΟΙΗΣΗ ΣΥΜΒΑΣΗΣ ΚΑΘΑΡΙΟΤΗΤΑΣ",
+   "content_text": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΜΥΤΙΛΗΝΗΣ 'ΒΟΣΤΑΝΕΙΟ' (North Aegean), 2026-12-21. Value €2.2m excluding VAT. Contractor: ΑΝΟΔΙΚΗ SERVICES Ε.Π.Ε. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020514432 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "North Aegean"
+   ],
+   "_radar": {
+    "value_eur": 2219841.72,
+    "kind": "award",
+    "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΜΥΤΙΛΗΝΗΣ 'ΒΟΣΤΑΝΕΙΟ'",
+    "region": "EL41",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  }
+ ]
+}

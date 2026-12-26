@@ -1,590 +1,630 @@
 {
  "licence": "Greece 2040 compilation, CC BY 4.0: free to use with credit to Greece 2040 (greece2040.com).",
  "source_terms": "Official records come from Diavgeia, TED, Enterprise Greece, Growthfund and Greece 2.0 and stay under those portals' own terms. News items are described in our own words with a link to the original report, which belongs to its publisher.",
- "generated": "2026-12-26T04:00:43Z",
- "note": "Counts of merged projects and deals. Values are sums of the figures the sources state; items without a stated value count in 'items' but add nothing to the sum.",
+ "generated": "2026-12-26T12:39:06Z",
+ "note": "Counts of merged projects and deals. Values are summed only within one value type (by_value_type): transaction prices, investment budgets, financing, tender estimates, contract values and recovery-fund budgets are different things and are never added together. Items without a stated value count in 'items' but add nothing. None of these sums is FDI, new cash or money spent.",
  "all": {
   "items": 1402,
-  "with_value": 986,
-  "stated_value_eur": 154632312612.21
+  "with_value": 986
+ },
+ "by_value_type": {
+  "transaction_done": {
+   "label": "Signed or completed private transactions",
+   "is": "the price or consideration stated for companies, stakes or state assets that changed hands",
+   "is_not": "a change of owner: not new investment, not FDI, not new cash in the economy",
+   "items": 41,
+   "stated_value_eur": 18584852639.01
+  },
+  "transaction_announced": {
+   "label": "Announced private transactions, not yet completed",
+   "is": "agreed or proposed prices for deals still to close",
+   "is_not": "money that has changed hands; deals can change or fall through",
+   "items": 6,
+   "stated_value_eur": 7359000000.0
+  },
+  "capex": {
+   "label": "Announced or approved private investment budgets",
+   "is": "the budget a company or a decision states for a plan or project",
+   "is_not": "money already invested, FDI or national investment; budgets are spent over years, if at all",
+   "items": 72,
+   "stated_value_eur": 35472942849.8
+  },
+  "financing": {
+   "label": "Financing for private projects",
+   "is": "loans, bonds and credit lines raised for projects",
+   "is_not": "extra investment: the financing is often for a project already counted under budgets",
+   "items": 12,
+   "stated_value_eur": 3775900000.0
+  },
+  "tender": {
+   "label": "Public tenders: estimated values",
+   "is": "the public buyer's estimate before bidding, excluding VAT",
+   "is_not": "a contract or a payment",
+   "items": 137,
+   "stated_value_eur": 28693247558.349995
+  },
+  "contract": {
+   "label": "Awarded or signed public contracts and concessions",
+   "is": "the value of the contract or concession, excluding VAT on TED",
+   "is_not": "payments made: contracts are paid over their life",
+   "items": 345,
+   "stated_value_eur": 44769944282.59999
+  },
+  "rrf": {
+   "label": "Recovery-fund (Greece 2.0) project budgets",
+   "is": "the approved total budget of each project in the Greece 2.0 list",
+   "is_not": "payments made or private investment",
+   "items": 373,
+   "stated_value_eur": 15976425282.450003
+  }
  },
  "private": {
   "items": 508,
   "with_value": 131,
-  "stated_value_eur": 65192695488.81,
+  "by_value_type": {
+   "transaction_done": {
+    "label": "Signed or completed private transactions",
+    "is": "the price or consideration stated for companies, stakes or state assets that changed hands",
+    "is_not": "a change of owner: not new investment, not FDI, not new cash in the economy",
+    "items": 41,
+    "stated_value_eur": 18584852639.01
+   },
+   "transaction_announced": {
+    "label": "Announced private transactions, not yet completed",
+    "is": "agreed or proposed prices for deals still to close",
+    "is_not": "money that has changed hands; deals can change or fall through",
+    "items": 6,
+    "stated_value_eur": 7359000000.0
+   },
+   "capex": {
+    "label": "Announced or approved private investment budgets",
+    "is": "the budget a company or a decision states for a plan or project",
+    "is_not": "money already invested, FDI or national investment; budgets are spent over years, if at all",
+    "items": 72,
+    "stated_value_eur": 35472942849.8
+   },
+   "financing": {
+    "label": "Financing for private projects",
+    "is": "loans, bonds and credit lines raised for projects",
+    "is_not": "extra investment: the financing is often for a project already counted under budgets",
+    "items": 12,
+    "stated_value_eur": 3775900000.0
+   },
+   "tender": {
+    "label": "Public tenders: estimated values",
+    "is": "the public buyer's estimate before bidding, excluding VAT",
+    "is_not": "a contract or a payment",
+    "items": 0,
+    "stated_value_eur": 0.0
+   },
+   "contract": {
+    "label": "Awarded or signed public contracts and concessions",
+    "is": "the value of the contract or concession, excluding VAT on TED",
+    "is_not": "payments made: contracts are paid over their life",
+    "items": 0,
+    "stated_value_eur": 0.0
+   },
+   "rrf": {
+    "label": "Recovery-fund (Greece 2.0) project budgets",
+    "is": "the approved total budget of each project in the Greece 2.0 list",
+    "is_not": "payments made or private investment",
+    "items": 0,
+    "stated_value_eur": 0.0
+   }
+  },
   "by_sector": {
    "Energy": {
     "items": 167,
-    "with_value": 17,
-    "stated_value_eur": 23507125089.0
+    "with_value": 17
    },
    "Other": {
     "items": 20,
-    "with_value": 7,
-    "stated_value_eur": 10871297176.81
+    "with_value": 7
    },
    "Tech & data centres": {
     "items": 23,
-    "with_value": 11,
-    "stated_value_eur": 6908168800.0
+    "with_value": 11
    },
    "Transport & infrastructure": {
     "items": 16,
-    "with_value": 9,
-    "stated_value_eur": 6593250000.0
+    "with_value": 9
    },
    "Ports & shipping": {
     "items": 25,
-    "with_value": 9,
-    "stated_value_eur": 5163170000.0
+    "with_value": 9
    },
    "Real estate": {
     "items": 48,
-    "with_value": 18,
-    "stated_value_eur": 3403637679.2
+    "with_value": 18
    },
    "Hospitality & tourism": {
     "items": 120,
-    "with_value": 25,
-    "stated_value_eur": 3038623772.12
+    "with_value": 25
    },
    "Financial services": {
     "items": 13,
-    "with_value": 3,
-    "stated_value_eur": 1463000000.0
+    "with_value": 3
    },
    "Industry & manufacturing": {
     "items": 22,
-    "with_value": 11,
-    "stated_value_eur": 1293111702.68
+    "with_value": 11
    },
    "Retail & consumer": {
     "items": 14,
-    "with_value": 3,
-    "stated_value_eur": 985000000.0
+    "with_value": 3
    },
    "Public services": {
     "items": 2,
-    "with_value": 2,
-    "stated_value_eur": 804300000.0
+    "with_value": 2
    },
    "Agri-food": {
     "items": 11,
-    "with_value": 10,
-    "stated_value_eur": 540370000.0
+    "with_value": 10
    },
    "Water & waste": {
     "items": 8,
-    "with_value": 1,
-    "stated_value_eur": 250000000.0
+    "with_value": 1
    },
    "Defence": {
     "items": 7,
-    "with_value": 1,
-    "stated_value_eur": 200000000.0
+    "with_value": 1
    },
    "Health & pharma": {
     "items": 7,
-    "with_value": 3,
-    "stated_value_eur": 140641269.0
+    "with_value": 3
    },
    "Logistics": {
     "items": 5,
-    "with_value": 1,
-    "stated_value_eur": 31000000.0
+    "with_value": 1
    }
   },
   "by_region": {
    "Not stated": {
     "items": 114,
-    "with_value": 28,
-    "stated_value_eur": 18877164520.18
+    "with_value": 28
    },
    "Nationwide": {
     "items": 25,
-    "with_value": 17,
-    "stated_value_eur": 16696500000.0
+    "with_value": 17
    },
    "Attica": {
     "items": 74,
-    "with_value": 29,
-    "stated_value_eur": 10403151959.81
+    "with_value": 29
    },
    "Western Macedonia": {
     "items": 12,
-    "with_value": 4,
-    "stated_value_eur": 10326670000.0
+    "with_value": 4
    },
    "Several regions": {
     "items": 24,
-    "with_value": 9,
-    "stated_value_eur": 5329900000.0
+    "with_value": 9
    },
    "Crete": {
     "items": 32,
-    "with_value": 8,
-    "stated_value_eur": 857848322.32
+    "with_value": 8
    },
    "Central Greece": {
     "items": 73,
-    "with_value": 4,
-    "stated_value_eur": 743543081.0
+    "with_value": 4
    },
    "Western Greece": {
     "items": 30,
-    "with_value": 4,
-    "stated_value_eur": 675702279.5
+    "with_value": 4
    },
    "Central Macedonia": {
     "items": 33,
-    "with_value": 9,
-    "stated_value_eur": 461042326.0
+    "with_value": 9
    },
    "South Aegean": {
     "items": 30,
-    "with_value": 5,
-    "stated_value_eur": 250000000.0
+    "with_value": 5
    },
    "Thessaly": {
     "items": 19,
-    "with_value": 4,
-    "stated_value_eur": 223808000.0
+    "with_value": 4
    },
    "Ionian Islands": {
     "items": 11,
-    "with_value": 3,
-    "stated_value_eur": 146655000.0
+    "with_value": 3
    },
    "Epirus": {
     "items": 2,
-    "with_value": 2,
-    "stated_value_eur": 117970000.0
+    "with_value": 2
    },
    "Eastern Macedonia and Thrace": {
     "items": 8,
-    "with_value": 3,
-    "stated_value_eur": 63210000.0
+    "with_value": 3
    },
    "Peloponnese": {
     "items": 19,
-    "with_value": 2,
-    "stated_value_eur": 19530000.0
+    "with_value": 2
    },
    "North Aegean": {
     "items": 2,
-    "with_value": 0,
-    "stated_value_eur": 0.0
+    "with_value": 0
    }
   },
   "by_origin": {
    "Origin not stated": {
     "items": 470,
-    "with_value": 111,
-    "stated_value_eur": 40372665488.81
+    "with_value": 111
    },
    "Greek": {
     "items": 13,
-    "with_value": 8,
-    "stated_value_eur": 15040000000.0
+    "with_value": 8
    },
    "Foreign": {
     "items": 25,
-    "with_value": 12,
-    "stated_value_eur": 9780030000.0
+    "with_value": 12
    }
   },
   "by_type": {
    "investment plan": {
     "items": 33,
-    "with_value": 32,
-    "stated_value_eur": 23457040000.0
+    "with_value": 32
    },
    "acquisition": {
     "items": 47,
-    "with_value": 19,
-    "stated_value_eur": 12992000000.0
+    "with_value": 19
    },
    "fund raising": {
     "items": 7,
-    "with_value": 6,
-    "stated_value_eur": 6805000000.0
+    "with_value": 6
    },
    "new facility": {
     "items": 40,
-    "with_value": 12,
-    "stated_value_eur": 4422090000.0
+    "with_value": 12
    },
    "strategic investment": {
     "items": 80,
-    "with_value": 17,
-    "stated_value_eur": 3604062849.7999997
+    "with_value": 17
    },
    "concession": {
     "items": 16,
-    "with_value": 6,
-    "stated_value_eur": 3212500000.0
+    "with_value": 6
    },
    "privatisation": {
     "items": 34,
-    "with_value": 16,
-    "stated_value_eur": 2823724639.0099998
+    "with_value": 16
    },
    "project financing": {
     "items": 12,
-    "with_value": 9,
-    "stated_value_eur": 2125900000.0
+    "with_value": 9
    },
    "listing or share sale": {
     "items": 3,
-    "with_value": 3,
-    "stated_value_eur": 1500000000.0
+    "with_value": 3
    },
    "public contract": {
     "items": 1,
-    "with_value": 1,
-    "stated_value_eur": 1500000000.0
+    "with_value": 1
    },
    "joint venture": {
     "items": 10,
-    "with_value": 2,
-    "stated_value_eur": 1040000000.0
+    "with_value": 2
    },
    "development": {
     "items": 27,
-    "with_value": 2,
-    "stated_value_eur": 917628000.0
+    "with_value": 2
    },
    "stake purchase": {
     "items": 15,
-    "with_value": 3,
-    "stated_value_eur": 387000000.0
+    "with_value": 3
    },
    "investment approval": {
     "items": 167,
-    "with_value": 2,
-    "stated_value_eur": 324750000.0
+    "with_value": 2
    },
    "lease": {
     "items": 3,
-    "with_value": 1,
-    "stated_value_eur": 81000000.0
+    "with_value": 1
    },
    "other": {
     "items": 11,
-    "with_value": 0,
-    "stated_value_eur": 0.0
+    "with_value": 0
    },
    "merger": {
     "items": 2,
-    "with_value": 0,
-    "stated_value_eur": 0.0
+    "with_value": 0
    }
   },
   "by_status": {
    "completed": {
     "items": 95,
-    "with_value": 46,
-    "stated_value_eur": 20588952639.010002
+    "with_value": 46
    },
    "announced": {
     "items": 43,
-    "with_value": 21,
-    "stated_value_eur": 19167840000.0
+    "with_value": 21
    },
    "planned": {
     "items": 32,
-    "with_value": 10,
-    "stated_value_eur": 12260000000.0
+    "with_value": 10
    },
    "signed": {
     "items": 29,
-    "with_value": 15,
-    "stated_value_eur": 5372000000.0
+    "with_value": 15
    },
    "approved": {
     "items": 246,
-    "with_value": 27,
-    "stated_value_eur": 4722960541.799999
+    "with_value": 27
    },
    "under construction": {
     "items": 24,
-    "with_value": 7,
-    "stated_value_eur": 2354024608.0
+    "with_value": 7
    },
    "operating": {
     "items": 17,
-    "with_value": 5,
-    "stated_value_eur": 726917700.0
+    "with_value": 5
    },
    "tender": {
     "items": 20,
-    "with_value": 0,
-    "stated_value_eur": 0.0
+    "with_value": 0
    },
    "cancelled": {
     "items": 2,
-    "with_value": 0,
-    "stated_value_eur": 0.0
+    "with_value": 0
    }
   }
  },
  "public": {
   "items": 894,
   "with_value": 855,
-  "stated_value_eur": 89439617123.4,
+  "by_value_type": {
+   "transaction_done": {
+    "label": "Signed or completed private transactions",
+    "is": "the price or consideration stated for companies, stakes or state assets that changed hands",
+    "is_not": "a change of owner: not new investment, not FDI, not new cash in the economy",
+    "items": 0,
+    "stated_value_eur": 0.0
+   },
+   "transaction_announced": {
+    "label": "Announced private transactions, not yet completed",
+    "is": "agreed or proposed prices for deals still to close",
+    "is_not": "money that has changed hands; deals can change or fall through",
+    "items": 0,
+    "stated_value_eur": 0.0
+   },
+   "capex": {
+    "label": "Announced or approved private investment budgets",
+    "is": "the budget a company or a decision states for a plan or project",
+    "is_not": "money already invested, FDI or national investment; budgets are spent over years, if at all",
+    "items": 0,
+    "stated_value_eur": 0.0
+   },
+   "financing": {
+    "label": "Financing for private projects",
+    "is": "loans, bonds and credit lines raised for projects",
+    "is_not": "extra investment: the financing is often for a project already counted under budgets",
+    "items": 0,
+    "stated_value_eur": 0.0
+   },
+   "tender": {
+    "label": "Public tenders: estimated values",
+    "is": "the public buyer's estimate before bidding, excluding VAT",
+    "is_not": "a contract or a payment",
+    "items": 137,
+    "stated_value_eur": 28693247558.349995
+   },
+   "contract": {
+    "label": "Awarded or signed public contracts and concessions",
+    "is": "the value of the contract or concession, excluding VAT on TED",
+    "is_not": "payments made: contracts are paid over their life",
+    "items": 345,
+    "stated_value_eur": 44769944282.59999
+   },
+   "rrf": {
+    "label": "Recovery-fund (Greece 2.0) project budgets",
+    "is": "the approved total budget of each project in the Greece 2.0 list",
+    "is_not": "payments made or private investment",
+    "items": 373,
+    "stated_value_eur": 15976425282.450003
+   }
+  },
   "by_sector": {
    "Transport & infrastructure": {
     "items": 149,
-    "with_value": 146,
-    "stated_value_eur": 21873393995.070004
+    "with_value": 146
    },
    "Public services": {
     "items": 182,
-    "with_value": 176,
-    "stated_value_eur": 18204778869.680008
+    "with_value": 176
    },
    "Energy": {
     "items": 56,
-    "with_value": 56,
-    "stated_value_eur": 14402566746.710001
+    "with_value": 56
    },
    "Health & pharma": {
     "items": 84,
-    "with_value": 84,
-    "stated_value_eur": 8860113593.259998
+    "with_value": 84
    },
    "Defence": {
     "items": 16,
-    "with_value": 12,
-    "stated_value_eur": 5617137079.06
+    "with_value": 12
    },
    "Water & waste": {
     "items": 67,
-    "with_value": 64,
-    "stated_value_eur": 5511040032.8
+    "with_value": 64
    },
    "Tech & data centres": {
     "items": 101,
-    "with_value": 96,
-    "stated_value_eur": 4986061513.550001
+    "with_value": 96
    },
    "Real estate": {
     "items": 31,
-    "with_value": 28,
-    "stated_value_eur": 4565395897.0
+    "with_value": 28
    },
    "Other": {
     "items": 105,
-    "with_value": 105,
-    "stated_value_eur": 1421390406.21
+    "with_value": 105
    },
    "Ports & shipping": {
     "items": 48,
-    "with_value": 36,
-    "stated_value_eur": 1279816415.7699997
+    "with_value": 36
    },
    "Agri-food": {
     "items": 17,
-    "with_value": 17,
-    "stated_value_eur": 1161374081.44
+    "with_value": 17
    },
    "Financial services": {
     "items": 8,
-    "with_value": 8,
-    "stated_value_eur": 513901094.65999997
+    "with_value": 8
    },
    "Industry & manufacturing": {
     "items": 7,
-    "with_value": 7,
-    "stated_value_eur": 433774206.76
+    "with_value": 7
    },
    "Hospitality & tourism": {
     "items": 16,
-    "with_value": 14,
-    "stated_value_eur": 364873824.43
+    "with_value": 14
    },
    "Logistics": {
     "items": 2,
-    "with_value": 2,
-    "stated_value_eur": 205328267.0
+    "with_value": 2
    },
    "Retail & consumer": {
     "items": 5,
-    "with_value": 4,
-    "stated_value_eur": 38671100.0
+    "with_value": 4
    }
   },
   "by_region": {
    "Attica": {
     "items": 325,
-    "with_value": 310,
-    "stated_value_eur": 25451207599.940002
+    "with_value": 310
    },
    "Not stated": {
     "items": 239,
-    "with_value": 232,
-    "stated_value_eur": 11492862161.670002
+    "with_value": 232
    },
    "Central Macedonia": {
     "items": 57,
-    "with_value": 54,
-    "stated_value_eur": 9834571375.689999
+    "with_value": 54
    },
    "Several regions": {
     "items": 37,
-    "with_value": 33,
-    "stated_value_eur": 9490169749.25
+    "with_value": 33
    },
    "Nationwide": {
     "items": 57,
-    "with_value": 54,
-    "stated_value_eur": 9342644156.869999
+    "with_value": 54
    },
    "Crete": {
     "items": 21,
-    "with_value": 21,
-    "stated_value_eur": 3810234986.2099996
+    "with_value": 21
    },
    "South Aegean": {
     "items": 26,
-    "with_value": 26,
-    "stated_value_eur": 3737078401.76
+    "with_value": 26
    },
    "Eastern Macedonia and Thrace": {
     "items": 23,
-    "with_value": 22,
-    "stated_value_eur": 3684178916.4300003
+    "with_value": 22
    },
    "Western Greece": {
     "items": 21,
-    "with_value": 21,
-    "stated_value_eur": 3039416600.94
+    "with_value": 21
    },
    "Thessaly": {
     "items": 19,
-    "with_value": 18,
-    "stated_value_eur": 2781741546.5199995
+    "with_value": 18
    },
    "Central Greece": {
     "items": 16,
-    "with_value": 13,
-    "stated_value_eur": 1718171616.9299998
+    "with_value": 13
    },
    "Epirus": {
     "items": 9,
-    "with_value": 9,
-    "stated_value_eur": 1415359443.05
+    "with_value": 9
    },
    "Ionian Islands": {
     "items": 10,
-    "with_value": 9,
-    "stated_value_eur": 1256145445.37
+    "with_value": 9
    },
    "Western Macedonia": {
     "items": 8,
-    "with_value": 8,
-    "stated_value_eur": 989878826.0
+    "with_value": 8
    },
    "Peloponnese": {
     "items": 11,
-    "with_value": 10,
-    "stated_value_eur": 857644114.66
+    "with_value": 10
    },
    "North Aegean": {
     "items": 15,
-    "with_value": 15,
-    "stated_value_eur": 538312182.1099999
+    "with_value": 15
    }
   },
   "by_origin": {
    "Origin not stated": {
     "items": 689,
-    "with_value": 654,
-    "stated_value_eur": 58858121096.57997
+    "with_value": 654
    },
    "Greek": {
     "items": 194,
-    "with_value": 191,
-    "stated_value_eur": 27796623968.09001
+    "with_value": 191
    },
    "Greek and foreign": {
     "items": 2,
-    "with_value": 2,
-    "stated_value_eur": 2368333372.9
+    "with_value": 2
    },
    "Foreign": {
     "items": 9,
-    "with_value": 8,
-    "stated_value_eur": 416538685.83
+    "with_value": 8
    }
   },
   "by_type": {
    "public contract": {
     "items": 422,
-    "with_value": 407,
-    "stated_value_eur": 66790015786.200005
+    "with_value": 407
    },
    "RRF project": {
     "items": 373,
-    "with_value": 373,
-    "stated_value_eur": 15976425282.450003
+    "with_value": 373
    },
    "concession": {
     "items": 87,
-    "with_value": 64,
-    "stated_value_eur": 4661041257.75
+    "with_value": 64
    },
    "PPP": {
     "items": 10,
-    "with_value": 10,
-    "stated_value_eur": 1892134797.0
+    "with_value": 10
    },
    "other": {
     "items": 1,
-    "with_value": 1,
-    "stated_value_eur": 120000000.0
+    "with_value": 1
    },
    "acquisition": {
     "items": 1,
-    "with_value": 0,
-    "stated_value_eur": 0.0
+    "with_value": 0
    }
   },
   "by_status": {
    "awarded": {
     "items": 351,
-    "with_value": 340,
-    "stated_value_eur": 39275144282.60002
+    "with_value": 340
    },
    "tender": {
     "items": 159,
-    "with_value": 135,
-    "stated_value_eur": 28223247558.349995
+    "with_value": 135
    },
    "approved": {
     "items": 373,
-    "with_value": 373,
-    "stated_value_eur": 15976425282.450003
+    "with_value": 373
    },
    "signed": {
     "items": 7,
-    "with_value": 4,
-    "stated_value_eur": 4664800000.0
+    "with_value": 4
    },
    "under construction": {
     "items": 1,
-    "with_value": 1,
-    "stated_value_eur": 830000000.0
+    "with_value": 1
    },
    "planned": {
     "items": 2,
-    "with_value": 1,
-    "stated_value_eur": 350000000.0
+    "with_value": 1
    },
    "announced": {
     "items": 1,
-    "with_value": 1,
-    "stated_value_eur": 120000000.0
+    "with_value": 1
    }
   }
  },
@@ -593,18 +633,15 @@
   "by_origin": {
    "not stated": {
     "items": 71,
-    "with_value": 32,
-    "stated_value_eur": 15858959639.01
+    "with_value": 32
    },
    "domestic": {
     "items": 7,
-    "with_value": 3,
-    "stated_value_eur": 1933000000.0
+    "with_value": 3
    },
    "foreign": {
     "items": 12,
-    "with_value": 5,
-    "stated_value_eur": 934500000.0
+    "with_value": 5
    }
   }
  }

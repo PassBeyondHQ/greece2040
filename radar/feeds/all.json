@@ -1,0 +1,1390 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040 Investment Radar: All sectors and regions",
+ "home_page_url": "https://greece2040.com/radar/alerts/",
+ "feed_url": "https://greece2040.com/radar/feeds/all.json",
+ "language": "en",
+ "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
+ "items": [
+  {
+   "id": "kimdis:26AWRD020539392",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020539392",
+   "title": "€4.4m award: 1st direct award to temporary contractors, 1st invitation of Athens Bar Association (DSA), e-ESIDIS ref. 558049",
+   "content_text": "Region of the Ionian Islands. (Ionian Islands), 2026-12-24. Value €4.4m excluding VAT. Contractor: ΥΠΕΡΑΣΤΙΚΟ ΚΤΕΛ ΝΟΜΟΥ ΚΕΡΚΥΡΑΣ ΑΝΩΝΥΜΗ ΜΕΤΑΦΟΡΙΚΗ ΤΟΥΡΙΣΤΙΚΗ ΚΑΙ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ Ν. ΚΕΡΚΥΡΑΣ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020539392 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-24T12:00:00Z",
+   "tags": [
+    "other",
+    "Ionian Islands"
+   ],
+   "_radar": {
+    "value_eur": 4441032.4,
+    "kind": "award",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΙΟΝΙΩΝ ΝΗΣΩΝ",
+    "region": "EL62",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020539135",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020539135",
+   "title": "€1.9m contract: Construction contract: replacement of the old water network in Trikala city centre.",
+   "content_text": "Municipal Water Supply and Sewerage Company of Trikala (DEYA). (Thessaly), 2026-12-24. Value €1.9m excluding VAT. Contractor: ΛΑΤΟΜΕΙΑ ΤΥΡΝΑΒΟΥ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020539135 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-24T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Thessaly"
+   ],
+   "_radar": {
+    "value_eur": 1871000.0,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ ΑΠΟΧΕΤΕΥΣΗΣ ΤΡΙΚΑΛΩΝ",
+    "region": "EL61",
+    "municipality": null,
+    "sector": "infrastructure",
+    "funding": [
+     "pde_national"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020526944",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020526944",
+   "title": "€40.0m contract: Σ-Π 77Μ/26 ΤΗΣ ΑΣΔΥΣ/ΔΠΜ ΚΑΙ ΕΛΠΕ ΜΑΕ",
+   "content_text": "Ministry of National Defence (National / not stated), 2026-12-23. Value €40.0m excluding VAT. Contractor: ΕΛΛΗΝΙΚΑ ΠΕΤΡΕΛΑΙΑ ΜΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020526944 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "other",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 40000000.0,
+    "kind": "contract",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
+    "region": null,
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020524575",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020524575",
+   "title": "€5.2m contract: Maintenance of railway tunnel signalling, remote control, ETCS, telecoms, AYLA and M&E systems, Zevgolatio–Aigio section.",
+   "content_text": "Hellenic Railways Organisation (OSE) (Western Greece), 2026-12-23. Value €5.2m excluding VAT. Contractor: ΜΕΤΚΑ ΑΤΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020524575 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Western Greece"
+   ],
+   "_radar": {
+    "value_eur": 5201788.0,
+    "kind": "contract",
+    "buyer": "ΟΡΓΑΝΙΣΜΟΣ ΣΙΔΗΡΟΔΡΟΜΩΝ ΕΛΛΑΔΑΣ (ΟΣΕ)",
+    "region": "EL63",
+    "municipality": null,
+    "sector": "infrastructure",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020523542",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020523542",
+   "title": "€2.3m award: Award of results of open electronic tender (below thresholds) 709/2026@IDEP/EKETA",
+   "content_text": "National Centre for Research and Technological Development (EKETA) (Western Macedonia), 2026-12-23. Value €2.3m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020523542 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "construction",
+    "Western Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 2255528.85,
+    "kind": "award",
+    "buyer": "ΕΘΝ. ΚΕΝΤΡΟ ΕΡΕΥΝΑΣ & ΤΕΧΝΟΛ. ΑΝΑΠΤ. (ΕΚΕΤΑ)",
+    "region": "EL53",
+    "municipality": null,
+    "sector": "construction",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020539945",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020539945",
+   "title": "€1.8m contract: External water supply networks of South Santorini.",
+   "content_text": "Municipal Water Supply and Sewerage Company of Thira (DEYA). (South Aegean), 2026-12-23. Value €1.8m excluding VAT. Contractor: ΤΕΧΝΗΜΑ ΑΙΓΑΙΟΥ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020539945 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "South Aegean"
+   ],
+   "_radar": {
+    "value_eur": 1841923.48,
+    "kind": "contract",
+    "buyer": "Δ.Ε.Υ.Α ΘΗΡΑΣ",
+    "region": "EL42",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "pde_national"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020522492",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020522492",
+   "title": "€1.6m contract: Restoration of sidewalks and asphalt pavements of DEYAR works damaged by the 14 October 2026 storm, Rhodes, in four sections…",
+   "content_text": "Municipal Water Supply and Sewerage Company of Rhodes (DEYAR). (South Aegean), 2026-12-23. Value €1.6m excluding VAT. Contractor: ΔΟΜΟΤΕΚΑ ΤΕΧΝΙΚΗ ΤΟΥΡΙΣΤΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020522492 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "South Aegean"
+   ],
+   "_radar": {
+    "value_eur": 1584800.0,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ ΑΠΟΧΕΤΕΥΣΗΣ ΔΗΜΟΥ ΡΟΔΟΥ (Δ.Ε.Υ.ΑΡ)",
+    "region": "EL42",
+    "municipality": null,
+    "sector": "infrastructure",
+    "funding": [
+     "own_funds"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020526567",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020526567",
+   "title": "€1.5m award: DE decision to award 'Necessary works for the operation of the closed gymnasium of New Ikonio Perama'.",
+   "content_text": "Municipality of Perama (Attica), 2026-12-23. Value €1.5m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020526567 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "construction",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1451612.9,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΣ ΠΕΡΑΜΑΤΟΣ",
+    "region": "EL30",
+    "municipality": "Περάματος",
+    "sector": "construction",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020535076",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020535076",
+   "title": "€1.4m contract: Stabilisation and restoration of the seaside west wall of the southern perimeter of Methoni Castle.",
+   "content_text": "Ministry of Culture (Peloponnese), 2026-12-23. Value €1.4m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020535076 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "construction",
+    "Peloponnese"
+   ],
+   "_radar": {
+    "value_eur": 1357358.08,
+    "kind": "contract",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΠΟΛΙΤΙΣΜΟΥ",
+    "region": "EL65",
+    "municipality": null,
+    "sector": "construction",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020535300",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020535300",
+   "title": "€1.4m contract: Restoration and re-exposure of the Octagon in the N. Therma (Oikia Neronos) complex at ancient Olympia.",
+   "content_text": "Ministry of Culture (Western Greece), 2026-12-23. Value €1.4m excluding VAT. Contractor: ΑΚΛΙΜΩΝ ΤΕΧΝΙΚΗ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020535300 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "construction",
+    "Western Greece"
+   ],
+   "_radar": {
+    "value_eur": 1357278.08,
+    "kind": "contract",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΠΟΛΙΤΙΣΜΟΥ",
+    "region": "EL63",
+    "municipality": null,
+    "sector": "construction",
+    "funding": [
+     "espa"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020537287",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020537287",
+   "title": "€1.1m contract: Burial and exhumation works at the 'Anastaseos tou Kyriou' and 'Malakopi' cemeteries.",
+   "content_text": "Municipality of Thessaloniki (Central Macedonia), 2026-12-23. Value €1.1m excluding VAT. Contractor: ΜΚΚ ΤΕΧΝΙΚΑ ΕΡΓΑ ΤΕΧΝΙΚΗ ΒΙΟΜΗΧΑΝΙΚΗ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020537287 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "other",
+    "Central Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 1112480.0,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+    "region": "EL52",
+    "municipality": "Θεσσαλονίκης",
+    "sector": "other",
+    "funding": [
+     "own_funds"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020530472",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020530472",
+   "title": "€13.2m award: ΔΕΑ-42338 Μελέτη, προμήθεια εξοπλισμού & εγκατάσταση (έργο με το κλειδί στο χέρι) για το SVC ΑΡΑΧΘΟΥ",
+   "content_text": "ADMIE S.A. (Independent Power Transmission Operator) (National / not stated), 2026-12-22. Value €13.2m excluding VAT. Contractor: ΕΝΩΣΗ NARI - ΕΛΕΚΤΡΟΜΕΚ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020530472 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 13185087.0,
+    "kind": "award",
+    "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ ΑΔΜΗΕ ΑΕ",
+    "region": null,
+    "municipality": null,
+    "sector": "infrastructure",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020527529",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020527529",
+   "title": "€11.9m award: 1966-Έγκριση 11ης τροποποίησης του πίνακα δρομολογίων μεταφοράς μαθητών, της 1ης Πρόσκλησης Υποβολής Προσφορών, για την ανάθεση υπηρεσιών με",
+   "content_text": "Region of Central Macedonia. (Central Macedonia), 2026-12-22. Value €11.9m excluding VAT. Contractor: Συνεταιρισμός Επιβατικών Δ.Χ. Αυτοκινήτων Παιονίας Ν. Κιλκίς. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020527529 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "other",
+    "Central Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 11891041.2,
+    "kind": "award",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΚΕΝΤΡΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
+    "region": "EL52",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020530062",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020530062",
+   "title": "€7.7m contract: Σύμβαση υπηρεσίας \"Επεξεργασία και Υγειονομική Ταφή απορριμμάτων στο ΧΥΤ Καβάλας\"",
+   "content_text": "DIAAMATH AAE (Eastern Macedonia and Thrace), 2026-12-22. Value €7.7m excluding VAT. Contractor: ΜΕΣΟΓΕΙΟΣ AQUA ΜΟΝ.ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020530062 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Eastern Macedonia and Thrace"
+   ],
+   "_radar": {
+    "value_eur": 7735916.26,
+    "kind": "contract",
+    "buyer": "ΔΙΑΑΜΑΘ ΑΑΕ",
+    "region": "EL51",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020513879",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020513879",
+   "title": "€2.4m contract: ΣΥΜΒΑΣΗ Δ17/2026 ΠΡΟΜΗΘΕΙΑΣ ΚΑΙ ΕΓΚΑΤΑΣΤΑΣΗΣ ΔΥΟ (2) ΠΛΗΡΩΣ ΑΥΤΟΜΑΤΟΠΟΙΗΜΕΝΩΝ ΡΟΜΠΟΤΙΚΩΝ ΣΥΣΤΗΜΑΤΩΝ ΔΙΑΛΥΣΗΣ ΚΥΤΤΑΡΟΣΤΑΤΙΚΩΝ ΦΑΡΜΑΚΩΝ",
+   "content_text": "Π.Γ.Ν. «ΑΤΤΙΚΟΝ» - Γ.Ν.Δ.Α. «Η ΑΓΙΑ ΒΑΡΒΑΡΑ» ΟΡΓΑΝΙΚΗ ΜΟΝΑΔΑ ΕΔΡΑΣ Π.Γ.Ν. «ΑΤΤΙΚΟΝ» (Attica), 2026-12-22. Value €2.4m excluding VAT. Contractor: MEDITRUST GROUP Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020513879 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 2399800.0,
+    "kind": "contract",
+    "buyer": "Π.Γ.Ν. «ΑΤΤΙΚΟΝ» - Γ.Ν.Δ.Α. «Η ΑΓΙΑ ΒΑΡΒΑΡΑ» ΟΡΓΑΝΙΚΗ ΜΟΝΑΔΑ ΕΔΡΑΣ Π.Γ.Ν. «ΑΤΤΙΚΟΝ»",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020507199",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020507199",
+   "title": "€1.8m contract: ΜΕΤΑΦΟΡΑ ΜΑΘΗΤΩΝ ΓΙΑ ΤΑ ΣΧΟΛΙΚΑ ΕΤΗ 2026-2030",
+   "content_text": "Region of Epirus (Epirus), 2026-12-22. Value €1.8m excluding VAT. Contractor: ΥΠΕΡΑΣΤΙΚΟ ΚΤΕΛ ΘΕΣΠΡΩΤΙΑΣ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020507199 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "other",
+    "Epirus"
+   ],
+   "_radar": {
+    "value_eur": 1819145.0,
+    "kind": "contract",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΗΠΕΙΡΟΥ",
+    "region": "EL54",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020509824",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020509824",
+   "title": "€1.8m contract: ΔΙΑΜΟΡΦΩΣΗ ΠΕΖΟΔΡΟΜΙΩΝ, ΟΔΩΝ ΗΠΙΑΣ ΚΥΚΛΟΦΟΡΙΑΣ ΚΑΙ ΚΑΤΑΣΚΕΥΗ ΠΟΔΗΛΑΤΟΔΡΟΜΟΥ ΣΤΗΝ ΠΕΡΙΟΧΗ ΝΕΑΠΟΛΗ",
+   "content_text": "Municipality of Volos (Thessaly), 2026-12-22. Value €1.8m excluding VAT. Contractor: Κ/Ξ ΕΚΤΩΡ ΤΕΧΝΙΚΗ Α.Ε. - ΓΕΩΡΥΘΜΙΚΗ Α.Τ.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020509824 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Thessaly"
+   ],
+   "_radar": {
+    "value_eur": 1811722.72,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΒΟΛΟΥ",
+    "region": "EL61",
+    "municipality": "Βόλου",
+    "sector": "infrastructure",
+    "funding": [
+     "espa"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020528583",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020528583",
+   "title": "€1.5m award: Κατακύρωση διαγωνισμού ΤΔ-090/26, με αντικείμενο την «Ασφάλιση Αστικής Ευθύνης έναντι Τρίτων (General Liability Insurance) της ΣΤΑ.ΣΥ Μ.Α.Ε.",
+   "content_text": "Fixed Communications S.A. (STASY) (Attica), 2026-12-22. Value €1.5m excluding VAT. Contractor: ΙΝΤΕΡΑΜΕΡΙΚΑΝ ΕΛΛΗΝΙΚΗ ΑΣΦΑΛΙΣΤΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020528583 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1495003.24,
+    "kind": "award",
+    "buyer": "ΣΤΑΘΕΡΕΣ ΣΥΓΚΟΙΝΩΝΙΕΣ Α.Ε. (ΣΤΑΣΥ)",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020515778",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020515778",
+   "title": "€1.1m contract: Α/Α 12 LINEZOLID SOL.INF & SOL.IV.INF 2MG/ML (ATC J01XX08)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-22. Value €1.1m excluding VAT. Contractor: ΚΟΠΕΡ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020515778 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1075640.63,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020511133",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020511133",
+   "title": "€1.1m award: Απόφαση 256-2026 Δ.Σ. Δ.Ε.Υ.Α.Α.:''Έγκριση τροποποίησης της σύμβασης με τίτλο: «Διαχείριση δικτύων ύδρευσης στις Δ.Ε. Συμπολιτείας και Ερινε",
+   "content_text": "Municipality of Aegialia (Western Greece), 2026-12-22. Value €1.1m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020511133 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Western Greece"
+   ],
+   "_radar": {
+    "value_eur": 1060518.0,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ ΑΠΟΧΕΤΕΥΣΗΣ ΑΙΓΙΑΛΕΙΑΣ",
+    "region": "EL63",
+    "municipality": "Αιγιαλείας",
+    "sector": "water_waste",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020516578",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020516578",
+   "title": "€1.1m contract: Α/Α 7 ESOMEPRAZOLE SODIUM PD.I.S.INF 40MG/VIAL (ATC A02BC05)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-22. Value €1.1m excluding VAT. Contractor: ΑΝΦΑΡΜ ΕΛΛΑΣ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020516578 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1054200.13,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020529141",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020529141",
+   "title": "€1.0m contract: Προμήθεια και Τοποθέτηση Οργάνων Παιδικών Χαρών και Δαπέδων Ασφαλείας",
+   "content_text": "Municipality of Oreokastro (Central Macedonia), 2026-12-22. Value €1.0m excluding VAT. Contractor: GREEN DEVELOPMENT ΜΟΝ. ΙΚΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020529141 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Central Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 1039238.5,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΩΡΑΙΟΚΑΣΤΡΟΥ",
+    "region": "EL52",
+    "municipality": "Ωραιοκάστρου",
+    "sector": "infrastructure",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020533146",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020533146",
+   "title": "€7.8m award: ΜΕΡΙΚΗ ΑΝΑΚΛΗΣΗ ΑΠΟΦΑΣΗΣ ΚΑΤΑΚΥΡΩΣΗΣ ΚΑΙ ΝΕΑ ΚΑΤΑΚΥΡΩΣΗ ΔΙΑΓΩΝΙΣΜΟΥ 846/2024",
+   "content_text": "ΕΛΛΗΝΙΚΗ ΑΕΡΟΠΟΡΙΚΗ ΒΙΟΜΗΧΑΝΙΑ (Ε.Α.Β.) Α.Ε. (N.43/1975) (National / not stated), 2026-12-21. Value €7.8m excluding VAT. Contractor: ΑΜΒΡΟΣΙΑ ΕΠΙΣΗΤΙΣΤΙΚΕΣ ΕΠΙΧΕΙΡΗΣΕΙΣ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020533146 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "other",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 7849600.0,
+    "kind": "award",
+    "buyer": "ΕΛΛΗΝΙΚΗ ΑΕΡΟΠΟΡΙΚΗ ΒΙΟΜΗΧΑΝΙΑ (Ε.Α.Β.) Α.Ε. (N.43/1975)",
+    "region": null,
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020509496",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020509496",
+   "title": "€4.0m contract: Σύμβουλος Υποστήριξης της Ειδικής Υπηρεσίας Διαχείρισης Προγραμμάτων «Περιβάλλον και Κλιματική Αλλαγή» και «Πολιτική Προστασία»», στο πλαίσι",
+   "content_text": "ΥΠΟΥΡΓΕΙΟ ΟΙΚΟΝΟΜΙΚΩΝ (Attica), 2026-12-21. Value €4.0m excluding VAT. Contractor: FORVIS MAZARS ΣΥΜΒΟΥΛΕΥΤΙΚΗ ΜΟΝΟΠΡΟΣΩΠΗ ΙΚΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020509496 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 3983520.0,
+    "kind": "contract",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΟΙΚΟΝΟΜΙΚΩΝ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "pde_national"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020510453",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020510453",
+   "title": "€4.0m contract: ΣΥΜΒΑΣΗ ΠΡΟΜΗΘΕΙΑΣ ΗΛΕΚΤΡΙΚΟΥ ΡΕΥΜΑΤΟΣ",
+   "content_text": "Municipality of Trikala (Thessaly), 2026-12-21. Value €4.0m excluding VAT. Contractor: ΕΤΑΙΡΕΙΑ ΠΡΟΜΗΘΕΙΑΣ ΑΕΡΙΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣ-ΘΕΣΣΑΛΙΑΣ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020510453 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "other",
+    "Thessaly"
+   ],
+   "_radar": {
+    "value_eur": 3962264.15,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΤΡΙΚΚΑΙΩΝ",
+    "region": "EL61",
+    "municipality": "Τρικκαίων",
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020503334",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020503334",
+   "title": "€3.0m award: Έγκριση πρακτικού για το έργο «ΚΑΤΕΠΕΙΓΟΥΣΕΣ ΕΡΓΑΣΙΕΣ ΟΛΟΚΛΗΡΩΣΗΣ ΑΠΟΚΑΤΑΣΤΑΣΗΣ ΚΤΙΡΙΟΥ ΝΕΑΣ ΑΓΟΡΑΣ ΡΟΔΟΥ ΣΕ ΣΥΝΕΧΕΙΑ ΤΗΣ ΑΠΟ 14/10/2026 ΘΕΟ",
+   "content_text": "Municipality of Rhodes (South Aegean), 2026-12-21. Value €3.0m excluding VAT. Contractor: ΣΤΗΡΙΞΙΣ ΤΕΧΝΙΚΗ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020503334 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "construction",
+    "South Aegean"
+   ],
+   "_radar": {
+    "value_eur": 2998213.29,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΣ ΡΟΔΟΥ",
+    "region": "EL42",
+    "municipality": "Ρόδου",
+    "sector": "construction",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020518386",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020518386",
+   "title": "€2.8m contract: «Τηλεσυμβουλευτικής στην ΠΦΥ και την Ψυχική Υγεία»",
+   "content_text": "ΗΔΙΚΑ Α.Ε (ΗΛΕΚΤΡΟΝΙΚΗ ΔΙΑΚΥΒΕΡΝΗΣΗ - ΚΟΙΝΩΝΙΚΗ ΑΣΦΑΛΙΣΗ Α.Ε) (National / not stated), 2026-12-21. Value €2.8m excluding VAT. Contractor: ΟΤΕ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020518386 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "tech",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 2845000.0,
+    "kind": "contract",
+    "buyer": "ΗΔΙΚΑ Α.Ε (ΗΛΕΚΤΡΟΝΙΚΗ ΔΙΑΚΥΒΕΡΝΗΣΗ - ΚΟΙΝΩΝΙΚΗ ΑΣΦΑΛΙΣΗ Α.Ε)",
+    "region": null,
+    "municipality": null,
+    "sector": "tech",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020507752",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020507752",
+   "title": "€2.7m contract: Έγκριση ανάθεσης της εκτέλεσης του έργου της μεταφοράς μαθητών στους προσωρινούς μειοδότες της Πρώτης πρόσκλησης",
+   "content_text": "Region of Epirus (National / not stated), 2026-12-21. Value €2.7m excluding VAT. Contractor: Κοινοπραξία Ταξί Κόνιτσας. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020507752 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "other",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 2742297.44,
+    "kind": "contract",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΗΠΕΙΡΟΥ",
+    "region": null,
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020514432",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020514432",
+   "title": "€2.2m award: ΤΡΟΠΟΠΟΙΗΣΗ ΣΥΜΒΑΣΗΣ ΚΑΘΑΡΙΟΤΗΤΑΣ",
+   "content_text": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΜΥΤΙΛΗΝΗΣ 'ΒΟΣΤΑΝΕΙΟ' (North Aegean), 2026-12-21. Value €2.2m excluding VAT. Contractor: ΑΝΟΔΙΚΗ SERVICES Ε.Π.Ε. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020514432 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "North Aegean"
+   ],
+   "_radar": {
+    "value_eur": 2219841.72,
+    "kind": "award",
+    "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΜΥΤΙΛΗΝΗΣ 'ΒΟΣΤΑΝΕΙΟ'",
+    "region": "EL41",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020503514",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020503514",
+   "title": "€1.8m award: «Αναβάθμιση της Υποδομής Επικοινωνιών Φωνής στο ΠΒΚ» (Κ-498Ν)",
+   "content_text": "Ministry of National Defence (Crete), 2026-12-21. Value €1.8m excluding VAT. Contractor: SSA ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020503514 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "construction",
+    "Crete"
+   ],
+   "_radar": {
+    "value_eur": 1828450.0,
+    "kind": "award",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
+    "region": "EL43",
+    "municipality": null,
+    "sector": "construction",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020495850",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020495850",
+   "title": "€1.6m contract: «ΣΥΜΒΑΣΗ:Αποκαταστάσεις αγροτικής οδοποιίας, παραλιακού μετώπου και λοιπών υποδομών δήμου Αγιάς από την θεομηνία DANIEL & ELIAS»",
+   "content_text": "Municipality of Aghia (Thessaly), 2026-12-21. Value €1.6m excluding VAT. Contractor: ΑΒΡΑΝΑΣ ΑΤΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020495850 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "construction",
+    "Thessaly"
+   ],
+   "_radar": {
+    "value_eur": 1610369.9,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΑΓΙΑΣ",
+    "region": "EL61",
+    "municipality": "Αγιάς",
+    "sector": "construction",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020495787",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020495787",
+   "title": "€1.2m contract: ΣΥΜΒΑΣΗ ΓΙΑ ΓΙΑ ΤΗΝ ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ Α) ΚΑΘΑΡΙΟΤΗΤΑΣ ΤΩΝ ΚΤΙΡΙΑΚΩΝ ΕΓΚΑΤΑΣΤΑΣΕΩΝ ΚΑΙ ΤΟΥ ΠΕΡΙΒΑΛΛΟΝΤΟΣ ΧΩΡΟΥ, B) ΣΥΝΤΗΡΗΣΗΣ ΠΡΑΣΙΝΟΥ, ΕΥΠΡΕΠ",
+   "content_text": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΚΕΡΚΥΡΑΣ (Ionian Islands), 2026-12-19. Value €1.2m excluding VAT. Contractor: ΑΝΟΔΙΚΗ ΥΠΗΡΕΣΙΕΣ ΔΙΑΧΕΙΡΙΣΗΣ ΠΕΡΙΒΑΛΛΟΝΤΟΣ, ΟΙΚΟΝΟΜΙΑΣ, ΔΙΟΙΚΗΣΗΣ Ε.Π.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020495787 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Ionian Islands"
+   ],
+   "_radar": {
+    "value_eur": 1171740.0,
+    "kind": "contract",
+    "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΚΕΡΚΥΡΑΣ",
+    "region": "EL62",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020410613",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020410613",
+   "title": "€107.0m award: Implementation of student housing, educational and research facilities and other infrastructure of Democritus University of Thrace via PPP",
+   "content_text": "Democritus University of Thrace (National / not stated), 2026-12-18. Value €107.0m excluding VAT. Contractor: AKTOR ΣΥΜΜΕΤΟΧΕΣ ΣΕ ΕΡΓΑ ΠΑΡΑΧΩΡΗΣΕΩΝ ΚΑΙ ΣΔΙΤ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020410613 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "construction",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 107000000.0,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΚΡΙΤΕΙΟ ΠΑΝΕΠΙΣΤΗΜΙΟ ΘΡΑΚΗΣ",
+    "region": null,
+    "municipality": null,
+    "sector": "construction",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020488551",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020488551",
+   "title": "€5.1m contract: ΒΕΛΤΙΩΣΗ-ΕΠΕΚΤΑΣΗ ΥΦΙΣΤΑΜΕΝΟΥ ΒΡΕΦΟΝΗΠΙΑΚΟΥ ΣΤΑΘΜΟΥ \"ΜΗΤΕΡΑ\" ΣΤΟΝ ΑΓΙΟ ΙΩΑΝΝΗ",
+   "content_text": "Municipality of Heraklion (Crete), 2026-12-18. Value €5.1m excluding VAT. Contractor: ΚΑΝΤΙΑ ΤΕΧΝΙΚΗ-ΜΕΘΟΔΙΚΗ ΚΟΙΝΟΠΡΑΞΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020488551 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "construction",
+    "Crete"
+   ],
+   "_radar": {
+    "value_eur": 5123822.9,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΗΡΑΚΛΕΙΟΥ (ΚΡΗΤΗΣ)",
+    "region": "EL43",
+    "municipality": "Ηρακλείου",
+    "sector": "construction",
+    "funding": [
+     "espa"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020490926",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020490926",
+   "title": "€4.3m contract: Υποστήριξη διοικητικών και οργανωτικών μεταβολών στη διοίκηση του δημόσιου συστήματος ψυχικής υγείας» (CPV 75120000-3 και CPV 85312300-2)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-18. Value €4.3m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020490926 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 4340000.0,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "pde_national"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020488432",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020488432",
+   "title": "€4.0m contract: ΣΥΜΦΩΝΗΤΙΚΟ ΕΡΓΟΥ:\"ΑΝΑΠΛΑΣΗ ΔΙΚΤΥΟΥ ΚΟΙΝΟΧΡΗΣΤΩΝ ΧΩΡΩΝ ΔΗΜΟΤΙΚΗΣ ΕΝΟΤΗΤΑΣ ΝΕΑΣ ΦΙΛΑΔΕΛΦΕΙΑΣ»Α.Μ:44/2026",
+   "content_text": "ΔΗΜΟΣ ΝΕΑΣ ΦΙΛΑΔΕΛΦΕΙΑΣ - ΝΕΑΣ ΧΑΛΚΗΔΟΝΑΣ (Attica), 2026-12-18. Value €4.0m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020488432 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "construction",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 4000000.0,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΝΕΑΣ ΦΙΛΑΔΕΛΦΕΙΑΣ - ΝΕΑΣ ΧΑΛΚΗΔΟΝΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "construction",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020501921",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020501921",
+   "title": "€3.6m award: Καθαρισμός ρεμάτων Περιφερειακής Ενότητας Ανατολικής Αττικής 2026-2028",
+   "content_text": "Region of Attica (Attica), 2026-12-18. Value €3.6m excluding VAT. Contractor: ΦΡΑΤΕΚ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020501921 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 3629032.26,
+    "kind": "award",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020493216",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020493216",
+   "title": "€1.8m contract: 1ο ΥΠΟΕΡΓΟ: ΑΝΑΚΑΤΑΣΚΕΥΗ-ΕΚΣΥΓΧΡΟΝΙΣΜΟΣ ΕΠΑΡΧΙΑΚΗΣ ΟΔΟΥ 38 ΣΤΗΝ ΠΕΡΙΟΧΗ ΕΙΣΟΔΟΥ ΠΟΛΥΤΕΧΝΕΙΟΥ ΚΡΗΤΗΣ",
+   "content_text": "Region of Crete (Crete), 2026-12-18. Value €1.8m excluding VAT. Contractor: ΔΡΑΚΑΚΗΣ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020493216 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Crete"
+   ],
+   "_radar": {
+    "value_eur": 1839661.3,
+    "kind": "contract",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΚΡΗΤΗΣ",
+    "region": "EL43",
+    "municipality": null,
+    "sector": "infrastructure",
+    "funding": [
+     "espa"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020492831",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020492831",
+   "title": "€1.4m contract: ΣΥΜΒΑΣΗ 95393-ΠΡΟΜΗΘΕΙΑ ΚΑΙ ΕΚΔΟΣΗ ΗΛΕΚΤΡΟΝΙΚΩΝ ΔΙΑΤΑΚΤΙΚΩΝ ΓΙΑ ΤΟΥΣ ΕΡΓΑΖΟΜΕΝΟΥΣ ΤΗΣ ΟΣΥ ΜΑΕ",
+   "content_text": "O.SY. S.A. - Road Transport S.A. (National / not stated), 2026-12-18. Value €1.4m excluding VAT. Contractor: ΕΛΛΗΝΙΚΕΣ ΥΠΕΡΑΓΟΡΕΣ ΣΚΛΑΒΕΝΙΤΗΣ ΑΝΩΝΥΜΗ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020492831 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "tech",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 1400000.0,
+    "kind": "contract",
+    "buyer": "Ο.ΣΥ. Α.Ε. - ΟΔΙΚΕΣ ΣΥΓΚΟΙΝΩΝΙΕΣ Α.Ε.",
+    "region": null,
+    "municipality": null,
+    "sector": "tech",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020491779",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020491779",
+   "title": "€1.4m contract: ΣΥΜΒΑΣΗ 95408 - ΑΣΦΑΛΙΣΗ ΟΧΗΜΑΤΩΝ ΟΣΥ ΜΑΕ",
+   "content_text": "O.SY. S.A. - Road Transport S.A. (National / not stated), 2026-12-18. Value €1.4m excluding VAT. Contractor: ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ ΓΕΝΙΚΩΝ ΑΣΦΑΛΙΣΕΩΝ ΑΣΦΑΛΕΙΑΙ Γ. ΣΙΔΕΡΗΣ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020491779 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "other",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 1357698.84,
+    "kind": "contract",
+    "buyer": "Ο.ΣΥ. Α.Ε. - ΟΔΙΚΕΣ ΣΥΓΚΟΙΝΩΝΙΕΣ Α.Ε.",
+    "region": null,
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020498137",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020498137",
+   "title": "€1.4m contract: Σύμβαση παροχής υπηρεσιών εκμετάλλευσης του Φοιτητικού Εστιατορίου για τη σίτιση των φοιτητών του Πολυτεχνείου Κρήτης.",
+   "content_text": "ΠΟΛΥΤΕΧΝΕΙΟ ΚΡΗΤΗΣ (Crete), 2026-12-18. Value €1.4m excluding VAT. Contractor: ΓΕΥΣΗΝΟΥΣ Ε.Π.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020498137 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "other",
+    "Crete"
+   ],
+   "_radar": {
+    "value_eur": 1356796.44,
+    "kind": "contract",
+    "buyer": "ΠΟΛΥΤΕΧΝΕΙΟ ΚΡΗΤΗΣ",
+    "region": "EL43",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020486789",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020486789",
+   "title": "€1.2m contract: Σύμβαση για την Παροχή Υπηρεσιών ιατρικού προσωπικού για την παροχή πρώτων βοηθειών και μίσθωσης ασθενοφόρου για διακομιδή επειγόντων περιστ",
+   "content_text": "ΟΡΓΑΝΙΣΜΟΣ ΔΙΑΧΕΙΡΙΣΗΣ ΚΑΙ ΑΝΑΠΤΥΞΗΣ ΠΟΛΙΤΙΣΤΙΚΩΝ ΠΟΡΩΝ (Several regions), 2026-12-18. Value €1.2m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020486789 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "health",
+    "Several regions"
+   ],
+   "_radar": {
+    "value_eur": 1237240.0,
+    "kind": "contract",
+    "buyer": "ΟΡΓΑΝΙΣΜΟΣ ΔΙΑΧΕΙΡΙΣΗΣ ΚΑΙ ΑΝΑΠΤΥΞΗΣ ΠΟΛΙΤΙΣΤΙΚΩΝ ΠΟΡΩΝ",
+    "region": "multi",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020530958",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020530958",
+   "title": "€1.2m award: ΔΕΑ-526078_ΣΧΕΔΙΑΣΜΟΣ, ΥΛΟΠΟΙΗΣΗ, ΨΗΦΙΑΚΗ ΛΕΙΤΟΥΡΓΙΑ & ΕΠΙΧΕΙΡΗΣΙΑΚΗ ΥΠΟΣΤΗΡΙΞΗ ΤΩΝ ΠΑΓΙΩΝ ΤΟΥ ΑΔΜΗΕ",
+   "content_text": "ADMIE S.A. (Independent Power Transmission Operator) (National / not stated), 2026-12-18. Value €1.2m excluding VAT. Contractor: ΑΪΝΟΟΥΧΑΟΥ ΑNΩΝΥΜΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020530958 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "tech",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 1231000.0,
+    "kind": "award",
+    "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ ΑΔΜΗΕ ΑΕ",
+    "region": null,
+    "municipality": null,
+    "sector": "tech",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020483593",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020483593",
+   "title": "€1.2m contract: Προμήθεια υγρών καυσίμων (πετρέλαιο κίνησης-πετρέλαιο θέρμανσης-βενζίνης) & λιπαντικών για τις ανάγκες του Δήμου Κιλκίς ετών 2026-2027 Ομάδα",
+   "content_text": "Municipality of Kilkis (Central Macedonia), 2026-12-18. Value €1.2m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020483593 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "other",
+    "Central Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 1155650.0,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΚΙΛΚΙΣ",
+    "region": "EL52",
+    "municipality": "Κιλκίς",
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020489703",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020489703",
+   "title": "€1.1m contract: ΣΥΜΒΑΣΗ-Μίσθωση πολυμηχ/των για εκτυπωτικές ανάγκες Υπηρεσιών και Σχολικών Δ/νσεων Δήμου Παλλήνης",
+   "content_text": "Municipality of Pallini (Attica), 2026-12-18. Value €1.1m excluding VAT. Contractor: ΑΚΤΙΒ ΚΟΜΠΙΟΥΤΕΡ ΣΥΣΤΕΜΣ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020489703 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "tech",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1139112.0,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΠΑΛΛΗΝΗΣ",
+    "region": "EL30",
+    "municipality": "Παλλήνης",
+    "sector": "tech",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020468946",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020468946",
+   "title": "€2.5m contract: Προμήθεια μηχανολογικού εξοπλισμού με χρηματοδοτική μίσθωση (leasing)",
+   "content_text": "Municipality of Voria Kerkyra (Ionian Islands), 2026-12-17. Value €2.5m excluding VAT. Contractor: ΒΙΟΜΗΧΑΝΙΑ ΕΙΔΙΚΩΝ ΚΑΤΑΣΚΕΥΩΝ Α ΚΑΟΥΣΗΣ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020468946 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-17T12:00:00Z",
+   "tags": [
+    "other",
+    "Ionian Islands"
+   ],
+   "_radar": {
+    "value_eur": 2493200.0,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΒΟΡΕΙΑΣ ΚΕΡΚΥΡΑΣ",
+    "region": "EL62",
+    "municipality": "Βόρειας Κέρκυρας",
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020472396",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020472396",
+   "title": "€1.4m contract: Προμήθεια και τοποθέτηση εορταστικού φωτισμού και διακόσμου στο παραλιακό μέτωπο Περιφέρειας Αττικής (Λ. Συγγρού – Λίμνη Βουλιαγμένης)",
+   "content_text": "Region of Attica (National / not stated), 2026-12-17. Value €1.4m excluding VAT. Contractor: Ι ΠΑΛΑΙΟΧΩΡΙΝΟΣ ΦΩΤΙΣΤΙΚΑ ΑΝΩΝΥΜΗ ΒΙΟΤΕΧΝΙΚΗ ΚΑΙ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020472396 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-17T12:00:00Z",
+   "tags": [
+    "other",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 1387625.0,
+    "kind": "contract",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
+    "region": null,
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020491742",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020491742",
+   "title": "€1.4m award: ΑΠΟΦΑΣΗ 421/16.12.26 ΚΑΤΑΚΥΡΩΣΗ ΑΝΑΘΕΣΗΣ ΑΣΦΑΛΙΣΗΣ ΟΧΗΜΑΤΩΝ ΟΣΥ ΜΑΕ",
+   "content_text": "O.SY. S.A. - Road Transport S.A. (National / not stated), 2026-12-17. Value €1.4m excluding VAT. Contractor: ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ ΓΕΝΙΚΩΝ ΑΣΦΑΛΙΣΕΩΝ ΑΣΦΑΛΕΙΑΙ Γ. ΣΙΔΕΡΗΣ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020491742 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-17T12:00:00Z",
+   "tags": [
+    "other",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 1357698.84,
+    "kind": "award",
+    "buyer": "Ο.ΣΥ. Α.Ε. - ΟΔΙΚΕΣ ΣΥΓΚΟΙΝΩΝΙΕΣ Α.Ε.",
+    "region": null,
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020486090",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020486090",
+   "title": "€1.3m contract: Επισκευή και Συντήρηση σχολικών μονάδων",
+   "content_text": "Municipality of Spata-Artemis (Attica), 2026-12-17. Value €1.3m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020486090 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-17T12:00:00Z",
+   "tags": [
+    "construction",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1300000.0,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΣΠΑΤΩΝ - ΑΡΤΕΜΙΔΟΣ",
+    "region": "EL30",
+    "municipality": "Σπάτων – Αρτέμιδος",
+    "sector": "construction",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020474160",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020474160",
+   "title": "€1.2m award: Απόφαση περί δεύτερης τροποποίησης της υπ’ αριθμ. 109/2025 (ΑΔΑΜ: 25SYMV017855437) σύμβασης, ως αυτή τροποποιήθηκε και ισχύει, για την παροχ",
+   "content_text": "Ministry of Digital Governance (National / not stated), 2026-12-17. Value €1.2m excluding VAT. Contractor: DIADIKASIA BUSINESS CONSULTING ΣΥΜΒΟΥΛΟΙ ΕΠΙΧΕΙΡΗΣΕΩΝ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020474160 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-17T12:00:00Z",
+   "tags": [
+    "tech",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 1190130.81,
+    "kind": "award",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΨΗΦΙΑΚΗΣ ΔΙΑΚΥΒΕΡΝΗΣΗΣ",
+    "region": null,
+    "municipality": null,
+    "sector": "tech",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020518883",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020518883",
+   "title": "€1.1m award: «Προμήθεια και εγκατάσταση εφαρμογών Smart Cities για την αναβάθμιση της διοικητικής ικανότητας του Δήμου στην αντιμετώπιση φυσικών καταστρο",
+   "content_text": "Municipality of Notia Kerkyra (Ionian Islands), 2026-12-17. Value €1.1m excluding VAT. Contractor: ΣΥΣΤΗΜΑΤΑ ΕΛΕΓΧΟΥ ΤΑΚΗΣ Γ. ΖΑΡΙΦΟΠΟΥΛΟΣ Α.Ε. ΙΔΙΩΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΠΑΡΟΧΗΣ ΥΠΗΡΕΣΙΩΝ ΑΣΦΑΛΕΙΑΣ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020518883 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-17T12:00:00Z",
+   "tags": [
+    "tech",
+    "Ionian Islands"
+   ],
+   "_radar": {
+    "value_eur": 1137050.0,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΣ ΝΟΤΙΑΣ ΚΕΡΚΥΡΑΣ",
+    "region": "EL62",
+    "municipality": "Νότιας Κέρκυρας",
+    "sector": "tech",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020464835",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020464835",
+   "title": "€10.5m contract: ΣΥΜΒΑΣΗ 53.26 ΠΑΡΟΧΗΣ ΓΕΥΜΑΤΩΝ ΣΙΤΙΣΗΣ ΑΣΘΕΝΩΝ ΚΑΙ ΕΦΗΜΕΡΕΥΟΝΤΟΣ ΠΡΟΣΩΠΙΚΟΥ",
+   "content_text": "2Η ΔΥΠΕ ΠΕΙΡΑΙΩΣ ΚΑΙ ΑΙΓΑΙΟΥ (Attica), 2026-12-16. Value €10.5m excluding VAT. Contractor: ΠΟΤ ΚΑΙ ΠΑΝ ΦΟΥΝΤΣΕΡΒΙΣ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020464835 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 10524384.45,
+    "kind": "contract",
+    "buyer": "2Η ΔΥΠΕ ΠΕΙΡΑΙΩΣ ΚΑΙ ΑΙΓΑΙΟΥ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020460825",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460825",
+   "title": "€2.6m contract: ΣΥΜΒΑΣΗ «ΜΕΛΕΤΗ-ΚΑΤΑΣΚΕΥΗ ΝΕΟΥ ΒΡΕΦΟΝΗΠΙΑΚΟΥ ΚΑΙ ΒΡΕΦΙΚΟΥ ΣΤΑΘΜΟΥ ΣΤΟ Ο.Τ. 1395 ΤΟΥ ΔΗΜΟΥ ΠΕΡΙΣΤΕΡΙΟΥ»",
+   "content_text": "Municipality of Peristeri (Attica), 2026-12-16. Value €2.6m excluding VAT. Contractor: ΧΩΡΟΤΕΧΝΙΚΗ ΑΝΩΝΥΜΗ ΤΕΧΝΙΚΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460825 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "construction",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 2555782.7,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΠΕΡΙΣΤΕΡΙΟΥ",
+    "region": "EL30",
+    "municipality": "Περιστερίου",
+    "sector": "construction",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020466165",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020466165",
+   "title": "€2.6m contract: ΣΥΜΒΑΣΗ 3ΗΣ ΕΚΤΕΛΕΣΤΙΚΗΣ ΤΗΣ ΣΥΜΦΩΝΙΑΣ ΠΛΑΙΣΙΟ",
+   "content_text": "ΥΠΟΥΡΓΕΙΟ ΟΙΚΟΝΟΜΙΚΩΝ (Attica), 2026-12-16. Value €2.6m excluding VAT. Contractor: ΣΟΛ ΣΥΜΒΟΥΛΕΥΤΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020466165 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "tech",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 2552054.19,
+    "kind": "contract",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΟΙΚΟΝΟΜΙΚΩΝ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "tech",
+    "funding": [
+     "pde_national"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020466160",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020466160",
+   "title": "€1.7m contract: ΣΥΜΒΑΣΗ ΥΠΗΡΕΣΙΑΣ ΕΟΤ ΤΟΥΡΚΙΑΣ ΜΕ JOLLY TUR",
+   "content_text": "ΕΛΛΗΝΙΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΤΟΥΡΙΣΜΟΥ (ΕΟΤ) (Attica), 2026-12-16. Value €1.7m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020466160 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1712451.0,
+    "kind": "contract",
+    "buyer": "ΕΛΛΗΝΙΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΤΟΥΡΙΣΜΟΥ (ΕΟΤ)",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020466254",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020466254",
+   "title": "€1.7m award: Αποκατάσταση Διατηρητέου Κτηρίου του Παλαιού Πρωτοδικείου και προσαρμογή του για την στέγαση των ΓΑΚ- Αρχείων Ν. Λακωνίας",
+   "content_text": "Ministry of National Defence (Peloponnese), 2026-12-16. Value €1.7m excluding VAT. Contractor: ΒΑΣΚΟ ΑΤΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020466254 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "construction",
+    "Peloponnese"
+   ],
+   "_radar": {
+    "value_eur": 1680155.2,
+    "kind": "award",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
+    "region": "EL65",
+    "municipality": null,
+    "sector": "construction",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020459627",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020459627",
+   "title": "€1.6m contract: Προμήθεια Βιομηχανικών – Ιατρικών Υγρών και Αερίων και συναφούς Μίσθωσης Δεξαμενών και Φιαλών για Κάλυψη Αναγκών Μονάδων ΠΑ",
+   "content_text": "Ministry of National Defence (National / not stated), 2026-12-16. Value €1.6m excluding VAT. Contractor: SOL HELLAS AE. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020459627 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "construction",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 1578873.0,
+    "kind": "contract",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
+    "region": null,
+    "municipality": null,
+    "sector": "construction",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020457493",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020457493",
+   "title": "€1.6m contract: ΣΥΜΒΑΣΗ Νο. 3607/2026",
+   "content_text": "ΕΛΛΗΝΙΚΗ ΑΕΡΟΠΟΡΙΚΗ ΒΙΟΜΗΧΑΝΙΑ (Ε.Α.Β.) Α.Ε. (N.43/1975) (Central Greece), 2026-12-16. Value €1.6m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020457493 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "other",
+    "Central Greece"
+   ],
+   "_radar": {
+    "value_eur": 1558509.68,
+    "kind": "contract",
+    "buyer": "ΕΛΛΗΝΙΚΗ ΑΕΡΟΠΟΡΙΚΗ ΒΙΟΜΗΧΑΝΙΑ (Ε.Α.Β.) Α.Ε. (N.43/1975)",
+    "region": "EL64",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "own_funds"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020518892",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020518892",
+   "title": "€1.5m award: παροχή υπηρεσιών καθαριότητας του Πανεπιστημίου Δυτ. Μακεδονίας σε Κοζάνη & Φλώρινα, για χρονικό διάστημα τριών ετών",
+   "content_text": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ (National / not stated), 2026-12-16. Value €1.5m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020518892 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 1452156.5,
+    "kind": "award",
+    "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
+    "region": null,
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020465088",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020465088",
+   "title": "€1.3m award: Τροποποίηση Απόφασης 505/συν 473/01.12.2026 ΔΣ ΕΚΑΠΥ σχετικά με έγκριση πρακτικών ελέγχου επικαιροποιημένων δικαιολογητικών αναδόχων και σύν",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-16. Value €1.3m excluding VAT. Contractor: ΚΟΠΕΡ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020465088 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1307686.83,
+    "kind": "award",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040 Investment Radar: Health",
+ "home_page_url": "https://greece2040.com/radar/alerts/",
+ "feed_url": "https://greece2040.com/radar/feeds/sector-health.json",
+ "language": "en",
+ "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
+ "items": [
+  {
+   "id": "kimdis:26SYMV020515778",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020515778",
+   "title": "€1.1m contract: Α/Α 12 LINEZOLID SOL.INF & SOL.IV.INF 2MG/ML (ATC J01XX08)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-22. Value €1.1m excluding VAT. Contractor: ΚΟΠΕΡ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020515778 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1075640.63,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020516578",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020516578",
+   "title": "€1.1m contract: Α/Α 7 ESOMEPRAZOLE SODIUM PD.I.S.INF 40MG/VIAL (ATC A02BC05)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-22. Value €1.1m excluding VAT. Contractor: ΑΝΦΑΡΜ ΕΛΛΑΣ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020516578 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1054200.13,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020486789",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020486789",
+   "title": "€1.2m contract: Σύμβαση για την Παροχή Υπηρεσιών ιατρικού προσωπικού για την παροχή πρώτων βοηθειών και μίσθωσης ασθενοφόρου για διακομιδή επειγόντων περιστ",
+   "content_text": "ΟΡΓΑΝΙΣΜΟΣ ΔΙΑΧΕΙΡΙΣΗΣ ΚΑΙ ΑΝΑΠΤΥΞΗΣ ΠΟΛΙΤΙΣΤΙΚΩΝ ΠΟΡΩΝ (Several regions), 2026-12-18. Value €1.2m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020486789 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "health",
+    "Several regions"
+   ],
+   "_radar": {
+    "value_eur": 1237240.0,
+    "kind": "contract",
+    "buyer": "ΟΡΓΑΝΙΣΜΟΣ ΔΙΑΧΕΙΡΙΣΗΣ ΚΑΙ ΑΝΑΠΤΥΞΗΣ ΠΟΛΙΤΙΣΤΙΚΩΝ ΠΟΡΩΝ",
+    "region": "multi",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020465088",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020465088",
+   "title": "€1.3m award: Τροποποίηση Απόφασης 505/συν 473/01.12.2026 ΔΣ ΕΚΑΠΥ σχετικά με έγκριση πρακτικών ελέγχου επικαιροποιημένων δικαιολογητικών αναδόχων και σύν",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-16. Value €1.3m excluding VAT. Contractor: ΚΟΠΕΡ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020465088 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1307686.83,
+    "kind": "award",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020450125",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020450125",
+   "title": "€3.8m contract: Part 2 (Angiography systems) (CPV 33123220-6 / cardiac angiography devices)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-15. Value €3.8m excluding VAT. Contractor: GE HEALTHCARE ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020450125 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 3802200.0,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020453662",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020453662",
+   "title": "€3.0m contract: «Ανέγερση δύο κτιριακών υποδομών για Στέγες Υποστηριζόμενης Διαβίωσης (Σ.Υ.Δ.) στον Δήμο Θέρμης της Ιεράς Μητρόπολης Θεσσαλονίκης»",
+   "content_text": "ΑΝΑΠΤΥΞΙΑΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΚΕΝΤΡΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ Α.Ε. (Central Macedonia), 2026-12-15. Value €3.0m excluding VAT. Contractor: ΣΤΑΤ ΑΝΩΝΥΜΗ ΤΕΧΝΙΚΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020453662 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "health",
+    "Central Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 2983870.94,
+    "kind": "contract",
+    "buyer": "ΑΝΑΠΤΥΞΙΑΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΚΕΝΤΡΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ Α.Ε.",
+    "region": "EL52",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "espa"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020451489",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451489",
+   "title": "€1.7m contract: ΕΚΤΕΛΕΣΤΙΚΗ ΣΥΜΒΑΣΗ 18A_85/2026 ΕΚΑΠΥ 1/2024 (1η)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-15. Value €1.7m excluding VAT. Contractor: ANFARM HELLAS. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451489 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1671187.67,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020450280",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020450280",
+   "title": "€1.6m contract: ΕΚΤΕΛΕΣΤΙΚΗ ΣΥΜΒΑΣΗ 11A_85/2026 ΕΚΑΠΥ 1/2024 (1η)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-15. Value €1.6m excluding VAT. Contractor: ANFARM HELLAS. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020450280 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1630506.62,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020451212",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451212",
+   "title": "€1.6m contract: ΕΚΤΕΛΕΣΤΙΚΗ ΣΥΜΒΑΣΗ 16A_85/2026 ΕΚΑΠΥ 1/2024 (1η)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-15. Value €1.6m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451212 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1570329.72,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020452570",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020452570",
+   "title": "€1.4m contract: ΕΚΤΕΛΕΣΤΙΚΕΣ 29A_85/2026 ΕΚΑΠΥ 1/2024 (1η)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-15. Value €1.4m excluding VAT. Contractor: ANFARM HELLAS. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020452570 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1350395.58,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020451011",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451011",
+   "title": "€1.3m contract: ΕΚΤΕΛΕΣΤΙΚΗ ΣΥΜΒΑΣΗ 15A_85/2026 ΕΚΑΠΥ 1/2024 (1η)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-15. Value €1.3m excluding VAT. Contractor: ΚΟΠΕΡ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451011 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1303466.3,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020451777",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451777",
+   "title": "€1.1m contract: ΕΚΤΕΛΕΣΤΙΚΗ ΣΥΜΒΑΣΗ 26A_85/2026 ΕΚΑΠΥ 1/2024 (1η)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-15. Value €1.1m excluding VAT. Contractor: VIATRIS HELLAS ΕΠΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451777 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1143441.96,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020451373",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451373",
+   "title": "€1.1m contract: ΕΚΤΕΛΕΣΤΙΚΗ ΣΥΜΒΑΣΗ 24A_85/2026 ΕΚΑΠΥ 1/2024 (1η)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-15. Value €1.1m excluding VAT. Contractor: ANFARM HELLAS. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451373 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1131220.61,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020452645",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020452645",
+   "title": "€1.1m contract: ΕΚΤΕΛΕΣΤΙΚΗ ΣΥΜΒΑΣΗ 30A_85/2026 ΕΚΑΠΥ 1/2024 (1η)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-15. Value €1.1m excluding VAT. Contractor: ΒΙΑΝΕΞ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020452645 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1080470.36,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020439963",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020439963",
+   "title": "€3.6m contract: Τμήμα 3 (Ακτινογραφικά Ψηφιακά) (CPV 33111600-7 / ΣΥΣΚΕΥΕΣ ΑΚΤΙΝΟΓΡΑΦΙΑΣ)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-14. Value €3.6m excluding VAT. Contractor: ΑΓΚΦΑ-ΓΚΕΒΕΡΤ ΜΟΝ. ΑΕΒΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020439963 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-14T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 3551500.0,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020439573",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020439573",
+   "title": "€1.1m contract: ΕΚΤΕΛΕΣΤΙΚΗ ΣΥΜΒΑΣΗ 5A_85/2026 ΕΚΑΠΥ 1/2024 (1η)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-14. Value €1.1m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020439573 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-14T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1149627.7,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  }
+ ]
+}

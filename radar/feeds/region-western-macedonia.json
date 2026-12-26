@@ -1,0 +1,56 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040 Investment Radar: Western Macedonia",
+ "home_page_url": "https://greece2040.com/radar/alerts/",
+ "feed_url": "https://greece2040.com/radar/feeds/region-western-macedonia.json",
+ "language": "en",
+ "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
+ "items": [
+  {
+   "id": "kimdis:26AWRD020523542",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020523542",
+   "title": "€2.3m award: Award of results of open electronic tender (below thresholds) 709/2026@IDEP/EKETA",
+   "content_text": "National Centre for Research and Technological Development (EKETA) (Western Macedonia), 2026-12-23. Value €2.3m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020523542 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "construction",
+    "Western Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 2255528.85,
+    "kind": "award",
+    "buyer": "ΕΘΝ. ΚΕΝΤΡΟ ΕΡΕΥΝΑΣ & ΤΕΧΝΟΛ. ΑΝΑΠΤ. (ΕΚΕΤΑ)",
+    "region": "EL53",
+    "municipality": null,
+    "sector": "construction",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020442920",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020442920",
+   "title": "€1.1m contract: Προμήθεια υγρών καυσίμων θέρμανσης και κίνησης για τις ανάγκες του Πανεπιστημίου Δυτ. Μακεδονίας στη Φλώρινα για τα έτη 2027-2029",
+   "content_text": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ (Western Macedonia), 2026-12-15. Value €1.1m excluding VAT. Contractor: ΡΑΣΠΟΠΤΣΗΣ ΠΑΝΤ. ΝΙΚΟΛΑΟΣ ΕΠΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020442920 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "other",
+    "Western Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 1077526.33,
+    "kind": "contract",
+    "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
+    "region": "EL53",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  }
+ ]
+}

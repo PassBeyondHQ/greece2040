@@ -1,15 +1,14 @@
 {
- "generated": "2026-12-26T12:05:37+00:00",
+ "generated": "2026-12-26T13:35:38+00:00",
  "licence": "CC BY 4.0",
  "packs": [
   {
    "id": "g40-20261226-002",
    "headline": "Who Bought Greece: Week to 26 December 2026",
    "published": "2026-12-26",
-   "revision": 1,
-   "status": "live",
+   "revision": 2,
+   "status": "withdrawn",
    "langs": [
-    "el",
     "en"
    ],
    "tags": {
@@ -37,12 +36,11 @@
   },
   {
    "id": "g40-20261226-001",
-   "headline": "Who Bought Greece: Week to 25 December 2026",
+   "headline": "Who Bought Greece: Week to 27 December 2026",
    "published": "2026-12-26",
-   "revision": 1,
+   "revision": 2,
    "status": "live",
    "langs": [
-    "el",
     "en"
    ],
    "tags": {
@@ -55,10 +53,10 @@
     "countries": []
    },
    "url": "https://greece2040.com/wire/g40-20261226-001/",
-   "canonical": "https://greece2040.com/pipeline/",
+   "canonical": "https://greece2040.com/pipeline/weekly/2026-12-27.html",
    "chart": "https://greece2040.com/wire/g40-20261226-001/chart-img1-en.png",
    "findings": [
-    "This week: 6 deals, 5 private investment projects and approvals, 12 public contracts, PPPs and concessions; 18 state a value, together €7.28bn.",
+    "This week: 7 deals, 5 private investment projects and approvals, 10 public contracts, PPPs and concessions; 16 state a value: signed or completed private transactions €87m (2); announced private transactions, not yet completed €450m (1); announced or approved private investment budgets €2.37bn (3); public tenders: estimated values €3.81bn (9); awarded or signed public contracts and concessions €453.8m (1) (each type summed on its own, never added together).",
     "ION to acquire Ellinikon land from LAMDA for €450 million under accepted binding offer: €450m.",
     "AKTOR acquires 50% of Motor Oil's Dioryga Gas floating LNG terminal company: €56m."
    ],

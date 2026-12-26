@@ -1,0 +1,33 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040 Investment Radar: Epirus",
+ "home_page_url": "https://greece2040.com/radar/alerts/",
+ "feed_url": "https://greece2040.com/radar/feeds/region-epirus.json",
+ "language": "en",
+ "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
+ "items": [
+  {
+   "id": "kimdis:26SYMV020507199",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020507199",
+   "title": "€1.8m contract: ΜΕΤΑΦΟΡΑ ΜΑΘΗΤΩΝ ΓΙΑ ΤΑ ΣΧΟΛΙΚΑ ΕΤΗ 2026-2030",
+   "content_text": "Region of Epirus (Epirus), 2026-12-22. Value €1.8m excluding VAT. Contractor: ΥΠΕΡΑΣΤΙΚΟ ΚΤΕΛ ΘΕΣΠΡΩΤΙΑΣ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020507199 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "other",
+    "Epirus"
+   ],
+   "_radar": {
+    "value_eur": 1819145.0,
+    "kind": "contract",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΗΠΕΙΡΟΥ",
+    "region": "EL54",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  }
+ ]
+}

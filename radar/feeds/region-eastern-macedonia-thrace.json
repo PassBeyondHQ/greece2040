@@ -1,0 +1,33 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040 Investment Radar: Eastern Macedonia and Thrace",
+ "home_page_url": "https://greece2040.com/radar/alerts/",
+ "feed_url": "https://greece2040.com/radar/feeds/region-eastern-macedonia-thrace.json",
+ "language": "en",
+ "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
+ "items": [
+  {
+   "id": "kimdis:26SYMV020530062",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020530062",
+   "title": "€7.7m contract: Σύμβαση υπηρεσίας \"Επεξεργασία και Υγειονομική Ταφή απορριμμάτων στο ΧΥΤ Καβάλας\"",
+   "content_text": "DIAAMATH AAE (Eastern Macedonia and Thrace), 2026-12-22. Value €7.7m excluding VAT. Contractor: ΜΕΣΟΓΕΙΟΣ AQUA ΜΟΝ.ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020530062 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "Eastern Macedonia and Thrace"
+   ],
+   "_radar": {
+    "value_eur": 7735916.26,
+    "kind": "contract",
+    "buyer": "ΔΙΑΑΜΑΘ ΑΑΕ",
+    "region": "EL51",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  }
+ ]
+}

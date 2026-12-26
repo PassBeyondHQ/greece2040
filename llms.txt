@@ -60,12 +60,39 @@ Greece 2040, <page title>, <URL>, data: <official source>, accessed <date>. Ever
 - [Charts](https://greece2040.com/charts/): 111 charts on Greece's economy with PNG, CSV, embed code and a citation line each; catalogue in charts/charts.json; CC BY 4.0.
 - [Topic feeds](https://greece2040.com/feeds/): RSS feeds per topic (labour, property, investment, public finances, energy, tourism, banking, trade, regions).
 - [Made for you](https://greece2040.com/for/): Ready-made data pages for each Greek region, Greece's partner countries and its key sectors, with embeddable charts, CSVs and PDFs (CC BY 4.0).
-- [Greece 2040 Investment 100](https://greece2040.com/lists/investment-100/): The largest private investments disclosed in Greece in 2026, ranked by stated value, each with its source.
+- [Greece 2040 Investment 100](https://greece2040.com/lists/investment-100/): Private investments, acquisitions and project financings disclosed or completed in Greece in 2026, in separate lists by value type, primary sources first.
 - [Greece vs your country](https://greece2040.com/compare/): Greece compared with 60 countries on 15 IMF and World Bank indicators.
 - [Greece 2040 data wire](https://greece2040.com/wire/): Free data notes on Greece's economy: sourced findings, charts, CSV/JSON, embed code, English and Greek, CC BY 4.0; RSS/Atom/JSON feeds by region, sector, country and topic.
 - [FDI target tracker](https://greece2040.com/plan-tracker/fdi/): Net FDI inflows were €12.6bn in 2025 (provisional), above the straight-line path to the plan's ~€10bn for 2030 (€7.5bn for 2025).
+- [Media centre](https://greece2040.com/media/): Data wire notes, chart kit, fact sheet with sources, feeds, citation guide and methods for journalists.
+- [Partners](https://greece2040.com/partners/): 72 ready-made data packs on Greece by country, region and sector, with updates, reuse terms and corrections.
+- [Release calendar](https://greece2040.com/releases/): Upcoming ELSTAT, Eurostat and Bank of Greece releases on Greece, eight weeks ahead.
 - [Answers](https://greece2040.com/answers/): Sourced answers, rebuilt daily: What is Greece's debt-to-GDP ratio?; Does Greece have a budget surplus?; What is Greece's 10-year bond yield?; How fast is Greece's economy growing?; What is the unemployment rate in Greece?; What is the average salary in Greece?; What is the minimum wage in Greece?; What is Greece's inflation rate?; and more.
 - [Greece 2040 Index: method](https://greece2040.com/method/index/): One yearly 0-100 number from 10 official indicators, Greece against its own past since 2008. 2025: 75.1 (highest); low 24.0 in 2013.
+- [Greece Investment Radar: public procurement from request to payment](https://greece2040.com/radar/): Public procurement in Greece from request to payment, by region and sector, updated every two hours
+- [Greece infrastructure investment tracker](https://greece2040.com/radar/infrastructure/): Greek infrastructure projects by stage reached (request, tender, award, contract, payments)
+- [Public investment in Greece's 13 regions](https://greece2040.com/radar/regions/): Public contracts and payments in each of Greece's 13 regions, per resident
+- [Public investment in Attica, Greece](https://greece2040.com/radar/regions/attica/): Public contracts, payments and open tenders in Attica
+- [Public investment in North Aegean, Greece](https://greece2040.com/radar/regions/north-aegean/): Public contracts, payments and open tenders in North Aegean
+- [Public investment in South Aegean, Greece](https://greece2040.com/radar/regions/south-aegean/): Public contracts, payments and open tenders in South Aegean
+- [Public investment in Crete, Greece](https://greece2040.com/radar/regions/crete/): Public contracts, payments and open tenders in Crete
+- [Public investment in Eastern Macedonia and Thrace, Greece](https://greece2040.com/radar/regions/eastern-macedonia-thrace/): Public contracts, payments and open tenders in Eastern Macedonia and Thrace
+- [Public investment in Central Macedonia, Greece](https://greece2040.com/radar/regions/central-macedonia/): Public contracts, payments and open tenders in Central Macedonia
+- [Public investment in Western Macedonia, Greece](https://greece2040.com/radar/regions/western-macedonia/): Public contracts, payments and open tenders in Western Macedonia
+- [Public investment in Epirus, Greece](https://greece2040.com/radar/regions/epirus/): Public contracts, payments and open tenders in Epirus
+- [Public investment in Thessaly, Greece](https://greece2040.com/radar/regions/thessaly/): Public contracts, payments and open tenders in Thessaly
+- [Public investment in Ionian Islands, Greece](https://greece2040.com/radar/regions/ionian-islands/): Public contracts, payments and open tenders in Ionian Islands
+- [Public investment in Western Greece, Greece](https://greece2040.com/radar/regions/western-greece/): Public contracts, payments and open tenders in Western Greece
+- [Public investment in Central Greece, Greece](https://greece2040.com/radar/regions/central-greece/): Public contracts, payments and open tenders in Central Greece
+- [Public investment in Peloponnese, Greece](https://greece2040.com/radar/regions/peloponnese/): Public contracts, payments and open tenders in Peloponnese
+- [Greece public contract-award alerts](https://greece2040.com/radar/alerts/): Daily Greek public contract and award alerts by sector and region (RSS, JSON)
+- [Greece delivery dashboard: announced projects vs milestones](https://greece2040.com/radar/delivery/): Announced Greek public projects against observable milestones in official registers
+- [Energy in Greece: public contracts and tenders, 2026](https://greece2040.com/radar/sectors/energy/): Greek public procurement briefing: energy (contracts, payments, open tenders)
+- [Infrastructure in Greece: public contracts and tenders, 2026](https://greece2040.com/radar/sectors/infrastructure/): Greek public procurement briefing: infrastructure (contracts, payments, open tenders)
+- [Construction and buildings in Greece: public contracts and tenders, 2026](https://greece2040.com/radar/sectors/construction/): Greek public procurement briefing: construction and buildings (contracts, payments, open tenders)
+- [Health in Greece: public contracts and tenders, 2026](https://greece2040.com/radar/sectors/health/): Greek public procurement briefing: health (contracts, payments, open tenders)
+- [Technology and digital in Greece: public contracts and tenders, 2026](https://greece2040.com/radar/sectors/tech/): Greek public procurement briefing: technology and digital (contracts, payments, open tenders)
+- [Investment Radar: method and caveats](https://greece2040.com/radar/method/): Method of the Greece Investment Radar (sources, stages, double counting, coverage)
 - [Η Ελλάδα ανά περιφέρεια και δήμο](https://greece2040.com/el/perifereies/): Τα επίσημα στοιχεία για τις 13 περιφέρειες και τους μεγαλύτερους δήμους της Ελλάδας: πληθυσμός, δουλειά, κατοικία, οικονομία, με πηγή σε κάθε αριθμό.
 - [Greece by region and municipality](https://greece2040.com/local/): Official data for Greece's 13 regions and its largest municipalities: people, jobs, housing and the economy, each number with its source.
 

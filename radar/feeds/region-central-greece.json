@@ -1,0 +1,33 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040 Investment Radar: Central Greece",
+ "home_page_url": "https://greece2040.com/radar/alerts/",
+ "feed_url": "https://greece2040.com/radar/feeds/region-central-greece.json",
+ "language": "en",
+ "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
+ "items": [
+  {
+   "id": "kimdis:26SYMV020457493",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020457493",
+   "title": "€1.6m contract: ΣΥΜΒΑΣΗ Νο. 3607/2026",
+   "content_text": "ΕΛΛΗΝΙΚΗ ΑΕΡΟΠΟΡΙΚΗ ΒΙΟΜΗΧΑΝΙΑ (Ε.Α.Β.) Α.Ε. (N.43/1975) (Central Greece), 2026-12-16. Value €1.6m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020457493 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "other",
+    "Central Greece"
+   ],
+   "_radar": {
+    "value_eur": 1558509.68,
+    "kind": "contract",
+    "buyer": "ΕΛΛΗΝΙΚΗ ΑΕΡΟΠΟΡΙΚΗ ΒΙΟΜΗΧΑΝΙΑ (Ε.Α.Β.) Α.Ε. (N.43/1975)",
+    "region": "EL64",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "own_funds"
+    ]
+   }
+  }
+ ]
+}

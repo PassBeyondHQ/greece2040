@@ -2010,10 +2010,10 @@
    "png_h": 1275
   },
   {
-   "slug": "who-bought-greece-2026-12-26",
+   "slug": "who-bought-greece-2026-12-27",
    "src": "pipeline",
-   "title": "Who Bought Greece: week to 26 Dec 2026",
-   "sub": "This week: 7 deals, 5 private investment projects and approvals, 10 public contracts, PPPs and concessions; 16 state a value, together €7.17bn.",
+   "title": "Who Bought Greece: week to 27 Dec 2026",
+   "sub": "This week: 7 deals, 5 private investment projects and approvals, 10 public contracts, PPPs and concessions; 16 state a value: signed or completed private transactions €87m (2); announced private transactions, not yet completed €450m (1); announced or approved private investment budgets €2.37bn (3); public tenders: estimated values €3.81bn (9); awarded or signed public contracts and concessions €453.8m (1) (each type summed on its own, never added together).",
    "source": "Diavgeia, TED, Enterprise Greece, Growthfund, Greece 2.0 and news reports",
    "source_urls": [],
    "topics": [
@@ -2027,12 +2027,12 @@
    "host": "https://greece2040.com/pipeline/#weekly",
    "host_title": "Open Greece Investment Pipeline",
    "current": true,
-   "page": "https://greece2040.com/charts/who-bought-greece-2026-12-26.html",
-   "embed": "https://greece2040.com/charts/embed/who-bought-greece-2026-12-26.html",
-   "png": "https://greece2040.com/charts/img/who-bought-greece-2026-12-26.png",
-   "csv": "https://greece2040.com/charts/data/who-bought-greece-2026-12-26.csv",
+   "page": "https://greece2040.com/charts/who-bought-greece-2026-12-27.html",
+   "embed": "https://greece2040.com/charts/embed/who-bought-greece-2026-12-27.html",
+   "png": "https://greece2040.com/charts/img/who-bought-greece-2026-12-27.png",
+   "csv": "https://greece2040.com/charts/data/who-bought-greece-2026-12-27.csv",
    "first_seen": "2026-12-26",
-   "version": "34adcb9429a5",
+   "version": "3e53cff894f4",
    "updated": "2026-12-26",
    "png_w": 1080,
    "png_h": 1350
@@ -2141,7 +2141,7 @@
    "slug": "plans-fdi-inflows-2030",
    "src": "plans",
    "title": "Foreign direct investment inflows: the 2030 target and the latest figure",
-   "sub": "Latest data are for 2024, the plan's baseline year or earlier.",
+   "sub": "Latest data are for 2024, the plan's starting year or earlier.",
    "source": "Eurostat (bop_fdi6_flow)",
    "source_urls": [
     "https://ec.europa.eu/eurostat/databrowser/view/bop_fdi6_flow/default/table",
@@ -2158,7 +2158,7 @@
    "png": "https://greece2040.com/charts/img/plans-fdi-inflows-2030.png",
    "csv": "https://greece2040.com/charts/data/plans-fdi-inflows-2030.csv",
    "first_seen": "2026-12-26",
-   "version": "897e8d825381",
+   "version": "717464763223",
    "updated": "2026-12-26",
    "png_w": 1080,
    "png_h": 1350
@@ -2324,7 +2324,7 @@
    "slug": "plans-minimum-wage-2028",
    "src": "plans",
    "title": "Statutory minimum wage: the 2028 target and the latest figure",
-   "sub": "Latest data are for 2026, the plan's baseline year or earlier.",
+   "sub": "Latest data are for 2026, the plan's starting year or earlier.",
    "source": "Eurostat (earn_mw_cur)",
    "source_urls": [
     "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table",
@@ -2341,7 +2341,7 @@
    "png": "https://greece2040.com/charts/img/plans-minimum-wage-2028.png",
    "csv": "https://greece2040.com/charts/data/plans-minimum-wage-2028.csv",
    "first_seen": "2026-12-26",
-   "version": "fb5379908718",
+   "version": "d253c3f1692f",
    "updated": "2026-12-26",
    "png_w": 1080,
    "png_h": 1350
@@ -2873,6 +2873,34 @@
    "csv": "https://greece2040.com/charts/data/scorecard-unemployment-change.csv",
    "first_seen": "2026-12-26",
    "version": "f41bb771353d",
+   "updated": "2026-12-26",
+   "png_w": 1080,
+   "png_h": 1350
+  },
+  {
+   "slug": "who-bought-greece-2026-12-26",
+   "src": "pipeline",
+   "title": "Who Bought Greece: week to 26 Dec 2026",
+   "sub": "This week: 7 deals, 5 private investment projects and approvals, 10 public contracts, PPPs and concessions; 16 state a value, together €7.17bn.",
+   "source": "Diavgeia, TED, Enterprise Greece, Growthfund, Greece 2.0 and news reports",
+   "source_urls": [],
+   "topics": [
+    "investment",
+    "property",
+    "energy",
+    "tourism",
+    "trade",
+    "regions"
+   ],
+   "host": "https://greece2040.com/pipeline/#weekly",
+   "host_title": "Open Greece Investment Pipeline",
+   "current": false,
+   "page": "https://greece2040.com/charts/who-bought-greece-2026-12-26.html",
+   "embed": "https://greece2040.com/charts/embed/who-bought-greece-2026-12-26.html",
+   "png": "https://greece2040.com/charts/img/who-bought-greece-2026-12-26.png",
+   "csv": "https://greece2040.com/charts/data/who-bought-greece-2026-12-26.csv",
+   "first_seen": "2026-12-26",
+   "version": "34adcb9429a5",
    "updated": "2026-12-26",
    "png_w": 1080,
    "png_h": 1350
