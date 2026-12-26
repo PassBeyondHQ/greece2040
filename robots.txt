@@ -1,86 +1,116 @@
 # Greece 2040: everyone is welcome to read and index this site, including search engines and AI assistants.
 User-agent: *
 Allow: /
+Disallow: /m/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /m/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /m/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /m/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /m/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /m/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /m/
 
 User-agent: Claude-User
 Allow: /
+Disallow: /m/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /m/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /m/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /m/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /m/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /m/
 
 User-agent: GoogleOther
 Allow: /
+Disallow: /m/
 
 User-agent: Applebot
 Allow: /
+Disallow: /m/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /m/
 
 User-agent: CCBot
 Allow: /
+Disallow: /m/
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Disallow: /m/
 
 User-agent: meta-externalfetcher
 Allow: /
 
 User-agent: FacebookBot
 Allow: /
+Disallow: /m/
 
 User-agent: DuckAssistBot
 Allow: /
+Disallow: /m/
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /m/
 
 User-agent: MistralAI-User
 Allow: /
+Disallow: /m/
 
 User-agent: cohere-ai
 Allow: /
+Disallow: /m/
 
 User-agent: YouBot
 Allow: /
+Disallow: /m/
 
 User-agent: Bytespider
 Allow: /
+Disallow: /m/
 
 User-agent: PetalBot
 Allow: /
+Disallow: /m/
 
 User-agent: YandexBot
+Allow: /
+Disallow: /m/
+
+User-agent: facebookexternalhit
 Allow: /
 
 Sitemap: https://greece2040.com/sitemap.xml
