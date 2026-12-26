@@ -20,6 +20,7 @@
 <!--/BUILD:seo-->
 <!--BUILD:navcss--><style>.topbar .nav{gap:16px;font-size:13.5px;white-space:nowrap}@media (max-width: 1180px){.topbar .nav{display:none}.topbar .menu-btn{display:inline-flex}.topbar.menu-open .nav{display:flex;flex-direction:column;gap:0;position:absolute;top:calc(100% + 10px);left:0;right:0;background:rgba(5,9,13,.94);backdrop-filter:blur(10px);padding:4px max(20px, env(safe-area-inset-left, 0px)) 10px}.topbar.menu-open .nav a{opacity:1;padding:14px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,.14)}.topbar.menu-open .nav a:last-child{border-bottom:0}}</style><!--/BUILD:navcss-->
 <!--BUILD:feeds--><link rel="alternate" type="application/rss+xml" title="Greece 2040 · Everything" href="https://greece2040.com/feeds/all.xml"><!--/BUILD:feeds-->
+<!--BUILD:g40head--><style>.g40-signup{display:flex;flex-wrap:wrap;gap:8px;margin:0}.g40-signup input[type=email],.g40-signup select{flex:1 1 200px;min-width:0;font:16px var(--f-body);padding:11px 12px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}.g40-signup button{font:600 16px var(--f-body);padding:11px 18px;border:0;border-radius:4px;background:var(--accent);color:var(--accent-ink,#fff);cursor:pointer}.g40-signup button:disabled{opacity:.6}.g40-msg{flex-basis:100%;margin:6px 0 0!important;font-weight:600;color:var(--ink)}.g40-fine{font-size:13px;color:var(--muted);margin:8px 0 0!important}.g40-fine a{color:var(--muted)}.g40-sub-foot{border-top:1px solid var(--rule);background:var(--surface);padding:28px 0}.g40-sub-foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:10px 32px;align-items:center}.g40-sub-t b{display:block;font-family:var(--f-display);font-stretch:106%;font-weight:800;font-size:22px;line-height:1.2;color:var(--ink)}.g40-sub-t span{color:var(--ink-2);font-size:15.5px}.g40-sub-foot .g40-fine{grid-column:2}@media (max-width:760px){.g40-sub-foot .wrap{grid-template-columns:minmax(0,1fr)}.g40-sub-foot .g40-fine{grid-column:1}}.g40-box{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:8px;padding:16px 18px;margin:36px 0;background:var(--surface);max-width:760px}.g40-box p{margin:0 0 10px}.g40-box .g40-box-h{font-family:var(--f-display);font-stretch:106%;font-weight:800;font-size:21px;line-height:1.2;margin-bottom:6px}.g40-box .g40-role{flex:0 1 210px}.g40-full{display:grid;gap:12px;max-width:560px}.g40-full .g40-l{display:grid;gap:4px;font-weight:600;font-size:15px}.g40-full fieldset{border:1px solid var(--rule);border-radius:6px;padding:10px 14px;margin:0}.g40-full legend{font-weight:600;font-size:15px;padding:0 4px}.g40-full fieldset label{display:flex;gap:8px;align-items:center;font-size:15.5px;padding:3px 0}.g40-full button{justify-self:start}.g40-getdata{font:12.5px/1.5 var(--f-mono);margin:6px 0 0}.g40-getdata a{color:var(--accent)}.signup .g40-signup select{flex:0 1 220px;border:0;padding:14px 12px;background:var(--surface);color:var(--ink);font:16px var(--f-body);border-radius:4px}.signup .g40-signup button{background:var(--ink);color:var(--bg)}.signup .g40-fine,.signup .g40-fine a,.signup .g40-msg{color:inherit;opacity:.9}</style><!--/BUILD:g40head-->
 </head>
 <body>
 <style>
@@ -527,9 +528,7 @@ a.era-cell:hover .v { color: var(--accent); }
 <!-- ============ SIGN-UP ============ -->
 <section class="signup" id="signup">
   <div class="wrap"><!--BUILD:signup-->
-    <h2>Greece, in numbers, every week.</h2>
-    <p>The week's biggest moves, one chart that explains them, and the long reads as they come out. Free.</p>
-    <p class="ok">The newsletter is launching soon.</p>
+<h2>Greece, in numbers, every week.</h2><p>The week’s biggest moves, one chart that explains them, and the long reads as they come out. Free.</p><form class="g40-signup" action="#" method="post" data-g40-form="home" novalidate data-g40-off="1"><input type="email" name="email_address" placeholder="Your email" aria-label="Email" required autocomplete="email"><select name="fields[investor_type]" aria-label="You are" class="g40-role"><option value="" selected>You are… (optional)</option><option value="institutional">Investor or allocator</option><option value="journalist">Journalist</option><option value="operator">Business</option><option value="public">Public servant</option><option value="academic">Academic or researcher</option><option value="other">Other</option></select><button type="submit">Subscribe</button><input type="hidden" name="fields[source]" value="home:signup"><input type="hidden" name="fields[referrer]" value=""><input type="hidden" name="fields[utm_source]" value=""><input type="hidden" name="fields[utm_medium]" value=""><input type="hidden" name="fields[utm_campaign]" value=""><p class="g40-msg" role="status" hidden></p></form><p class="g40-fine">We send a link to confirm your address. One click to unsubscribe. <a href="privacy.html">Privacy</a></p>
   <!--/BUILD:signup--></div>
 </section>
 
@@ -764,5 +763,6 @@ a.era-cell:hover .v { color: var(--accent); }
 
 })();
 </script>
+<!--BUILD:g40js--><script src="assets/g40.js" defer></script><!--/BUILD:g40js-->
 </body>
 </html>
