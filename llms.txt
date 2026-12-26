@@ -29,6 +29,10 @@ Greece 2040, <page title>, <URL>, data: <official source>, accessed <date>. Ever
 - [Greece vs France: how do the two economies compare?](https://greece2040.com/answers/greece-vs-france/): In 2025 Greece's economy grew 2.1% and France's 0.9%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 115.5% of GDP in France.
 - [Greece vs Cyprus: how do the two economies compare?](https://greece2040.com/answers/greece-vs-cyprus/): In 2025 Greece's economy grew 2.1% and Cyprus's 3.8%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 55.0% of GDP in Cyprus.
 - [Greece vs Ireland: how do the two economies compare?](https://greece2040.com/answers/greece-vs-ireland/): In 2025 Greece's economy grew 2.1% and Ireland's 8.0%, according to the IMF World Economic Outlook (October 2026). Government debt was 146.6% of GDP in Greece and 34.8% of GDP in Ireland.
+- [What is the population of Greece?](https://greece2040.com/answers/greece-population/): Greece had 10,372,335 residents on 1 January 2025, according to Eurostat, against 11,123,392 in 2011. The 2021 census counted 10,482,487 people, 3.1% fewer than in 2011 (ELSTAT).
+- [What is the population of Athens and Greece's largest cities?](https://greece2040.com/answers/greece-largest-cities/): The Municipality of Athens had 643,452 residents in the 2021 census (ELSTAT), and Greater Athens, the four Athens regional units plus Piraeus, 3,059,764. The Attica region had 3,814,064, 36.4% of Greece's 10,482,487.
+- [How is the Greek economy doing?](https://greece2040.com/answers/greek-economy/): Greece's economy grew 2.1% in 2025, against 1.4% in the EU (Eurostat). Unemployment was 7.7% in October 2026, government debt 145.4% of GDP in 2025 and the budget balance +2.0% of GDP.
+- [What is Greece's GDP?](https://greece2040.com/answers/greece-gdp/): Greece's gross domestic product was €249.7bn in 2025 at current prices, according to Eurostat, and real GDP grew 2.1%. GDP per person was 69.6% of the EU average in purchasing power (2025).
 
 ## Topics
 

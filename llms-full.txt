@@ -134,6 +134,30 @@ In 2025 Greece's economy grew 2.1% and Ireland's 8.0%, according to the IMF Worl
 
 Source page: https://greece2040.com/answers/greece-vs-ireland/
 
+### What is the population of Greece?
+
+Greece had 10,372,335 residents on 1 January 2025, according to Eurostat, against 11,123,392 in 2011. The 2021 census counted 10,482,487 people, 3.1% fewer than in 2011 (ELSTAT).
+
+Source page: https://greece2040.com/answers/greece-population/
+
+### What is the population of Athens and Greece's largest cities?
+
+The Municipality of Athens had 643,452 residents in the 2021 census (ELSTAT), and Greater Athens, the four Athens regional units plus Piraeus, 3,059,764. The Attica region had 3,814,064, 36.4% of Greece's 10,482,487. Thessaloniki was the second-largest municipality with 319,045 and Patras the third with 215,922.
+
+Source page: https://greece2040.com/answers/greece-largest-cities/
+
+### How is the Greek economy doing?
+
+Greece's economy grew 2.1% in 2025, against 1.4% in the EU (Eurostat). Unemployment was 7.7% in October 2026, government debt 145.4% of GDP in 2025 and the budget balance +2.0% of GDP. Net foreign direct investment was €12.6bn in 2025 (provisional) (Bank of Greece).
+
+Source page: https://greece2040.com/answers/greek-economy/
+
+### What is Greece's GDP?
+
+Greece's gross domestic product was €249.7bn in 2025 at current prices, according to Eurostat, and real GDP grew 2.1%. GDP per person was 69.6% of the EU average in purchasing power (2025). The IMF puts GDP per head at US$27,041 (2025).
+
+Source page: https://greece2040.com/answers/greece-gdp/
+
 ## Notable findings (Greece 2040 Scorecard, data as of 2026-12-26)
 
 - Greece's 10-year government bond yield has been below France's since June 2026: 4.19% against 4.81% in November 2026; it first moved below in August 2025, the first time in data going back to September 1992. (Source: Eurostat irt_lt_mcby_m, https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table)

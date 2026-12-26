@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://greece2040.com/answers/greece-debt-to-gdp-ratio/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://greece2040.com/answers/greece-debt-to-gdp-ratio/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="en" href="https://greece2040.com/answers/greece-debt-to-gdp-ratio/"/><xhtml:link rel="alternate" hreflang="el" href="https://greece2040.com/el/dimosio-chreos/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://greece2040.com/answers/greece-debt-to-gdp-ratio/"/></url>
   <url><loc>https://greece2040.com/answers/greece-budget-surplus/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://greece2040.com/answers/greece-10-year-bond-yield/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://greece2040.com/answers/greece-economic-growth/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -21,5 +21,9 @@
   <url><loc>https://greece2040.com/answers/greece-vs-france/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://greece2040.com/answers/greece-vs-cyprus/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://greece2040.com/answers/greece-vs-ireland/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://greece2040.com/answers/greece-population/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://greece2040.com/answers/greece-largest-cities/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://greece2040.com/answers/greek-economy/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://greece2040.com/answers/greece-gdp/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://greece2040.com/answers/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
