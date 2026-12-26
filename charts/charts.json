@@ -2579,6 +2579,236 @@
    "png_h": 1350
   },
   {
+   "slug": "cre-foreign",
+   "src": "research",
+   "title": "Foreign buyers bring 30% of the money in Greece, and half or more in Spain, Portugal and Italy",
+   "sub": "Share of commercial real estate investment from foreign investors, % · 2025",
+   "source": "Cushman & Wakefield Proprius, via Naftemporiki; Cushman & Wakefield Portugal; Cushman & Wakefield Italy; CBRE",
+   "source_urls": [
+    "https://www.naftemporiki.gr/english/2058391/historic-47-increase-in-the-commercial-real-estate-sector-in-2025/",
+    "https://www.cushmanwakefield.com/en/portugal/news/2026/01/commercial-real-estate-investment-grows",
+    "https://www.cushmanwakefield.com/en/italy/insights/italy-re-market-overview-h2-2025",
+    "https://mktgdocs.cbre.com/2299/792e97b2-5668-4f13-9a0a-8a139164e173-1020219706/Investment_Europe_Spain_Q4_202.pdf"
+   ],
+   "topics": [
+    "investment",
+    "property"
+   ],
+   "host": "https://greece2040.com/research/greek-commercial-real-estate-investment/#chart-foreign",
+   "host_title": "Institutional-grade Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/cre-foreign.html",
+   "embed": "https://greece2040.com/charts/embed/cre-foreign.html",
+   "png": "https://greece2040.com/charts/img/cre-foreign.png",
+   "csv": "https://greece2040.com/charts/data/cre-foreign.csv",
+   "first_seen": "2026-12-26",
+   "version": "db9796e7d1b8",
+   "updated": "2026-12-26",
+   "embed_h": 371,
+   "png_w": 2000,
+   "png_h": 868
+  },
+  {
+   "slug": "cre-gdp",
+   "src": "research",
+   "title": "Relative to its economy, Greece already draws as much property investment as Spain",
+   "sub": "Commercial real estate investment, % of GDP · 2025",
+   "source": "Cushman & Wakefield; CBRE; Cushman & Wakefield Portugal; Cushman & Wakefield Italy; Eurostat",
+   "source_urls": [
+    "https://www.cushmanwakefield.com/en/insights/greece-property-market-data",
+    "https://mktgdocs.cbre.com/2299/792e97b2-5668-4f13-9a0a-8a139164e173-1020219706/Investment_Europe_Spain_Q4_202.pdf",
+    "https://www.cushmanwakefield.com/en/portugal/news/2026/01/commercial-real-estate-investment-grows",
+    "https://www.cushmanwakefield.com/en/italy/insights/italy-re-market-overview-h2-2025",
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   ],
+   "topics": [
+    "investment",
+    "property"
+   ],
+   "host": "https://greece2040.com/research/greek-commercial-real-estate-investment/#chart-gdp",
+   "host_title": "Institutional-grade Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/cre-gdp.html",
+   "embed": "https://greece2040.com/charts/embed/cre-gdp.html",
+   "png": "https://greece2040.com/charts/img/cre-gdp.png",
+   "csv": "https://greece2040.com/charts/data/cre-gdp.csv",
+   "first_seen": "2026-12-26",
+   "version": "3bddbc914ee5",
+   "updated": "2026-12-26",
+   "embed_h": 367,
+   "png_w": 2000,
+   "png_h": 858
+  },
+  {
+   "slug": "cre-grade-a",
+   "src": "research",
+   "title": "About a third of Athens offices and Attica warehouses are Grade A",
+   "sub": "Share of total stock, % · end of 2025",
+   "source": "Trastor REIC",
+   "source_urls": [
+    "https://trastor.gr/wp-content/uploads/2026/04/TRASTOR_Presentation-1.pdf"
+   ],
+   "topics": [
+    "investment",
+    "property",
+    "regions"
+   ],
+   "host": "https://greece2040.com/research/greek-commercial-real-estate-investment/#chart-grade-a",
+   "host_title": "Institutional-grade Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/cre-grade-a.html",
+   "embed": "https://greece2040.com/charts/embed/cre-grade-a.html",
+   "png": "https://greece2040.com/charts/img/cre-grade-a.png",
+   "csv": "https://greece2040.com/charts/data/cre-grade-a.csv",
+   "first_seen": "2026-12-26",
+   "version": "233e511e6b4c",
+   "updated": "2026-12-26",
+   "embed_h": 330,
+   "png_w": 2000,
+   "png_h": 765
+  },
+  {
+   "slug": "cre-hotel-chains",
+   "src": "research",
+   "title": "Chains hold under a quarter of Greek hotel rooms, against 56% in Spain",
+   "sub": "Rooms in chain hotels, % of all hotel rooms · 2018, one method for all four countries",
+   "source": "Horwath HTL; GBR Consulting",
+   "source_urls": [
+    "https://www.turob.com/assets/SektorRaporlari-Dosyalari-image/HTL_2019_EU_CHAINS-2.pdf",
+    "https://gbrconsulting.gr/newsletters/2026Q3.html"
+   ],
+   "topics": [
+    "investment",
+    "property",
+    "tourism"
+   ],
+   "host": "https://greece2040.com/research/greek-commercial-real-estate-investment/#chart-hotel-chains",
+   "host_title": "Institutional-grade Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/cre-hotel-chains.html",
+   "embed": "https://greece2040.com/charts/embed/cre-hotel-chains.html",
+   "png": "https://greece2040.com/charts/img/cre-hotel-chains.png",
+   "csv": "https://greece2040.com/charts/data/cre-hotel-chains.csv",
+   "first_seen": "2026-12-26",
+   "version": "7202983d38a5",
+   "updated": "2026-12-26",
+   "embed_h": 330,
+   "png_w": 2000,
+   "png_h": 765
+  },
+  {
+   "slug": "cre-student-beds",
+   "src": "research",
+   "title": "Greece houses 3% of its students in dedicated student beds",
+   "sub": "Student beds per 100 students",
+   "source": "Ministry of Education, Religious Affairs and Sports; JLL Research, via IPE",
+   "source_urls": [
+    "https://www.minedu.gov.gr/images/joomlart/PDFs/PRESENTATION%20Affordable%20Student%20Housing%20update%20v2%201.pdf",
+    "https://hub.ipe.com/asset-manager/stoneshield-capital-real-estate/identifying-opportunity-and-delivering-student-accommodation-at-scale-in-europes-most-undersupplied-markets/10075905.supplierarticle"
+   ],
+   "topics": [
+    "investment",
+    "property"
+   ],
+   "host": "https://greece2040.com/research/greek-commercial-real-estate-investment/#chart-student-beds",
+   "host_title": "Institutional-grade Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/cre-student-beds.html",
+   "embed": "https://greece2040.com/charts/embed/cre-student-beds.html",
+   "png": "https://greece2040.com/charts/img/cre-student-beds.png",
+   "csv": "https://greece2040.com/charts/data/cre-student-beds.csv",
+   "first_seen": "2026-12-26",
+   "version": "ba82b76a2271",
+   "updated": "2026-12-26",
+   "embed_h": 419,
+   "png_w": 2000,
+   "png_h": 988
+  },
+  {
+   "slug": "cre-transparency",
+   "src": "research",
+   "title": "Greece ranks 40th of 88 markets for real estate transparency",
+   "sub": "Global Real Estate Transparency Index 2026, rank among 88 markets (1 = most transparent; a longer bar is a lower rank)",
+   "source": "JLL and LaSalle",
+   "source_urls": [
+    "https://www.jll.com/content/dam/jllcom/en/global/documents/reports/research-reports/26-insights-global-real-estate-transparency-index.pdf"
+   ],
+   "topics": [
+    "investment",
+    "property"
+   ],
+   "host": "https://greece2040.com/research/greek-commercial-real-estate-investment/#chart-transparency",
+   "host_title": "Institutional-grade Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/cre-transparency.html",
+   "embed": "https://greece2040.com/charts/embed/cre-transparency.html",
+   "png": "https://greece2040.com/charts/img/cre-transparency.png",
+   "csv": "https://greece2040.com/charts/data/cre-transparency.csv",
+   "first_seen": "2026-12-26",
+   "version": "b8a985892c08",
+   "updated": "2026-12-26",
+   "embed_h": 330,
+   "png_w": 2000,
+   "png_h": 765
+  },
+  {
+   "slug": "cre-volume",
+   "src": "research",
+   "title": "Greek commercial property investment reached a record €2.9bn in 2025",
+   "sub": "Investment in Greek commercial real estate, € billion · 2020–2025",
+   "source": "Cushman & Wakefield Proprius, via Naftemporiki",
+   "source_urls": [
+    "https://www.naftemporiki.gr/english/2058391/historic-47-increase-in-the-commercial-real-estate-sector-in-2025/"
+   ],
+   "topics": [
+    "investment",
+    "property"
+   ],
+   "host": "https://greece2040.com/research/greek-commercial-real-estate-investment/#chart-volume",
+   "host_title": "Institutional-grade Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/cre-volume.html",
+   "embed": "https://greece2040.com/charts/embed/cre-volume.html",
+   "png": "https://greece2040.com/charts/img/cre-volume.png",
+   "csv": "https://greece2040.com/charts/data/cre-volume.csv",
+   "first_seen": "2026-12-26",
+   "version": "d3ffaba12b32",
+   "updated": "2026-12-26",
+   "embed_h": 557,
+   "png_w": 2000,
+   "png_h": 1333
+  },
+  {
+   "slug": "cre-yield-margin",
+   "src": "research",
+   "title": "Athens warehouses pay the widest margin over the government bond",
+   "sub": "Prime logistics yield minus the 10-year government bond yield, percentage points · Q2 2026",
+   "source": "BNP Paribas Real Estate; Eurostat",
+   "source_urls": [
+    "https://www.realestate.bnpparibas.com/media/com/2026-09/2026%20Q2%20Logistics%20Europe%20REview.pdf",
+    "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table"
+   ],
+   "topics": [
+    "investment",
+    "property",
+    "public-finances",
+    "trade"
+   ],
+   "host": "https://greece2040.com/research/greek-commercial-real-estate-investment/#chart-yield-margin",
+   "host_title": "Institutional-grade Greece",
+   "current": true,
+   "page": "https://greece2040.com/charts/cre-yield-margin.html",
+   "embed": "https://greece2040.com/charts/embed/cre-yield-margin.html",
+   "png": "https://greece2040.com/charts/img/cre-yield-margin.png",
+   "csv": "https://greece2040.com/charts/data/cre-yield-margin.csv",
+   "first_seen": "2026-12-26",
+   "version": "e5369bc3c643",
+   "updated": "2026-12-26",
+   "embed_h": 348,
+   "png_w": 2000,
+   "png_h": 810
+  },
+  {
    "slug": "scorecard-bond-yield-trend",
    "src": "scorecard",
    "title": "Greece's 10-year bond yield is now below France's for the first time",
