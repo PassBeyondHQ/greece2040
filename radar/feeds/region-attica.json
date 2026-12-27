@@ -741,29 +741,6 @@
      "regular_budget"
     ]
    }
-  },
-  {
-   "id": "kimdis:26SYMV020429392",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020429392",
-   "title": "€45.7m contract: Contract for procurement of security materials for the production of documents personalised by the Directorate of Passports and Security Doc",
-   "content_text": "Ministry of Citizen Protection (Attica), 2026-12-12. Value €45.7m excluding VAT. Contractor: TG PRINTING LTD. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020429392 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-12T12:00:00Z",
-   "tags": [
-    "other",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 45720600.0,
-    "kind": "contract",
-    "buyer": "ΥΠΟΥΡΓΕΙΟ ΠΡΟΣΤΑΣΙΑΣ ΤΟΥ ΠΟΛΙΤΗ",
-    "region": "EL30",
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "regular_budget"
-    ]
-   }
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Greece 2040
 
-> Independent, free data site on Greece's economic transformation, built from official statistics (Eurostat, Bank of Greece, ELSTAT, OECD, IMF, World Bank, European Commission, PDMA). Every figure links to its source. Charts and datasets are free to reuse under CC BY 4.0 with credit to "Greece 2040 (greece2040.com)". Rebuilt daily; this file: 2026-12-26.
+> Independent, free data site on Greece's economic transformation, built from official statistics (Eurostat, Bank of Greece, ELSTAT, OECD, IMF, World Bank, European Commission, PDMA). Every figure links to its source. Charts and datasets are free to reuse under CC BY 4.0 with credit to "Greece 2040 (greece2040.com)". Rebuilt daily; this file: 2026-12-27.
 
 ## How to cite
 
@@ -158,7 +158,7 @@ Greece's gross domestic product was €249.7bn in 2025 at current prices, accord
 
 Source page: https://greece2040.com/answers/greece-gdp/
 
-## Notable findings (Greece 2040 Scorecard, data as of 2026-12-26)
+## Notable findings (Greece 2040 Scorecard, data as of 2026-12-27)
 
 - Greece's 10-year government bond yield has been below France's since June 2026: 4.19% against 4.81% in November 2026; it first moved below in August 2025, the first time in data going back to September 1992. (Source: Eurostat irt_lt_mcby_m, https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table)
 - Greece's unemployment rate fell from 17.4% in October 2019 to 7.7% in October 2026, the largest fall among 26 EU countries (EU: -0.5 percentage points). (Source: Eurostat une_rt_m, https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table)
@@ -186,7 +186,7 @@ Source page: https://greece2040.com/answers/greece-gdp/
 - Greece's nights spent by foreign visitors were 131.1 million in 2025, the highest in data going back to 1995. (Source: Eurostat tour_occ_ninat, https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table)
 - Greece's share of people who dealt with public authorities online has been above the EU average since 2025: 70.2% against 57.6% in 2026. (Source: Eurostat isoc_ciegi_ac, https://ec.europa.eu/eurostat/databrowser/view/isoc_ciegi_ac/default/table)
 
-## Greece vs the EU: 50 indicators (latest values, Scorecard 2026-12-26)
+## Greece vs the EU: 50 indicators (latest values, Scorecard 2026-12-27)
 
 - Government debt: 145.4 % of GDP (2025); EU 81.5, rank 27 of 27 (lowest = 1). Source: Eurostat gov_10dd_edpt1 https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table
 - Government budget balance: 2.0 % of GDP (2025); EU -3.1, rank 3 of 27 (highest = 1). Source: Eurostat gov_10dd_edpt1 https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table

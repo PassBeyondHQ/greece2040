@@ -1,5 +1,5 @@
 {
- "period": "1 January to 26 December 2026 (359 of 360 days read; the rest on the next runs)",
+ "period": "1 January to 27 December 2026 (359 of 361 days read; the rest on the next runs)",
  "totals": {
   "requested": {
    "n": 26525,
@@ -14,26 +14,26 @@
    "eur": 13539120182.73
   },
   "contracted": {
-   "n": 9274,
-   "eur": 11929617294.39
+   "n": 9275,
+   "eur": 11929618875.39
   },
   "paid": {
-   "n": 17972,
-   "eur": 11141313568.6
+   "n": 17973,
+   "eur": 11050348228.6
   }
  },
  "excluded": {
-  "flagged": 886,
-  "flagged_eur": 5930292083593.18,
+  "flagged": 887,
+  "flagged_eur": 5930383654933.18,
   "ted_twins": 2757,
   "ted_notices": 10178,
   "cancelled": 4789,
-  "amendments": 4739,
-  "amendments_eur": 17181764075.84,
+  "amendments": 4740,
+  "amendments_eur": 17181868914.55,
   "personal": 765,
   "frameworks": 278,
   "withheld_winners": 15984,
-  "revised": 5582,
+  "revised": 5615,
   "credit": 252,
   "central_unplaced": 1171
  },
@@ -41,37 +41,37 @@
   "by_endpoint": {
    "request": {
     "days_ok": 359,
-    "days_total": 360,
-    "acts_fetched": 60119
+    "days_total": 361,
+    "acts_fetched": 59953
    },
    "notice": {
     "days_ok": 360,
-    "days_total": 360,
-    "acts_fetched": 18172
+    "days_total": 361,
+    "acts_fetched": 18018
    },
    "auction": {
-    "days_ok": 360,
-    "days_total": 360,
+    "days_ok": 361,
+    "days_total": 361,
     "acts_fetched": 11703
    },
    "contract": {
-    "days_ok": 360,
-    "days_total": 360,
-    "acts_fetched": 19407
+    "days_ok": 361,
+    "days_total": 361,
+    "acts_fetched": 19408
    },
    "payment": {
-    "days_ok": 360,
-    "days_total": 360,
-    "acts_fetched": 20321
+    "days_ok": 361,
+    "days_total": 361,
+    "acts_fetched": 20322
    }
   },
-  "days_total": 360,
+  "days_total": 361,
   "days_min": 359,
   "complete": true,
-  "share": 0.997,
+  "share": 0.994,
   "ted_months": 12,
   "first": "2026-01-01",
-  "last": "2026-12-26"
+  "last": "2026-12-27"
  },
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "source": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/help"
