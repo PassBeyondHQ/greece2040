@@ -1,5 +1,5 @@
 {
- "period": "1 January to 28 December 2026 (360 of 362 days read; the rest on the next runs)",
+ "period": "1 January to 28 December 2026 (361 of 362 days read; the rest on the next runs)",
  "totals": {
   "requested": {
    "n": 26525,
@@ -25,7 +25,7 @@
  "excluded": {
   "flagged": 887,
   "flagged_eur": 5930383654933.18,
-  "ted_twins": 2762,
+  "ted_twins": 2763,
   "ted_notices": 10225,
   "cancelled": 4789,
   "amendments": 4740,
@@ -33,16 +33,16 @@
   "personal": 765,
   "frameworks": 278,
   "withheld_winners": 15987,
-  "revised": 5625,
+  "revised": 5627,
   "credit": 252,
   "central_unplaced": 1171
  },
  "coverage": {
   "by_endpoint": {
    "request": {
-    "days_ok": 360,
+    "days_ok": 361,
     "days_total": 362,
-    "acts_fetched": 59954
+    "acts_fetched": 60121
    },
    "notice": {
     "days_ok": 362,
@@ -66,9 +66,9 @@
    }
   },
   "days_total": 362,
-  "days_min": 360,
+  "days_min": 361,
   "complete": true,
-  "share": 0.994,
+  "share": 0.997,
   "ted_months": 12,
   "first": "2026-01-01",
   "last": "2026-12-28"
