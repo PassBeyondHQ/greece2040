@@ -1,7 +1,7 @@
 {
  "title": "Greece 2040 Investment 100, 2026",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "method": "The Greece 2040 Investment 100 (2026): disclosed private investments, deals and financings in Greece this year.\n\nSource: the Open Greece Investment Pipeline (pipeline/data/items.json, read only), plus facts checked against primary\ndocuments in multiplier/data/inv100_verified.json (dates, value and value type, primary links), which replace the\npipeline's fields for that entry. Inclusion criteria:\n  - private track, with a value the source states (value_eur, value_url, no value_flag);\n  - disclosed in 2026, or completed in 2026 (a deal announced earlier and closed this year qualifies, with both dates shown);\n  - made by a private investor: public bodies and state-controlled companies are left out (PUBLIC below);\n  - an investment in a Greek asset: a fund manager's own fund raise is left out (capital for future deals);\n  - one project once: two records of the same project (same investor, region and asset words) count once, at the\n    most recent stated figure, with both sources kept.\nCategories (never ranked against each other; each list is sorted by its own stated values):\n  investment  new investment: budgets of plants, projects and programmes (spent over years; not money already invested)\n  deal        acquisitions, mergers and share deals: prices or values of companies, stakes and assets (a change of owner)\n  financing   loans and bonds raised for projects\nEvery exclusion is recorded with its reason (out/lists/investment-100-excluded.json), and nothing is padded: the\nlist holds as many entries as qualify, up to 100.",
  "categories": {
   "investment": {

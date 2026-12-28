@@ -1,5 +1,5 @@
 {
- "period": "1 January to 27 December 2026 (359 of 361 days read; the rest on the next runs)",
+ "period": "1 January to 28 December 2026 (360 of 362 days read; the rest on the next runs)",
  "totals": {
   "requested": {
    "n": 26525,
@@ -10,8 +10,8 @@
    "eur": 38256290649.59
   },
   "awarded": {
-   "n": 10239,
-   "eur": 13539120182.73
+   "n": 10240,
+   "eur": 13539741500.15
   },
   "contracted": {
    "n": 9275,
@@ -25,53 +25,53 @@
  "excluded": {
   "flagged": 887,
   "flagged_eur": 5930383654933.18,
-  "ted_twins": 2757,
-  "ted_notices": 10178,
+  "ted_twins": 2762,
+  "ted_notices": 10225,
   "cancelled": 4789,
   "amendments": 4740,
   "amendments_eur": 17181868914.55,
   "personal": 765,
   "frameworks": 278,
-  "withheld_winners": 15984,
-  "revised": 5615,
+  "withheld_winners": 15987,
+  "revised": 5625,
   "credit": 252,
   "central_unplaced": 1171
  },
  "coverage": {
   "by_endpoint": {
    "request": {
-    "days_ok": 359,
-    "days_total": 361,
-    "acts_fetched": 59953
+    "days_ok": 360,
+    "days_total": 362,
+    "acts_fetched": 59954
    },
    "notice": {
-    "days_ok": 360,
-    "days_total": 361,
-    "acts_fetched": 18018
+    "days_ok": 362,
+    "days_total": 362,
+    "acts_fetched": 18172
    },
    "auction": {
-    "days_ok": 361,
-    "days_total": 361,
-    "acts_fetched": 11703
+    "days_ok": 362,
+    "days_total": 362,
+    "acts_fetched": 11704
    },
    "contract": {
-    "days_ok": 361,
-    "days_total": 361,
+    "days_ok": 362,
+    "days_total": 362,
     "acts_fetched": 19408
    },
    "payment": {
-    "days_ok": 361,
-    "days_total": 361,
+    "days_ok": 362,
+    "days_total": 362,
     "acts_fetched": 20322
    }
   },
-  "days_total": 361,
-  "days_min": 359,
+  "days_total": 362,
+  "days_min": 360,
   "complete": true,
   "share": 0.994,
   "ted_months": 12,
   "first": "2026-01-01",
-  "last": "2026-12-27"
+  "last": "2026-12-28"
  },
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "source": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/help"
