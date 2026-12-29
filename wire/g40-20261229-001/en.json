@@ -1,0 +1,90 @@
+{
+ "asset_id": "g40-20261229-001",
+ "revision": 1,
+ "status": "live",
+ "kind": "weekly_digest",
+ "headline": "Who Bought Greece: Week to 3 January 2027",
+ "intro": "0 deals, 1 private investment projects and approvals, 1 public contracts, PPPs and concessions; 2 state a value: announced or approved private investment budgets €266.6m (1); awarded or signed public contracts and concessions €82.2m (1) (each type summed on its own, never added together).",
+ "findings": [
+  {
+   "text": "This week: 0 deals, 1 private investment projects and approvals, 1 public contracts, PPPs and concessions; 2 state a value: announced or approved private investment budgets €266.6m (1); awarded or signed public contracts and concessions €82.2m (1) (each type summed on its own, never added together).",
+   "source": {
+    "name": "Greece 2040 Investment Pipeline: Who Bought Greece weekly",
+    "url": "https://greece2040.com/pipeline/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "SALADI PROJECT: €266.6m.",
+   "source": {
+    "name": "Diavgeia, ΥΠΟΥΡΓΕΙΟ ΑΝΑΠΤΥΞΗΣ (ΑΔΑ ΨΞΡΞ46ΝΛΣΞ-ΦΧ7)",
+    "url": "https://diavgeia.gov.gr/doc/ΨΞΡΞ46ΝΛΣΞ-ΦΧ7"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Renewal and upgrade of private cloud database and continuous database backup services: €82.2m.",
+   "source": {
+    "name": "TED notice 905922-2026, Ministry of Digital Governance",
+    "url": "https://ted.europa.eu/en/notice/-/detail/905922-2026"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "method": "Deals and projects recorded in the week from official registers (Diavgeia, TED, Euronext Athens, Competition Commission, EU merger notices) and news reports; values and investor origin only where the source states them.",
+ "charts": [
+  {
+   "id": "img1",
+   "title": "Who Bought Greece: Week to 3 January 2027",
+   "png": "chart-img1-en.png"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Greece 2040 Investment Pipeline: Who Bought Greece weekly",
+   "url": "https://greece2040.com/pipeline/"
+  }
+ ],
+ "canonical": "https://greece2040.com/pipeline/weekly/2027-01-03.html",
+ "pack_url": "https://greece2040.com/wire/g40-20261229-001/",
+ "published": "2026-12-29",
+ "updated": "2026-12-29T05:35:27+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Source: Greece 2040 (greece2040.com), \"Who Bought Greece: Week to 3 January 2027\", https://greece2040.com/pipeline/weekly/2027-01-03.html, data: Greece 2040 Investment Pipeline: Who Bought Greece weekly. Licence: CC BY 4.0.",
+ "tags": {
+  "topics": [
+   "investment",
+   "fdi"
+  ],
+  "regions": [],
+  "sectors": [],
+  "countries": []
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20261229-001",
+   "rev": 1,
+   "ts": "2026-12-29T05:35:27+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "02ab784ac6cca0cb"
+  }
+ ],
+ "lang": "en",
+ "source_item": "pipeline_weekly:2026-W53",
+ "data_table": "deals",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261229-001/\" title=\"Who Bought Greece: Week to 3 January 2027 (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Chart: <a href=\"https://greece2040.com/wire/g40-20261229-001/\">Greece 2040</a>, Who Bought Greece: Week to 3 January 2027. Data: Greece 2040 Investment Pipeline: Who Bought Greece weekly. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261229-001/\"><img src=\"https://greece2040.com/wire/g40-20261229-001/chart-img1-en.png\" alt=\"Who Bought Greece: Week to 3 January 2027\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Chart: <a href=\"https://greece2040.com/wire/g40-20261229-001/\">Greece 2040</a>, Who Bought Greece: Week to 3 January 2027. Data: Greece 2040 Investment Pipeline: Who Bought Greece weekly. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ },
+ "langs": [
+  "en",
+  "el"
+ ]
+}

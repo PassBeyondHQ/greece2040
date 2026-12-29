@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T05:05:02+00:00",
+ "generated": "2026-12-29T05:35:34+00:00",
  "feeds": [
   {
    "facet": "all",
    "value": "all",
    "label": "Greece 2040 data wire",
    "lang": "en",
-   "items": 7,
+   "items": 8,
    "rss": "https://greece2040.com/wire/feeds/all.xml",
    "atom": "https://greece2040.com/wire/feeds/all.atom",
    "json": "https://greece2040.com/wire/feeds/all.json"
@@ -93,8 +93,8 @@
    "value": "fdi",
    "label": "fdi",
    "lang": "en",
-   "items": 2,
-   "latest": "2026-12-26",
+   "items": 3,
+   "latest": "2026-12-29",
    "rss": "https://greece2040.com/wire/feeds/topic/fdi.xml",
    "atom": "https://greece2040.com/wire/feeds/topic/fdi.atom",
    "json": "https://greece2040.com/wire/feeds/topic/fdi.json"
@@ -104,8 +104,8 @@
    "value": "investment",
    "label": "investment",
    "lang": "en",
-   "items": 3,
-   "latest": "2026-12-28",
+   "items": 4,
+   "latest": "2026-12-29",
    "rss": "https://greece2040.com/wire/feeds/topic/investment.xml",
    "atom": "https://greece2040.com/wire/feeds/topic/investment.atom",
    "json": "https://greece2040.com/wire/feeds/topic/investment.json"
@@ -225,7 +225,7 @@
    "value": "all",
    "label": "Greece 2040: δελτίο στοιχείων",
    "lang": "el",
-   "items": 7,
+   "items": 8,
    "rss": "https://greece2040.com/wire/feeds/el/all.xml",
    "atom": "https://greece2040.com/wire/feeds/el/all.atom",
    "json": "https://greece2040.com/wire/feeds/el/all.json"
@@ -312,8 +312,8 @@
    "value": "fdi",
    "label": "fdi",
    "lang": "el",
-   "items": 2,
-   "latest": "2026-12-26",
+   "items": 3,
+   "latest": "2026-12-29",
    "rss": "https://greece2040.com/wire/feeds/el/topic/fdi.xml",
    "atom": "https://greece2040.com/wire/feeds/el/topic/fdi.atom",
    "json": "https://greece2040.com/wire/feeds/el/topic/fdi.json"
@@ -323,8 +323,8 @@
    "value": "investment",
    "label": "investment",
    "lang": "el",
-   "items": 3,
-   "latest": "2026-12-28",
+   "items": 4,
+   "latest": "2026-12-29",
    "rss": "https://greece2040.com/wire/feeds/el/topic/investment.xml",
    "atom": "https://greece2040.com/wire/feeds/el/topic/investment.atom",
    "json": "https://greece2040.com/wire/feeds/el/topic/investment.json"
