@@ -95,6 +95,7 @@ Greece 2040, <page title>, <URL>, data: <official source>, accessed <date>. Ever
 - [Health in Greece: public contracts and tenders, 2026](https://greece2040.com/radar/sectors/health/): Greek public procurement briefing: health (contracts, payments, open tenders)
 - [Technology and digital in Greece: public contracts and tenders, 2026](https://greece2040.com/radar/sectors/tech/): Greek public procurement briefing: technology and digital (contracts, payments, open tenders)
 - [Investment Radar: method and caveats](https://greece2040.com/radar/method/): Method of the Greece Investment Radar (sources, stages, double counting, coverage)
+- [Building permits, year on year, Greece, 2026-09 (ELSTAT)](https://greece2040.com/releases/building-permits-year-on-year-elstat-2026-09/): Building permits, year on year for Greece, 2026-09, from ELSTAT
 - [Η Ελλάδα ανά περιφέρεια και δήμο](https://greece2040.com/el/perifereies/): Τα επίσημα στοιχεία για τις 13 περιφέρειες και τους μεγαλύτερους δήμους της Ελλάδας: πληθυσμός, δουλειά, κατοικία, οικονομία, με πηγή σε κάθε αριθμό.
 - [Greece by region and municipality](https://greece2040.com/local/): Official data for Greece's 13 regions and its largest municipalities: people, jobs, housing and the economy, each number with its source.
 
