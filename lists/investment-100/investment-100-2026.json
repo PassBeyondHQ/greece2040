@@ -677,7 +677,7 @@
    "category": "investment",
    "category_label": "New investment",
    "id": "8e0b9bc8a91b",
-   "investor": "TITAN Cement",
+   "investor": "TITAN Cement Company S.A.",
    "parent": "",
    "announced": "2026-09-24",
    "completed": "",
@@ -691,15 +691,15 @@
    ],
    "secondary_sources": [],
    "note": "",
-   "project": "Establishment of an SME and construction of a large-scale carbon capture unit at the TITAN plant",
-   "title": "Establishment of an SME and construction of a large-scale carbon capture unit at the TITAN plant",
+   "project": "Establishment of EPMMM and large-scale carbon capture unit at the TITAN plant in Kamari, Boeotia",
+   "title": "Establishment of EPMMM and large-scale carbon capture unit at the TITAN plant in Kamari, Boeotia",
    "type": "strategic investment",
    "sector": "Industry & manufacturing",
    "region": "Central Greece",
    "location": "Kamari, Boeotia",
    "value_eur": 583795381.0,
    "value_basis": "project budget stated in the decision",
-   "value_quote": "(583.795.381,00 €)",
+   "value_quote": "συνολικού προϋπολογισμού πεντακοσίων ογδόντα τριών εκατομμυρίων επτακοσίων ενενήντα πέντε χιλιάδων τριακοσίων ογδόντα ενός ευρώ (583.795.381,00 €)",
    "value_url": "https://diavgeia.gov.gr/doc/ΨΠΚΡ46ΝΛΣΞ-ΘΩΨ",
    "status": "approved",
    "date": "2026-09-24",
@@ -810,7 +810,7 @@
    "location": "Aluminium of Greece plant",
    "value_eur": 340624145.18,
    "value_basis": "project budget stated in the decision",
-   "value_quote": "(340.624.145,18 €)",
+   "value_quote": "τριακοσίων σαράντα εκατομμυρίων εξακοσίων είκοσι τεσσάρων χιλιάδων εκατόν σαράντα πέντε ευρώ και δέκα οκτώ λεπτών (340.624.145,18 €)",
    "value_url": "https://diavgeia.gov.gr/doc/ΨΠΨΨ46ΝΛΣΞ-ΙΦΥ",
    "status": "approved",
    "date": "2026-05-14",
@@ -885,6 +885,49 @@
    "rank": 17,
    "category": "investment",
    "category_label": "New investment",
+   "id": "541c0f992de5",
+   "investor": "SALADI BEACH RESORT S.A.",
+   "parent": "",
+   "announced": "2026-12-28",
+   "completed": "",
+   "primary_sources": [
+    {
+     "name": "Diavgeia, ΥΠΟΥΡΓΕΙΟ ΑΝΑΠΤΥΞΗΣ (ΑΔΑ ΨΞΡΞ46ΝΛΣΞ-ΦΧ7)",
+     "url": "https://diavgeia.gov.gr/doc/ΨΞΡΞ46ΝΛΣΞ-ΦΧ7",
+     "date": "2026-12-28",
+     "kind": "diavgeia"
+    }
+   ],
+   "secondary_sources": [],
+   "note": "",
+   "project": "SALADI PROJECT",
+   "title": "SALADI PROJECT",
+   "type": "strategic investment",
+   "sector": "Hospitality & tourism",
+   "region": "Not stated",
+   "location": "",
+   "value_eur": 266552067.0,
+   "value_basis": "project budget stated in the decision",
+   "value_quote": "διακοσίων εξήντα έξι εκατομμυρίων πεντακοσίων πενήντα δύο χιλιάδων και εξήντα επτά ευρώ (266.552.067 €)",
+   "value_url": "https://diavgeia.gov.gr/doc/ΨΞΡΞ46ΝΛΣΞ-ΦΧ7",
+   "status": "approved",
+   "date": "2026-12-28",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Diavgeia, ΥΠΟΥΡΓΕΙΟ ΑΝΑΠΤΥΞΗΣ (ΑΔΑ ΨΞΡΞ46ΝΛΣΞ-ΦΧ7)",
+     "url": "https://diavgeia.gov.gr/doc/ΨΞΡΞ46ΝΛΣΞ-ΦΧ7",
+     "date": "2026-12-28",
+     "kind": "diavgeia"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 18,
+   "category": "investment",
+   "category_label": "New investment",
    "id": "34385717dea3",
    "investor": "Sani/Ikos Group",
    "parent": "",
@@ -925,7 +968,7 @@
    "earlier": []
   },
   {
-   "rank": 18,
+   "rank": 19,
    "category": "investment",
    "category_label": "New investment",
    "id": "c10991656eaf",
@@ -968,7 +1011,7 @@
    "earlier": []
   },
   {
-   "rank": 19,
+   "rank": 20,
    "category": "investment",
    "category_label": "New investment",
    "id": "7a444797738b",
@@ -1011,7 +1054,7 @@
    "earlier": []
   },
   {
-   "rank": 20,
+   "rank": 21,
    "category": "investment",
    "category_label": "New investment",
    "id": "700338b9833b",
@@ -1054,7 +1097,7 @@
    "earlier": []
   },
   {
-   "rank": 21,
+   "rank": 22,
    "category": "investment",
    "category_label": "New investment",
    "id": "f43827acb7f0",
@@ -1133,7 +1176,7 @@
    "earlier": []
   },
   {
-   "rank": 22,
+   "rank": 23,
    "category": "investment",
    "category_label": "New investment",
    "id": "a499bdc820a1",
@@ -1176,7 +1219,7 @@
    "earlier": []
   },
   {
-   "rank": 23,
+   "rank": 24,
    "category": "investment",
    "category_label": "New investment",
    "id": "7451b91071c8",
@@ -1219,7 +1262,7 @@
    "earlier": []
   },
   {
-   "rank": 24,
+   "rank": 25,
    "category": "investment",
    "category_label": "New investment",
    "id": "cc36cb2d670c",
@@ -1274,7 +1317,7 @@
    "earlier": []
   },
   {
-   "rank": 25,
+   "rank": 26,
    "category": "investment",
    "category_label": "New investment",
    "id": "86b63286ea94",
@@ -1317,7 +1360,7 @@
    "earlier": []
   },
   {
-   "rank": 26,
+   "rank": 27,
    "category": "investment",
    "category_label": "New investment",
    "id": "b6c9d6524544",
@@ -1360,7 +1403,7 @@
    "earlier": []
   },
   {
-   "rank": 27,
+   "rank": 28,
    "category": "investment",
    "category_label": "New investment",
    "id": "7304443d6560",
@@ -1403,7 +1446,7 @@
    "earlier": []
   },
   {
-   "rank": 28,
+   "rank": 29,
    "category": "investment",
    "category_label": "New investment",
    "id": "6f9f818093ea",
@@ -1446,7 +1489,7 @@
    "earlier": []
   },
   {
-   "rank": 29,
+   "rank": 30,
    "category": "investment",
    "category_label": "New investment",
    "id": "260af3d61384",
@@ -1489,7 +1532,7 @@
    "earlier": []
   },
   {
-   "rank": 30,
+   "rank": 31,
    "category": "investment",
    "category_label": "New investment",
    "id": "9e6f37ca0a3d",
@@ -1532,7 +1575,7 @@
    "earlier": []
   },
   {
-   "rank": 31,
+   "rank": 32,
    "category": "investment",
    "category_label": "New investment",
    "id": "48364a858171",
@@ -1575,7 +1618,7 @@
    "earlier": []
   },
   {
-   "rank": 32,
+   "rank": 33,
    "category": "investment",
    "category_label": "New investment",
    "id": "fa6aaa39baf9",
@@ -1618,7 +1661,7 @@
    "earlier": []
   },
   {
-   "rank": 33,
+   "rank": 34,
    "category": "investment",
    "category_label": "New investment",
    "id": "b4f8c44d7e87",
@@ -1661,7 +1704,7 @@
    "earlier": []
   },
   {
-   "rank": 34,
+   "rank": 35,
    "category": "investment",
    "category_label": "New investment",
    "id": "b2e8ab6b166b",
@@ -1704,7 +1747,50 @@
    "earlier": []
   },
   {
-   "rank": 35,
+   "rank": 36,
+   "category": "investment",
+   "category_label": "New investment",
+   "id": "668d9ad8c199",
+   "investor": "ΑΒΓ ΓΚΡΟΥΠ ΔΡΟΣΑΤΟ ΜΟΝΟΠΡΟΣΩΠΗ ΙΚΕ",
+   "parent": "",
+   "announced": "2026-07-06",
+   "completed": "",
+   "primary_sources": [
+    {
+     "name": "Diavgeia, ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ ΑΠΟΧΕΤΕΥΣΗΣ (Δ.Ε.Υ.Α.) ΛΑΜΙΑΣ (ΑΔΑ ΡΤΕΧΟΡΓΦ-9ΘΟ)",
+     "url": "https://diavgeia.gov.gr/doc/ΡΤΕΧΟΡΓΦ-9ΘΟ",
+     "date": "2026-07-06",
+     "kind": "diavgeia"
+    }
+   ],
+   "secondary_sources": [],
+   "note": "",
+   "project": "Strategic investment to use surplus water from the Gorgopotamos springs",
+   "title": "Strategic investment to use surplus water from the Gorgopotamos springs",
+   "type": "strategic investment",
+   "sector": "Water & waste",
+   "region": "Central Greece",
+   "location": "Gorgopotamos",
+   "value_eur": 20000000.0,
+   "value_basis": "project budget stated in the decision",
+   "value_quote": "επένδυσης ύψους 20.000.000€ στην περιοχή του Γοργοποτάμου",
+   "value_url": "https://diavgeia.gov.gr/doc/ΡΤΕΧΟΡΓΦ-9ΘΟ",
+   "status": "approved",
+   "date": "2026-07-06",
+   "origin": "",
+   "side": "not stated",
+   "sources": [
+    {
+     "name": "Diavgeia, ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ ΑΠΟΧΕΤΕΥΣΗΣ (Δ.Ε.Υ.Α.) ΛΑΜΙΑΣ (ΑΔΑ ΡΤΕΧΟΡΓΦ-9ΘΟ)",
+     "url": "https://diavgeia.gov.gr/doc/ΡΤΕΧΟΡΓΦ-9ΘΟ",
+     "date": "2026-07-06",
+     "kind": "diavgeia"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 37,
    "category": "investment",
    "category_label": "New investment",
    "id": "5863692afa67",
@@ -1747,7 +1833,7 @@
    "earlier": []
   },
   {
-   "rank": 36,
+   "rank": 38,
    "category": "investment",
    "category_label": "New investment",
    "id": "5719980af7ca",
@@ -1790,7 +1876,7 @@
    "earlier": []
   },
   {
-   "rank": 37,
+   "rank": 39,
    "category": "investment",
    "category_label": "New investment",
    "id": "04d65e79f496",
@@ -1833,7 +1919,7 @@
    "earlier": []
   },
   {
-   "rank": 38,
+   "rank": 40,
    "category": "investment",
    "category_label": "New investment",
    "id": "648fb75a60ce",
@@ -1876,7 +1962,7 @@
    "earlier": []
   },
   {
-   "rank": 39,
+   "rank": 41,
    "category": "investment",
    "category_label": "New investment",
    "id": "dbdd87be67cd",
@@ -1919,7 +2005,7 @@
    "earlier": []
   },
   {
-   "rank": 40,
+   "rank": 42,
    "category": "investment",
    "category_label": "New investment",
    "id": "b0561ab7cee4",
@@ -1962,7 +2048,7 @@
    "earlier": []
   },
   {
-   "rank": 41,
+   "rank": 43,
    "category": "investment",
    "category_label": "New investment",
    "id": "e1ec94ad90dc",
@@ -2005,7 +2091,7 @@
    "earlier": []
   },
   {
-   "rank": 42,
+   "rank": 44,
    "category": "investment",
    "category_label": "New investment",
    "id": "0597c4e011fc",

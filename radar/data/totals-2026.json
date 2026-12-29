@@ -25,7 +25,7 @@
  "excluded": {
   "flagged": 910,
   "flagged_eur": 5930466448342.44,
-  "ted_twins": 2780,
+  "ted_twins": 2778,
   "ted_notices": 10286,
   "cancelled": 4800,
   "amendments": 4760,
@@ -33,7 +33,7 @@
   "personal": 769,
   "frameworks": 278,
   "withheld_winners": 16084,
-  "revised": 5727,
+  "revised": 5734,
   "credit": 253,
   "central_unplaced": 1172
  },
