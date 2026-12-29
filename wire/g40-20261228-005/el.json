@@ -1,0 +1,134 @@
+{
+ "asset_id": "g40-20261228-005",
+ "revision": 1,
+ "status": "live",
+ "kind": "partner_asset",
+ "headline": "Ναυτιλία στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων",
+ "intro": "Ελεύθερη αναδημοσίευση με αναφορά της πηγής: τα γραφήματα και τα δεδομένα πίσω από αυτά, από επίσημες πηγές (Eurostat, καταγραφή επενδύσεων (pipeline) του Greece 2040), για όσους παρακολουθούν τη ναυτιλία στην Ελλάδα. Οι μεταβολές στον χρόνο προκύπτουν από απλή αριθμητική πράξη στις ίδιες επίσημες σειρές.",
+ "findings": [
+  {
+   "text": "Οι εξαγωγές υπηρεσιών θαλάσσιων μεταφορών αυξήθηκαν από 11,8 δισ. ευρώ το 2015 σε 15,6 δισ. ευρώ το 2025.",
+   "source": {
+    "name": "Eurostat bop_its6_det, international trade in services",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η καταγραφή επενδύσεων (pipeline) του Greece 2040 περιλαμβάνει 73 έργα και συναλλαγές στη ναυτιλία· τα 45 αναφέρουν αξία, συνολικά 6,4 δισ. ευρώ.",
+   "source": {
+    "name": "Greece 2040 Open Investment Pipeline (official records, disclosed deals and news; values as stated)",
+    "url": "https://greece2040.com/pipeline/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η Ελλάδα κατατάσσεται 3η among 27 χωρών της ΕΕ ως προς τα έσοδα από θαλάσσιες μεταφορές ως ποσοστό του ΑΕΠ.",
+   "source": {
+    "name": "Eurostat bop_its6_det, international trade in services",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η Ελλάδα κατατάσσεται 5η among 27 χωρών της ΕΕ ως προς τις εξαγωγές θαλάσσιων μεταφορών σε ευρώ.",
+   "source": {
+    "name": "Eurostat bop_its6_det, international trade in services",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Τα ελληνικά λιμάνια διακίνησαν 172,2 εκατ. τόνους εμπορευμάτων το 2025.",
+   "source": {
+    "name": "Eurostat mar_go_aa",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/mar_go_aa/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "method": "Επίσημα στατιστικά στοιχεία, με τις πιο πρόσφατες περιόδους που δημοσιεύθηκαν έως τις 28 Δεκεμβρίου 2026· κάθε εύρημα και κάθε γράφημα παραπέμπει στην πηγή του. Οι κατατάξεις και οι μεταβολές στον χρόνο υπολογίζονται από τις ίδιες επίσημες σειρές· δεν υπάρχουν προβλέψεις ούτε εκτιμήσεις. Δημιουργία του Greece 2040, δωρεάν και ανεξάρτητου.",
+ "charts": [
+  {
+   "id": "sea-transport",
+   "title": "Η ελληνική ναυτιλία εισέπραξε 15,6 δισ. ευρώ από το εξωτερικό το 2025",
+   "png": "chart-sea-transport-el.png"
+  },
+  {
+   "id": "pipeline-regions",
+   "title": "Πού κατευθύνονται οι επενδύσεις στη ναυτιλία με δηλωμένη αξία",
+   "png": "chart-pipeline-regions-el.png"
+  },
+  {
+   "id": "sea-transport-rank",
+   "title": "Η Ελλάδα κατατάσσεται 3η among 27 χωρών της ΕΕ ως προς τα έσοδα από θαλάσσιες μεταφορές ως ποσοστό του ΑΕΠ",
+   "png": "chart-sea-transport-rank-el.png"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Eurostat bop_its6_det, διεθνές εμπόριο υπηρεσιών",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+  },
+  {
+   "name": "Greece 2040 Open Investment Pipeline (επίσημες καταγραφές, γνωστοποιημένες συναλλαγές και ειδήσεις· αξίες όπως δηλώνονται)",
+   "url": "https://greece2040.com/pipeline/"
+  },
+  {
+   "name": "Eurostat bop_its6_det, διεθνές εμπόριο υπηρεσιών",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+  },
+  {
+   "name": "Eurostat bop_its6_det, διεθνές εμπόριο υπηρεσιών",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+  },
+  {
+   "name": "Eurostat mar_go_aa",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/mar_go_aa/default/table"
+  }
+ ],
+ "canonical": "https://greece2040.com/wire/g40-20261228-005/",
+ "pack_url": "https://greece2040.com/wire/g40-20261228-005/",
+ "published": "2026-12-28",
+ "updated": "2026-12-28T16:35:51+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Πηγή: Greece 2040 (greece2040.com), «Ναυτιλία στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων», https://greece2040.com/wire/g40-20261228-005/, στοιχεία: Eurostat bop_its6_det, international trade in services; Eurostat mar_go_aa; Greece 2040 Open Investment Pipeline. Άδεια CC BY 4.0.",
+ "tags": {
+  "regions": [],
+  "sectors": [
+   "shipping"
+  ],
+  "countries": [],
+  "topics": [
+   "shipping",
+   "shipping income",
+   "ports",
+   "jobs"
+  ]
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20261228-005",
+   "rev": 1,
+   "ts": "2026-12-28T16:35:51+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "9f3676f463d09d7e"
+  }
+ ],
+ "lang": "el",
+ "source_item": "partner_test:shipping_newsletter-sector-shipping",
+ "data_table": "sea-transport",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261228-005/el/\" title=\"Ναυτιλία στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261228-005/\">Greece 2040</a>, Ναυτιλία στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων. Στοιχεία: Eurostat bop_its6_det, international trade in services; Eurostat mar_go_aa; Greece 2040 Open Investment Pipeline. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261228-005/\"><img src=\"https://greece2040.com/wire/g40-20261228-005/chart-sea-transport-el.png\" alt=\"Ναυτιλία στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261228-005/\">Greece 2040</a>, Ναυτιλία στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων. Στοιχεία: Eurostat bop_its6_det, international trade in services; Eurostat mar_go_aa; Greece 2040 Open Investment Pipeline. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ }
+}

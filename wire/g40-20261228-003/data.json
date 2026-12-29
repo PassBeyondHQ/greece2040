@@ -1,0 +1,482 @@
+{
+ "asset_id": "g40-20261228-003",
+ "headline": "Greece and the United States: ten years of trade and investment, in official numbers",
+ "licence": "CC BY 4.0",
+ "attribution": "Source: Greece 2040 (greece2040.com), \"Greece and the United States: ten years of trade and investment, in official numbers\", https://greece2040.com/wire/g40-20261228-003/, data: Bank of Greece, direct investment in Greece by country; Eurostat Comext, EU trade by HS; Eurostat bop_its6_det, services trade by partner. Licence: CC BY 4.0.",
+ "findings": [
+  {
+   "text": "Exports to United States rose from €1.2bn in 2015 to €2.4bn in 2025.",
+   "source": {
+    "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Exports minus imports of goods fell from €0.6bn in 2015 to €0.1bn in 2025.",
+   "source": {
+    "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece imported €2.3bn of goods from the United States in 2025, its 11th largest supplier.",
+   "source": {
+    "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece sold €3.7bn of services (transport, travel, IT, business and other) to the United States in 2025.",
+   "source": {
+    "name": "Eurostat bop_its6_det, services trade by partner",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Investors recorded in the United States put a net €3,025m of direct investment into Greece in 2021–2025 (5th of all countries); €1,517m in 2025.",
+   "source": {
+    "name": "Bank of Greece, direct investment in Greece by country (net flows, BPM6)",
+    "url": "https://www.bankofgreece.gr/en/statistics/external-sector/direct-investment"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "table": "goods-trade",
+ "rows": [
+  [
+   "year",
+   "Exports to United States",
+   "Imports from United States"
+  ],
+  [
+   2010,
+   0.975204,
+   1.40568
+  ],
+  [
+   2011,
+   1.343742,
+   0.870618
+  ],
+  [
+   2012,
+   1.008174,
+   0.614056
+  ],
+  [
+   2013,
+   0.89138,
+   0.508074
+  ],
+  [
+   2014,
+   0.805613,
+   0.698152
+  ],
+  [
+   2015,
+   1.197021,
+   0.583534
+  ],
+  [
+   2016,
+   1.087409,
+   0.634492
+  ],
+  [
+   2017,
+   1.123037,
+   0.728789
+  ],
+  [
+   2018,
+   1.370754,
+   0.689714
+  ],
+  [
+   2019,
+   1.30517,
+   1.223404
+  ],
+  [
+   2020,
+   1.137066,
+   0.977418
+  ],
+  [
+   2021,
+   1.607794,
+   1.432082
+  ],
+  [
+   2022,
+   2.228401,
+   3.455523
+  ],
+  [
+   2023,
+   2.117303,
+   1.506823
+  ],
+  [
+   2024,
+   2.412152,
+   2.161477
+  ],
+  [
+   2025,
+   2.401895,
+   2.344456
+  ]
+ ],
+ "charts": [
+  {
+   "id": "goods-trade",
+   "title": "Greece sold €2.40bn of goods to the United States in 2025 and bought €2.34bn",
+   "spec": {
+    "id": "goods-trade",
+    "kind": "line",
+    "title": "Greece sold €2.40bn of goods to the United States in 2025 and bought €2.34bn",
+    "sub": "Greek goods exports to and imports from the United States, € billion · 2010–2025",
+    "unit": "€bn",
+    "dec": 2,
+    "series": [
+     {
+      "name": "Exports to United States",
+      "role": "greece",
+      "data": [
+       [
+        2010,
+        0.975204
+       ],
+       [
+        2011,
+        1.343742
+       ],
+       [
+        2012,
+        1.008174
+       ],
+       [
+        2013,
+        0.89138
+       ],
+       [
+        2014,
+        0.805613
+       ],
+       [
+        2015,
+        1.197021
+       ],
+       [
+        2016,
+        1.087409
+       ],
+       [
+        2017,
+        1.123037
+       ],
+       [
+        2018,
+        1.370754
+       ],
+       [
+        2019,
+        1.30517
+       ],
+       [
+        2020,
+        1.137066
+       ],
+       [
+        2021,
+        1.607794
+       ],
+       [
+        2022,
+        2.228401
+       ],
+       [
+        2023,
+        2.117303
+       ],
+       [
+        2024,
+        2.412152
+       ],
+       [
+        2025,
+        2.401895
+       ]
+      ]
+     },
+     {
+      "name": "Imports from United States",
+      "role": "compare",
+      "data": [
+       [
+        2010,
+        1.40568
+       ],
+       [
+        2011,
+        0.870618
+       ],
+       [
+        2012,
+        0.614056
+       ],
+       [
+        2013,
+        0.508074
+       ],
+       [
+        2014,
+        0.698152
+       ],
+       [
+        2015,
+        0.583534
+       ],
+       [
+        2016,
+        0.634492
+       ],
+       [
+        2017,
+        0.728789
+       ],
+       [
+        2018,
+        0.689714
+       ],
+       [
+        2019,
+        1.223404
+       ],
+       [
+        2020,
+        0.977418
+       ],
+       [
+        2021,
+        1.432082
+       ],
+       [
+        2022,
+        3.455523
+       ],
+       [
+        2023,
+        1.506823
+       ],
+       [
+        2024,
+        2.161477
+       ],
+       [
+        2025,
+        2.344456
+       ]
+      ]
+     }
+    ],
+    "source": [
+     {
+      "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table",
+      "api": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&flow=1&flow=2&freq=A&indicators=VALUE_IN_EUROS&product=TOTAL&reporter=GR&sinceTimePeriod=2010"
+     }
+    ],
+    "note": null,
+    "section": "Trade"
+   }
+  },
+  {
+   "id": "goods-balance",
+   "title": "Greece's goods trade balance with the United States: €0.06bn in 2025",
+   "spec": {
+    "id": "goods-balance",
+    "kind": "bar",
+    "title": "Greece's goods trade balance with the United States: €0.06bn in 2025",
+    "sub": "Exports minus imports of goods, € billion · 2010–2025",
+    "unit": "€bn",
+    "dec": 2,
+    "data": [
+     [
+      2010,
+      -0.4305
+     ],
+     [
+      2011,
+      0.4731
+     ],
+     [
+      2012,
+      0.3941
+     ],
+     [
+      2013,
+      0.3833
+     ],
+     [
+      2014,
+      0.1075
+     ],
+     [
+      2015,
+      0.6135
+     ],
+     [
+      2016,
+      0.4529
+     ],
+     [
+      2017,
+      0.3942
+     ],
+     [
+      2018,
+      0.681
+     ],
+     [
+      2019,
+      0.0818
+     ],
+     [
+      2020,
+      0.1596
+     ],
+     [
+      2021,
+      0.1757
+     ],
+     [
+      2022,
+      -1.2271
+     ],
+     [
+      2023,
+      0.6105
+     ],
+     [
+      2024,
+      0.2507
+     ],
+     [
+      2025,
+      0.0574
+     ]
+    ],
+    "names": null,
+    "highlight": null,
+    "source": [
+     {
+      "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table",
+      "api": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&flow=1&flow=2&freq=A&indicators=VALUE_IN_EUROS&product=TOTAL&reporter=GR&sinceTimePeriod=2010"
+     }
+    ],
+    "note": null,
+    "section": "Trade"
+   }
+  },
+  {
+   "id": "export-markets",
+   "title": "The United States is Greece's 5th largest export market",
+   "spec": {
+    "id": "export-markets",
+    "kind": "hbar",
+    "title": "The United States is Greece's 5th largest export market",
+    "sub": "Greek goods exports by destination, € billion · 2025",
+    "unit": "€bn",
+    "dec": 2,
+    "rows": [
+     [
+      "Italy",
+      4.457695065
+     ],
+     [
+      "Germany",
+      3.792478202
+     ],
+     [
+      "Cyprus",
+      3.307854651
+     ],
+     [
+      "Bulgaria",
+      3.156460679
+     ],
+     [
+      "United States",
+      2.401895319
+     ],
+     [
+      "Romania",
+      2.083433127
+     ],
+     [
+      "United Kingdom",
+      1.966471574
+     ],
+     [
+      "Spain",
+      1.645709809
+     ],
+     [
+      "France",
+      1.548648253
+     ],
+     [
+      "Türkiye",
+      1.379919431
+     ],
+     [
+      "Netherlands",
+      1.371102995
+     ],
+     [
+      "North Macedonia",
+      1.301506523
+     ],
+     [
+      "Poland",
+      1.22629504
+     ],
+     [
+      "Lebanon",
+      1.168653362
+     ],
+     [
+      "Ukraine",
+      1.12257771
+     ]
+    ],
+    "highlight": [
+     "United States"
+    ],
+    "source": [
+     {
+      "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table",
+      "api": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&flow=1&flow=2&freq=A&indicators=VALUE_IN_EUROS&product=TOTAL&reporter=GR&sinceTimePeriod=2010"
+     }
+    ],
+    "note": null,
+    "section": "Trade",
+    "value_name": "value"
+   }
+  }
+ ]
+}

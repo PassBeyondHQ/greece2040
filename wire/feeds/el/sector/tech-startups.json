@@ -1,0 +1,37 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040: tech-startups",
+ "home_page_url": "https://greece2040.com/wire/",
+ "feed_url": "https://greece2040.com/wire/feeds/el/sector/tech-startups.json",
+ "language": "el",
+ "authors": [
+  {
+   "name": "Greece 2040",
+   "url": "https://greece2040.com"
+  }
+ ],
+ "items": [
+  {
+   "id": "g40-20261228-001",
+   "url": "https://greece2040.com/wire/g40-20261228-001/el/",
+   "title": "Τεχνολογία και startups στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων",
+   "content_text": "Ελεύθερη αναδημοσίευση με αναφορά της πηγής: γραφήματα και δεδομένα από επίσημες πηγές (Eurostat, καταγραφή επενδύσεων (pipeline) του Greece 2040), για όσους παρακολουθούν την τεχνολογία και τις startups στην Ελλάδα. Οι μεταβολές στον χρόνο προκύπτουν με απλή αριθμητική από τις ίδιες επίσημες σειρές. Οι ειδικοί ΤΠΕ στην Ελλάδα αυξήθηκαν από 1,6% το 2015 σε 2,5% το 2025 (% της συνολικής απασχόλησης). Η Ελλάδα δαπάνησε το 2025 το 1,63% του ΑΕΠ σε έρευνα και ανάπτυξη. Η καταγραφή επενδύσεων (pipeline) του Greece 2040 περιλαμβάνει 124 έργα και συναλλαγές τεχνολογίας και startups· τα 107 δηλώνουν αξία, συνολικά 11,9 δισ. ευρώ.",
+   "image": "https://greece2040.com/wire/g40-20261228-001/chart-pipeline-regions-el.png",
+   "date_published": "2026-12-28T00:00:00+00:00",
+   "date_modified": "2026-12-28T16:35:01+00:00",
+   "tags": [
+    "sector:tech-startups",
+    "topic:tech-startups",
+    "topic:skills",
+    "topic:research",
+    "topic:exports"
+   ],
+   "_greece2040": {
+    "revision": 1,
+    "status": "live",
+    "licence": "CC BY 4.0",
+    "attribution": "Πηγή: Greece 2040 (greece2040.com), «Τεχνολογία και startups στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων», https://greece2040.com/wire/g40-20261228-001/, στοιχεία: Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard; Eurostat isoc_sks_itspt; Eurostat rd_e_gerdtot via the Greece 2040 scorecard; Greece 2040 Open Investment Pipeline. Άδεια CC BY 4.0."
+   }
+  }
+ ]
+}

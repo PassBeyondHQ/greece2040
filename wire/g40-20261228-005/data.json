@@ -1,0 +1,407 @@
+{
+ "asset_id": "g40-20261228-005",
+ "headline": "Shipping in Greece: ten years of official numbers",
+ "licence": "CC BY 4.0",
+ "attribution": "Source: Greece 2040 (greece2040.com), \"Shipping in Greece: ten years of official numbers\", https://greece2040.com/wire/g40-20261228-005/, data: Eurostat bop_its6_det, international trade in services; Eurostat mar_go_aa; Greece 2040 Open Investment Pipeline. Licence: CC BY 4.0.",
+ "findings": [
+  {
+   "text": "Sea transport services exports rose from €11.8bn in 2015 to €15.6bn in 2025.",
+   "source": {
+    "name": "Eurostat bop_its6_det, international trade in services",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "The Greece 2040 investment pipeline lists 73 shipping projects and deals; 45 state a value, together €6.4bn.",
+   "source": {
+    "name": "Greece 2040 Open Investment Pipeline (official records, disclosed deals and news; values as stated)",
+    "url": "https://greece2040.com/pipeline/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece ranks 3rd of 27 EU countries for sea transport income as a share of GDP.",
+   "source": {
+    "name": "Eurostat bop_its6_det, international trade in services",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece ranks 5th of 27 EU countries for sea transport exports in euros.",
+   "source": {
+    "name": "Eurostat bop_its6_det, international trade in services",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greek ports handled 172.2m tonnes of goods in 2025.",
+   "source": {
+    "name": "Eurostat mar_go_aa",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/mar_go_aa/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "table": "sea-transport",
+ "rows": [
+  [
+   "label",
+   "value"
+  ],
+  [
+   2012,
+   11.7607
+  ],
+  [
+   2013,
+   10.6721
+  ],
+  [
+   2014,
+   11.4488
+  ],
+  [
+   2015,
+   11.8323
+  ],
+  [
+   2016,
+   10.5564
+  ],
+  [
+   2017,
+   12.394
+  ],
+  [
+   2018,
+   14.2417
+  ],
+  [
+   2019,
+   14.7333
+  ],
+  [
+   2020,
+   12.4782
+  ],
+  [
+   2021,
+   17.1534
+  ],
+  [
+   2022,
+   21.0039
+  ],
+  [
+   2023,
+   18.2395
+  ],
+  [
+   2024,
+   18.3498
+  ],
+  [
+   2025,
+   15.6088
+  ]
+ ],
+ "charts": [
+  {
+   "id": "sea-transport",
+   "title": "Greek shipping earned €15.6bn from abroad in 2025",
+   "spec": {
+    "id": "sea-transport",
+    "kind": "bar",
+    "title": "Greek shipping earned €15.6bn from abroad in 2025",
+    "sub": "Sea transport services exports (balance of payments), € billion · 2012–2025",
+    "unit": "€bn",
+    "dec": 1,
+    "data": [
+     [
+      2012,
+      11.7607
+     ],
+     [
+      2013,
+      10.6721
+     ],
+     [
+      2014,
+      11.4488
+     ],
+     [
+      2015,
+      11.8323
+     ],
+     [
+      2016,
+      10.5564
+     ],
+     [
+      2017,
+      12.394
+     ],
+     [
+      2018,
+      14.2417
+     ],
+     [
+      2019,
+      14.7333
+     ],
+     [
+      2020,
+      12.4782
+     ],
+     [
+      2021,
+      17.1534
+     ],
+     [
+      2022,
+      21.0039
+     ],
+     [
+      2023,
+      18.2395
+     ],
+     [
+      2024,
+      18.3498
+     ],
+     [
+      2025,
+      15.6088
+     ]
+    ],
+    "names": null,
+    "highlight": null,
+    "source": [
+     {
+      "name": "Eurostat bop_its6_det, international trade in services",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table",
+      "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_its6_det?format=JSON&lang=EN&bop_item=S&bop_item=SC&bop_item=SC1&bop_item=SD&bop_item=SF&bop_item=SG&bop_item=SI&bop_item=SJ&currency=MIO_EUR&partner=WRL_REST&stk_flow=CRE&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EL&sinceTimePeriod=2012"
+     }
+    ],
+    "note": null,
+    "section": "Shipping income"
+   }
+  },
+  {
+   "id": "pipeline-regions",
+   "title": "Where the stated shipping investment is going",
+   "spec": {
+    "id": "pipeline-regions",
+    "kind": "hbar",
+    "title": "Where the stated shipping investment is going",
+    "sub": "Sum of the values the sources state, € million, by region, all items in the pipeline",
+    "unit": "",
+    "dec": 0,
+    "rows": [
+     [
+      "Attica",
+      4651.6
+     ],
+     [
+      "Several regions",
+      624.4
+     ],
+     [
+      "Western Greece",
+      547.3
+     ],
+     [
+      "Not stated",
+      304.8
+     ],
+     [
+      "Central Macedonia",
+      181.7
+     ],
+     [
+      "Epirus",
+      85.4
+     ],
+     [
+      "Eastern Macedonia and Thrace",
+      24.0
+     ],
+     [
+      "Crete",
+      13.9
+     ],
+     [
+      "South Aegean",
+      5.9
+     ],
+     [
+      "Ionian Islands",
+      2.8
+     ],
+     [
+      "Nationwide",
+      1.2
+     ]
+    ],
+    "highlight": [],
+    "source": [
+     {
+      "name": "Greece 2040 Open Investment Pipeline (official records, disclosed deals and news; values as stated)",
+      "url": "https://greece2040.com/pipeline/"
+     }
+    ],
+    "note": "Items without a stated value count as items but add nothing.",
+    "section": "Investment",
+    "value_name": "€ million"
+   }
+  },
+  {
+   "id": "sea-transport-rank",
+   "title": "Greece ranks 3rd of 27 EU countries for sea transport income as a share of GDP",
+   "spec": {
+    "id": "sea-transport-rank",
+    "kind": "hbar",
+    "title": "Greece ranks 3rd of 27 EU countries for sea transport income as a share of GDP",
+    "sub": "Sea transport services exports, % of GDP · 2025",
+    "unit": "%",
+    "dec": 1,
+    "rows": [
+     [
+      "Cyprus",
+      12.287121451371688
+     ],
+     [
+      "Denmark",
+      11.145640204085687
+     ],
+     [
+      "Greece",
+      6.250380417546299
+     ],
+     [
+      "Estonia",
+      1.6902767296799028
+     ],
+     [
+      "Netherlands",
+      1.5291321645100415
+     ],
+     [
+      "Belgium",
+      1.2542665817381407
+     ],
+     [
+      "France",
+      0.8772487334656635
+     ],
+     [
+      "Slovenia",
+      0.8518955131816885
+     ],
+     [
+      "Germany",
+      0.6703519651368409
+     ],
+     [
+      "Sweden",
+      0.5950332750075042
+     ],
+     [
+      "Portugal",
+      0.5513093678513714
+     ],
+     [
+      "Finland",
+      0.5292601716634601
+     ],
+     [
+      "Lithuania",
+      0.3771031111946611
+     ],
+     [
+      "Latvia",
+      0.36198265690688114
+     ],
+     [
+      "Italy",
+      0.21433971927183304
+     ],
+     [
+      "Spain",
+      0.210353535951224
+     ],
+     [
+      "Croatia",
+      0.19420139727160862
+     ],
+     [
+      "Luxembourg",
+      0.16969136971589285
+     ],
+     [
+      "Bulgaria",
+      0.15195390760069843
+     ],
+     [
+      "Romania",
+      0.12548975754845842
+     ],
+     [
+      "Poland",
+      0.11135808022307998
+     ],
+     [
+      "Austria",
+      0.09938322577109322
+     ],
+     [
+      "Hungary",
+      0.05981972984990852
+     ],
+     [
+      "Czechia",
+      0.04169801937287676
+     ],
+     [
+      "Slovakia",
+      0.038634779518665424
+     ],
+     [
+      "Ireland",
+      0.0353561652271617
+     ],
+     [
+      "Malta",
+      0.0
+     ]
+    ],
+    "highlight": [
+     "Greece"
+    ],
+    "source": [
+     {
+      "name": "Eurostat bop_its6_det, international trade in services",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table",
+      "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_its6_det?format=JSON&lang=EN&bop_item=S&bop_item=SC&bop_item=SC1&bop_item=SD&bop_item=SF&bop_item=SG&bop_item=SI&bop_item=SJ&currency=MIO_EUR&partner=WRL_REST&stk_flow=CRE&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EL&sinceTimePeriod=2012"
+     },
+     {
+      "name": "Eurostat nama_10_gdp via the Greece 2040 scorecard",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+      "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=B1GQ&unit=CP_MEUR&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995"
+     }
+    ],
+    "note": null,
+    "section": "Shipping income",
+    "value_name": "value"
+   }
+  }
+ ]
+}

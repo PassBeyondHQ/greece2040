@@ -1,0 +1,138 @@
+{
+ "asset_id": "g40-20261228-002",
+ "revision": 1,
+ "status": "live",
+ "kind": "partner_asset",
+ "headline": "Where Attica stands among Greece's 13 regions, in official numbers",
+ "intro": "Free to republish with credit: charts and the data behind them, from official sources (Eurostat), for readers following Attica and its economy. The regional ranking and the changes over time are simple arithmetic on the same official series.",
+ "findings": [
+  {
+   "text": "Attica has the highest GDP per head (EU = 100) of Greece's 13 regions (2024): 96.",
+   "source": {
+    "name": "Eurostat nama_10r_2gdp",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "GDP per head in purchasing power standards in Attica rose from 95 in 2014 to 96 in 2024 (EU = 100).",
+   "source": {
+    "name": "Eurostat nama_10r_2gdp",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Attica's economy grew 1.8% in real terms in 2024; since 2019 it has grown 11.5% in total.",
+   "source": {
+    "name": "Eurostat nama_10r_2gvagr",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gvagr/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Employment rate in Attica was 73.1% in 2025 (Greece 71.0%, EU 76.1%).",
+   "source": {
+    "name": "Eurostat lfst_r_lfe2emprt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Unemployment in Attica was 8.1% in 2025 (Greece 8.9%, EU 6.0%).",
+   "source": {
+    "name": "Eurostat lfst_r_lfu3rt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfu3rt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "method": "Official statistics, latest periods published on 2026-12-28; each finding and chart links its source. Rankings and changes over time are computed from the same official series; no forecasts, no estimates. Made by Greece 2040, free and independent.",
+ "charts": [
+  {
+   "id": "rank-gdp-pps",
+   "title": "Attica has the highest GDP per head (EU = 100) of Greece's 13 regions (2024)",
+   "png": "chart-rank-gdp-pps-en.png"
+  },
+  {
+   "id": "gdp-pps",
+   "title": "GDP per head in Attica: 96% of the EU average in 2024",
+   "png": "chart-gdp-pps-en.png"
+  },
+  {
+   "id": "jobs-by-sector",
+   "title": "Where people in Attica work",
+   "png": "chart-jobs-by-sector-en.png"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Eurostat nama_10r_2gdp",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+  },
+  {
+   "name": "Eurostat nama_10r_2gdp",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+  },
+  {
+   "name": "Eurostat nama_10r_2gvagr",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gvagr/default/table"
+  },
+  {
+   "name": "Eurostat lfst_r_lfe2emprt",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table"
+  },
+  {
+   "name": "Eurostat lfst_r_lfu3rt",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfu3rt/default/table"
+  }
+ ],
+ "canonical": "https://greece2040.com/wire/g40-20261228-002/",
+ "pack_url": "https://greece2040.com/wire/g40-20261228-002/",
+ "published": "2026-12-28",
+ "updated": "2026-12-28T16:35:19+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Source: Greece 2040 (greece2040.com), \"Where Attica stands among Greece's 13 regions, in official numbers\", https://greece2040.com/wire/g40-20261228-002/, data: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp; Eurostat nama_10r_2gvagr. Licence: CC BY 4.0.",
+ "tags": {
+  "regions": [
+   "Attica"
+  ],
+  "sectors": [],
+  "countries": [],
+  "topics": [
+   "regions",
+   "economy",
+   "jobs",
+   "tourism"
+  ]
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20261228-002",
+   "rev": 1,
+   "ts": "2026-12-28T16:35:19+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "acb804d0851a2c0e"
+  }
+ ],
+ "lang": "en",
+ "source_item": "partner_test:chamber-region-attica",
+ "data_table": "rank-gdp-pps",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261228-002/\" title=\"Where Attica stands among Greece&#x27;s 13 regions, in official numbers (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Chart: <a href=\"https://greece2040.com/wire/g40-20261228-002/\">Greece 2040</a>, Where Attica stands among Greece&#x27;s 13 regions, in official numbers. Data: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261228-002/\"><img src=\"https://greece2040.com/wire/g40-20261228-002/chart-rank-gdp-pps-en.png\" alt=\"Where Attica stands among Greece&#x27;s 13 regions, in official numbers\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Chart: <a href=\"https://greece2040.com/wire/g40-20261228-002/\">Greece 2040</a>, Where Attica stands among Greece&#x27;s 13 regions, in official numbers. Data: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ },
+ "langs": [
+  "en",
+  "el"
+ ]
+}

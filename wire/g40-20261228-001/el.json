@@ -1,0 +1,134 @@
+{
+ "asset_id": "g40-20261228-001",
+ "revision": 1,
+ "status": "live",
+ "kind": "partner_asset",
+ "headline": "Τεχνολογία και startups στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων",
+ "intro": "Ελεύθερη αναδημοσίευση με αναφορά της πηγής: γραφήματα και δεδομένα από επίσημες πηγές (Eurostat, καταγραφή επενδύσεων (pipeline) του Greece 2040), για όσους παρακολουθούν την τεχνολογία και τις startups στην Ελλάδα. Οι μεταβολές στον χρόνο προκύπτουν με απλή αριθμητική από τις ίδιες επίσημες σειρές.",
+ "findings": [
+  {
+   "text": "Οι ειδικοί ΤΠΕ στην Ελλάδα αυξήθηκαν από 1,6% το 2015 σε 2,5% το 2025 (% της συνολικής απασχόλησης).",
+   "source": {
+    "name": "Eurostat isoc_sks_itspt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η Ελλάδα δαπάνησε το 2025 το 1,63% του ΑΕΠ σε έρευνα και ανάπτυξη.",
+   "source": {
+    "name": "Eurostat rd_e_gerdtot via the Greece 2040 scorecard",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η καταγραφή επενδύσεων (pipeline) του Greece 2040 περιλαμβάνει 124 έργα και συναλλαγές τεχνολογίας και startups· τα 107 δηλώνουν αξία, συνολικά 11,9 δισ. ευρώ.",
+   "source": {
+    "name": "Greece 2040 Open Investment Pipeline (official records, disclosed deals and news; values as stated)",
+    "url": "https://greece2040.com/pipeline/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η Ελλάδα κατατάσσεται 27η μεταξύ 27 χωρών της ΕΕ στους ειδικούς ΤΠΕ.",
+   "source": {
+    "name": "Eurostat isoc_sks_itspt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η Ελλάδα κατατάσσεται 24η μεταξύ 27 χωρών της ΕΕ στις βασικές ψηφιακές δεξιότητες.",
+   "source": {
+    "name": "Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sk_dskl_i21/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "method": "Επίσημα στατιστικά στοιχεία, με τις πιο πρόσφατες περιόδους που είχαν δημοσιευθεί έως τις 28 Δεκεμβρίου 2026· κάθε εύρημα και γράφημα παραπέμπει στην πηγή του. Οι κατατάξεις και οι μεταβολές στον χρόνο υπολογίζονται από τις ίδιες επίσημες σειρές· δεν υπάρχουν προβλέψεις ούτε εκτιμήσεις. Δημιουργία: Greece 2040, δωρεάν και ανεξάρτητο.",
+ "charts": [
+  {
+   "id": "pipeline-regions",
+   "title": "Πού κατευθύνονται οι επενδύσεις τεχνολογίας και startups με δηλωμένη αξία",
+   "png": "chart-pipeline-regions-el.png"
+  },
+  {
+   "id": "ict-specialists",
+   "title": "Ειδικοί ΤΠΕ: 2,5% των θέσεων εργασίας στην Ελλάδα το 2025 (ΕΕ 5,0%)",
+   "png": "chart-ict-specialists-el.png"
+  },
+  {
+   "id": "ict-rank",
+   "title": "Η Ελλάδα κατατάσσεται 27η μεταξύ 27 χωρών της ΕΕ στους ειδικούς ΤΠΕ",
+   "png": "chart-ict-rank-el.png"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Eurostat isoc_sks_itspt",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+  },
+  {
+   "name": "Eurostat rd_e_gerdtot μέσω του scorecard του Greece 2040",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table"
+  },
+  {
+   "name": "Greece 2040 Open Investment Pipeline (επίσημα αρχεία, γνωστοποιημένες συναλλαγές και ειδήσεις· αξίες όπως δηλώνονται)",
+   "url": "https://greece2040.com/pipeline/"
+  },
+  {
+   "name": "Eurostat isoc_sks_itspt",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+  },
+  {
+   "name": "Eurostat isoc_sk_dskl_i21 μέσω του scorecard του Greece 2040",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sk_dskl_i21/default/table"
+  }
+ ],
+ "canonical": "https://greece2040.com/wire/g40-20261228-001/",
+ "pack_url": "https://greece2040.com/wire/g40-20261228-001/",
+ "published": "2026-12-28",
+ "updated": "2026-12-28T16:35:01+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Πηγή: Greece 2040 (greece2040.com), «Τεχνολογία και startups στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων», https://greece2040.com/wire/g40-20261228-001/, στοιχεία: Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard; Eurostat isoc_sks_itspt; Eurostat rd_e_gerdtot via the Greece 2040 scorecard; Greece 2040 Open Investment Pipeline. Άδεια CC BY 4.0.",
+ "tags": {
+  "regions": [],
+  "sectors": [
+   "tech-startups"
+  ],
+  "countries": [],
+  "topics": [
+   "tech-startups",
+   "skills",
+   "research",
+   "exports"
+  ]
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20261228-001",
+   "rev": 1,
+   "ts": "2026-12-28T16:35:01+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "26b2a3934ec06ec2"
+  }
+ ],
+ "lang": "el",
+ "source_item": "partner_test:analyst-sector-tech-startups",
+ "data_table": "pipeline-regions",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261228-001/el/\" title=\"Τεχνολογία και startups στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261228-001/\">Greece 2040</a>, Τεχνολογία και startups στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων. Στοιχεία: Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard; Eurostat isoc_sks_itspt; Eurostat rd_e_gerdtot via the Greece 2040 scorecard. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261228-001/\"><img src=\"https://greece2040.com/wire/g40-20261228-001/chart-pipeline-regions-el.png\" alt=\"Τεχνολογία και startups στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261228-001/\">Greece 2040</a>, Τεχνολογία και startups στην Ελλάδα: δέκα χρόνια επίσημων στοιχείων. Στοιχεία: Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard; Eurostat isoc_sks_itspt; Eurostat rd_e_gerdtot via the Greece 2040 scorecard. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ }
+}

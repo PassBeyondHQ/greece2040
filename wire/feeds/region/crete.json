@@ -1,0 +1,37 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040 data wire: Crete",
+ "home_page_url": "https://greece2040.com/wire/",
+ "feed_url": "https://greece2040.com/wire/feeds/region/crete.json",
+ "language": "en",
+ "authors": [
+  {
+   "name": "Greece 2040",
+   "url": "https://greece2040.com"
+  }
+ ],
+ "items": [
+  {
+   "id": "g40-20261228-004",
+   "url": "https://greece2040.com/wire/g40-20261228-004/",
+   "title": "Where Crete stands among Greece's 13 regions, in official numbers",
+   "content_text": "Free to republish with credit: charts and the data behind them, from official sources (Eurostat), for readers following Crete and its economy. The regional ranking and the changes over time are simple arithmetic on the same official series. Crete has the highest employment rate of Greece's 13 regions (2025): 75.4%. Employment rate in Crete rose from 56.1% in 2015 to 75.4% in 2025 (% of people aged 20–64). GDP per head in Crete was 60% of the EU average in 2024, in purchasing power standards (Greece: 69%).",
+   "image": "https://greece2040.com/wire/g40-20261228-004/chart-rank-employment-en.png",
+   "date_published": "2026-12-28T00:00:00+00:00",
+   "date_modified": "2026-12-28T16:35:50+00:00",
+   "tags": [
+    "region:crete",
+    "topic:regions",
+    "topic:economy",
+    "topic:jobs",
+    "topic:tourism"
+   ],
+   "_greece2040": {
+    "revision": 1,
+    "status": "live",
+    "licence": "CC BY 4.0",
+    "attribution": "Source: Greece 2040 (greece2040.com), \"Where Crete stands among Greece's 13 regions, in official numbers\", https://greece2040.com/wire/g40-20261228-004/, data: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp; Eurostat nama_10r_2gvagr. Licence: CC BY 4.0."
+   }
+  }
+ ]
+}

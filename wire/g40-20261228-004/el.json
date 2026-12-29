@@ -1,0 +1,134 @@
+{
+ "asset_id": "g40-20261228-004",
+ "revision": 1,
+ "status": "live",
+ "kind": "partner_asset",
+ "headline": "Πού βρίσκεται η Κρήτη ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία",
+ "intro": "Ελεύθερη αναδημοσίευση με αναφορά της πηγής: γραφήματα και τα δεδομένα πίσω από αυτά, από επίσημες πηγές (Eurostat), για όσους παρακολουθούν την Κρήτη και την οικονομία της. Η κατάταξη των περιφερειών και οι μεταβολές στον χρόνο προκύπτουν με απλές πράξεις στις ίδιες επίσημες χρονοσειρές.",
+ "findings": [
+  {
+   "text": "Η Κρήτη έχει το υψηλότερο ποσοστό απασχόλησης ανάμεσα στις 13 περιφέρειες της Ελλάδας (2025): 75,4%.",
+   "source": {
+    "name": "Eurostat lfst_r_lfe2emprt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Το ποσοστό απασχόλησης στην Κρήτη αυξήθηκε από 56,1% το 2015 σε 75,4% το 2025 (% των ατόμων ηλικίας 20–64 ετών).",
+   "source": {
+    "name": "Eurostat lfst_r_lfe2emprt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Το κατά κεφαλήν ΑΕΠ της Κρήτης ήταν το 2024 στο 60% του μέσου όρου της ΕΕ, σε μονάδες αγοραστικής δύναμης (ΜΑΔ) (Ελλάδα: 69%).",
+   "source": {
+    "name": "Eurostat nama_10r_2gdp",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η οικονομία της Κρήτης αναπτύχθηκε κατά 2,2% σε πραγματικούς όρους το 2024· από το 2019 έχει αναπτυχθεί συνολικά κατά 8,0%.",
+   "source": {
+    "name": "Eurostat nama_10r_2gvagr",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gvagr/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η ανεργία στην Κρήτη ήταν 5,1% το 2025 (Ελλάδα 8,9%, ΕΕ 6,0%).",
+   "source": {
+    "name": "Eurostat lfst_r_lfu3rt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfu3rt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "method": "Επίσημα στατιστικά στοιχεία, με τις πιο πρόσφατες περιόδους που είχαν δημοσιευθεί στις 28 Δεκεμβρίου 2026· κάθε εύρημα και κάθε γράφημα παραπέμπει στην πηγή του. Οι κατατάξεις και οι μεταβολές στον χρόνο υπολογίζονται από τις ίδιες επίσημες χρονοσειρές· χωρίς προβλέψεις, χωρίς εκτιμήσεις. Δημιουργήθηκε από το Greece 2040, δωρεάν και ανεξάρτητο.",
+ "charts": [
+  {
+   "id": "rank-employment",
+   "title": "Η Κρήτη έχει το υψηλότερο ποσοστό απασχόλησης ανάμεσα στις 13 περιφέρειες της Ελλάδας (2025)",
+   "png": "chart-rank-employment-el.png"
+  },
+  {
+   "id": "employment",
+   "title": "Ποσοστό απασχόλησης στην Κρήτη: 75,4% το 2025, από 56,1% το 2015",
+   "png": "chart-employment-el.png"
+  },
+  {
+   "id": "rank-gdp",
+   "title": "Η Κρήτη κατατάσσεται 4η among 13 περιφέρειες στο κατά κεφαλήν ΑΕΠ",
+   "png": "chart-rank-gdp-el.png"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Eurostat lfst_r_lfe2emprt",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table"
+  },
+  {
+   "name": "Eurostat lfst_r_lfe2emprt",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table"
+  },
+  {
+   "name": "Eurostat nama_10r_2gdp",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+  },
+  {
+   "name": "Eurostat nama_10r_2gvagr",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gvagr/default/table"
+  },
+  {
+   "name": "Eurostat lfst_r_lfu3rt",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfu3rt/default/table"
+  }
+ ],
+ "canonical": "https://greece2040.com/wire/g40-20261228-004/",
+ "pack_url": "https://greece2040.com/wire/g40-20261228-004/",
+ "published": "2026-12-28",
+ "updated": "2026-12-28T16:35:50+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Πηγή: Greece 2040 (greece2040.com), «Πού βρίσκεται η Κρήτη ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία», https://greece2040.com/wire/g40-20261228-004/, στοιχεία: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp; Eurostat nama_10r_2gvagr. Άδεια CC BY 4.0.",
+ "tags": {
+  "regions": [
+   "Crete"
+  ],
+  "sectors": [],
+  "countries": [],
+  "topics": [
+   "regions",
+   "economy",
+   "jobs",
+   "tourism"
+  ]
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20261228-004",
+   "rev": 1,
+   "ts": "2026-12-28T16:35:50+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "d37fd16a734169c2"
+  }
+ ],
+ "lang": "el",
+ "source_item": "partner_test:regional_outlet-region-crete",
+ "data_table": "rank-employment",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261228-004/el/\" title=\"Πού βρίσκεται η Κρήτη ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261228-004/\">Greece 2040</a>, Πού βρίσκεται η Κρήτη ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία. Στοιχεία: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261228-004/\"><img src=\"https://greece2040.com/wire/g40-20261228-004/chart-rank-employment-el.png\" alt=\"Πού βρίσκεται η Κρήτη ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261228-004/\">Greece 2040</a>, Πού βρίσκεται η Κρήτη ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία. Στοιχεία: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ }
+}

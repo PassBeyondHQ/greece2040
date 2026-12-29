@@ -1,0 +1,440 @@
+{
+ "asset_id": "g40-20261228-001",
+ "headline": "Tech and startups in Greece: ten years of official numbers",
+ "licence": "CC BY 4.0",
+ "attribution": "Source: Greece 2040 (greece2040.com), \"Tech and startups in Greece: ten years of official numbers\", https://greece2040.com/wire/g40-20261228-001/, data: Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard; Eurostat isoc_sks_itspt; Eurostat rd_e_gerdtot via the Greece 2040 scorecard; Greece 2040 Open Investment Pipeline. Licence: CC BY 4.0.",
+ "findings": [
+  {
+   "text": "ICT specialists in Greece rose from 1.6% in 2015 to 2.5% in 2025 (% of total employment).",
+   "source": {
+    "name": "Eurostat isoc_sks_itspt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece spent 1.63% of GDP on research and development in 2025.",
+   "source": {
+    "name": "Eurostat rd_e_gerdtot via the Greece 2040 scorecard",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "The Greece 2040 investment pipeline lists 124 tech and startups projects and deals; 107 state a value, together €11.9bn.",
+   "source": {
+    "name": "Greece 2040 Open Investment Pipeline (official records, disclosed deals and news; values as stated)",
+    "url": "https://greece2040.com/pipeline/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece ranks 27th of 27 EU countries for ICT specialists.",
+   "source": {
+    "name": "Eurostat isoc_sks_itspt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece ranks 24th of 27 EU countries for basic digital skills.",
+   "source": {
+    "name": "Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sk_dskl_i21/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "table": "pipeline-regions",
+ "rows": [
+  [
+   "name",
+   "€ million"
+  ],
+  [
+   "Western Macedonia",
+   4526.7
+  ],
+  [
+   "Attica",
+   2793.0
+  ],
+  [
+   "Not stated",
+   2305.3
+  ],
+  [
+   "Nationwide",
+   1179.2
+  ],
+  [
+   "Several regions",
+   856.4
+  ],
+  [
+   "Epirus",
+   103.8
+  ],
+  [
+   "Central Macedonia",
+   98.9
+  ],
+  [
+   "Crete",
+   26.4
+  ],
+  [
+   "Thessaly",
+   4.7
+  ]
+ ],
+ "charts": [
+  {
+   "id": "pipeline-regions",
+   "title": "Where the stated tech and startups investment is going",
+   "spec": {
+    "id": "pipeline-regions",
+    "kind": "hbar",
+    "title": "Where the stated tech and startups investment is going",
+    "sub": "Sum of the values the sources state, € million, by region, all items in the pipeline",
+    "unit": "",
+    "dec": 0,
+    "rows": [
+     [
+      "Western Macedonia",
+      4526.7
+     ],
+     [
+      "Attica",
+      2793.0
+     ],
+     [
+      "Not stated",
+      2305.3
+     ],
+     [
+      "Nationwide",
+      1179.2
+     ],
+     [
+      "Several regions",
+      856.4
+     ],
+     [
+      "Epirus",
+      103.8
+     ],
+     [
+      "Central Macedonia",
+      98.9
+     ],
+     [
+      "Crete",
+      26.4
+     ],
+     [
+      "Thessaly",
+      4.7
+     ]
+    ],
+    "highlight": [],
+    "source": [
+     {
+      "name": "Greece 2040 Open Investment Pipeline (official records, disclosed deals and news; values as stated)",
+      "url": "https://greece2040.com/pipeline/"
+     }
+    ],
+    "note": "Items without a stated value count as items but add nothing.",
+    "section": "Investment",
+    "value_name": "€ million"
+   }
+  },
+  {
+   "id": "ict-specialists",
+   "title": "ICT specialists: 2.5% of jobs in Greece in 2025 (EU 5.0%)",
+   "spec": {
+    "id": "ict-specialists",
+    "kind": "line",
+    "title": "ICT specialists: 2.5% of jobs in Greece in 2025 (EU 5.0%)",
+    "sub": "ICT specialists, % of total employment · 2012–2025",
+    "unit": "%",
+    "dec": 1,
+    "series": [
+     {
+      "name": "Greece",
+      "role": "greece",
+      "data": [
+       [
+        2012,
+        1.9
+       ],
+       [
+        2013,
+        2.0
+       ],
+       [
+        2014,
+        1.7
+       ],
+       [
+        2015,
+        1.6
+       ],
+       [
+        2016,
+        1.8
+       ],
+       [
+        2017,
+        2.0
+       ],
+       [
+        2018,
+        2.2
+       ],
+       [
+        2019,
+        2.0
+       ],
+       [
+        2020,
+        2.0
+       ],
+       [
+        2021,
+        2.4
+       ],
+       [
+        2022,
+        2.5
+       ],
+       [
+        2023,
+        2.4
+       ],
+       [
+        2024,
+        2.5
+       ],
+       [
+        2025,
+        2.5
+       ]
+      ]
+     },
+     {
+      "name": "EU",
+      "role": "compare",
+      "data": [
+       [
+        2012,
+        3.2
+       ],
+       [
+        2013,
+        3.3
+       ],
+       [
+        2014,
+        3.4
+       ],
+       [
+        2015,
+        3.5
+       ],
+       [
+        2016,
+        3.6
+       ],
+       [
+        2017,
+        3.7
+       ],
+       [
+        2018,
+        3.8
+       ],
+       [
+        2019,
+        4.0
+       ],
+       [
+        2020,
+        4.3
+       ],
+       [
+        2021,
+        4.5
+       ],
+       [
+        2022,
+        4.6
+       ],
+       [
+        2023,
+        4.8
+       ],
+       [
+        2024,
+        4.9
+       ],
+       [
+        2025,
+        5.0
+       ]
+      ]
+     }
+    ],
+    "source": [
+     {
+      "name": "Eurostat isoc_sks_itspt",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table",
+      "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_sks_itspt?format=JSON&lang=EN&unit=PC_EMP&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EL&geo=EU27_2020&sinceTimePeriod=2012"
+     }
+    ],
+    "note": null,
+    "section": "Skills"
+   }
+  },
+  {
+   "id": "ict-rank",
+   "title": "Greece ranks 27th of 27 EU countries for ICT specialists",
+   "spec": {
+    "id": "ict-rank",
+    "kind": "hbar",
+    "title": "Greece ranks 27th of 27 EU countries for ICT specialists",
+    "sub": "ICT specialists, % of total employment · 2025",
+    "unit": "%",
+    "dec": 1,
+    "rows": [
+     [
+      "Sweden",
+      8.9
+     ],
+     [
+      "Luxembourg",
+      8.7
+     ],
+     [
+      "Finland",
+      7.8
+     ],
+     [
+      "Netherlands",
+      7.2
+     ],
+     [
+      "Estonia",
+      6.8
+     ],
+     [
+      "Ireland",
+      6.2
+     ],
+     [
+      "Belgium",
+      5.9
+     ],
+     [
+      "Denmark",
+      5.7
+     ],
+     [
+      "Lithuania",
+      5.7
+     ],
+     [
+      "Germany",
+      5.5
+     ],
+     [
+      "Austria",
+      5.4
+     ],
+     [
+      "Portugal",
+      5.4
+     ],
+     [
+      "France",
+      4.9
+     ],
+     [
+      "Croatia",
+      4.9
+     ],
+     [
+      "Cyprus",
+      4.9
+     ],
+     [
+      "Bulgaria",
+      4.8
+     ],
+     [
+      "Spain",
+      4.8
+     ],
+     [
+      "Malta",
+      4.8
+     ],
+     [
+      "Czechia",
+      4.7
+     ],
+     [
+      "Hungary",
+      4.6
+     ],
+     [
+      "Latvia",
+      4.5
+     ],
+     [
+      "Poland",
+      4.5
+     ],
+     [
+      "Slovenia",
+      4.5
+     ],
+     [
+      "Slovakia",
+      4.4
+     ],
+     [
+      "Italy",
+      3.8
+     ],
+     [
+      "Romania",
+      2.7
+     ],
+     [
+      "Greece",
+      2.5
+     ]
+    ],
+    "highlight": [
+     "Greece"
+    ],
+    "source": [
+     {
+      "name": "Eurostat isoc_sks_itspt",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table",
+      "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_sks_itspt?format=JSON&lang=EN&unit=PC_EMP&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EL&geo=EU27_2020&sinceTimePeriod=2012"
+     }
+    ],
+    "note": null,
+    "section": "Skills",
+    "value_name": "value"
+   }
+  }
+ ]
+}

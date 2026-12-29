@@ -1,0 +1,37 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040: US",
+ "home_page_url": "https://greece2040.com/wire/",
+ "feed_url": "https://greece2040.com/wire/feeds/el/country/us.json",
+ "language": "el",
+ "authors": [
+  {
+   "name": "Greece 2040",
+   "url": "https://greece2040.com"
+  }
+ ],
+ "items": [
+  {
+   "id": "g40-20261228-003",
+   "url": "https://greece2040.com/wire/g40-20261228-003/el/",
+   "title": "Ελλάδα και Ηνωμένες Πολιτείες: δέκα χρόνια εμπορίου και επενδύσεων, σε επίσημα στοιχεία",
+   "content_text": "Ελεύθερη αναδημοσίευση με αναφορά της πηγής: τα γραφήματα και τα δεδομένα πίσω από αυτά, από επίσημες πηγές (Eurostat), για όσους παρακολουθούν τις σχέσεις Ελλάδας και Ηνωμένων Πολιτειών. Οι μεταβολές στον χρόνο προκύπτουν από απλές αριθμητικές πράξεις στις ίδιες επίσημες σειρές. Οι εξαγωγές προς τις Ηνωμένες Πολιτείες αυξήθηκαν από 1,2 δισ. ευρώ το 2015 σε 2,4 δισ. ευρώ το 2025. Η διαφορά εξαγωγών μείον εισαγωγών αγαθών μειώθηκε από 0,6 δισ. ευρώ το 2015 σε 0,1 δισ. ευρώ το 2025. Η Ελλάδα εισήγαγε αγαθά αξίας 2,3 δισ. ευρώ από τις Ηνωμένες Πολιτείες το 2025, οι οποίες ήταν ο 11ος μεγαλύτερος προμηθευτής της.",
+   "image": "https://greece2040.com/wire/g40-20261228-003/chart-goods-trade-el.png",
+   "date_published": "2026-12-28T00:00:00+00:00",
+   "date_modified": "2026-12-28T16:35:35+00:00",
+   "tags": [
+    "country:us",
+    "topic:trade",
+    "topic:investment",
+    "topic:tourism",
+    "topic:economy"
+   ],
+   "_greece2040": {
+    "revision": 1,
+    "status": "live",
+    "licence": "CC BY 4.0",
+    "attribution": "Πηγή: Greece 2040 (greece2040.com), «Ελλάδα και Ηνωμένες Πολιτείες: δέκα χρόνια εμπορίου και επενδύσεων, σε επίσημα στοιχεία», https://greece2040.com/wire/g40-20261228-003/, στοιχεία: Bank of Greece, direct investment in Greece by country; Eurostat Comext, EU trade by HS; Eurostat bop_its6_det, services trade by partner. Άδεια CC BY 4.0."
+   }
+  }
+ ]
+}

@@ -1,7 +1,192 @@
 {
- "generated": "2026-12-28T11:05:27+00:00",
+ "generated": "2026-12-29T04:05:27+00:00",
  "licence": "CC BY 4.0",
  "packs": [
+  {
+   "id": "g40-20261228-005",
+   "headline": "Shipping in Greece: ten years of official numbers",
+   "published": "2026-12-28",
+   "revision": 1,
+   "status": "live",
+   "langs": [
+    "el",
+    "en"
+   ],
+   "tags": {
+    "regions": [],
+    "sectors": [
+     "shipping"
+    ],
+    "countries": [],
+    "topics": [
+     "shipping",
+     "shipping income",
+     "ports",
+     "jobs"
+    ]
+   },
+   "url": "https://greece2040.com/wire/g40-20261228-005/",
+   "canonical": null,
+   "chart": "https://greece2040.com/wire/g40-20261228-005/chart-sea-transport-en.png",
+   "findings": [
+    "Sea transport services exports rose from €11.8bn in 2015 to €15.6bn in 2025.",
+    "The Greece 2040 investment pipeline lists 73 shipping projects and deals; 45 state a value, together €6.4bn.",
+    "Greece ranks 3rd of 27 EU countries for sea transport income as a share of GDP."
+   ],
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table",
+    "https://greece2040.com/pipeline/",
+    "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   ]
+  },
+  {
+   "id": "g40-20261228-004",
+   "headline": "Where Crete stands among Greece's 13 regions, in official numbers",
+   "published": "2026-12-28",
+   "revision": 1,
+   "status": "live",
+   "langs": [
+    "el",
+    "en"
+   ],
+   "tags": {
+    "regions": [
+     "Crete"
+    ],
+    "sectors": [],
+    "countries": [],
+    "topics": [
+     "regions",
+     "economy",
+     "jobs",
+     "tourism"
+    ]
+   },
+   "url": "https://greece2040.com/wire/g40-20261228-004/",
+   "canonical": null,
+   "chart": "https://greece2040.com/wire/g40-20261228-004/chart-rank-employment-en.png",
+   "findings": [
+    "Crete has the highest employment rate of Greece's 13 regions (2025): 75.4%.",
+    "Employment rate in Crete rose from 56.1% in 2015 to 75.4% in 2025 (% of people aged 20–64).",
+    "GDP per head in Crete was 60% of the EU average in 2024, in purchasing power standards (Greece: 69%)."
+   ],
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+   ]
+  },
+  {
+   "id": "g40-20261228-003",
+   "headline": "Greece and the United States: ten years of trade and investment, in official numbers",
+   "published": "2026-12-28",
+   "revision": 1,
+   "status": "live",
+   "langs": [
+    "el",
+    "en"
+   ],
+   "tags": {
+    "regions": [],
+    "sectors": [],
+    "countries": [
+     "US"
+    ],
+    "topics": [
+     "trade",
+     "investment",
+     "tourism",
+     "economy"
+    ]
+   },
+   "url": "https://greece2040.com/wire/g40-20261228-003/",
+   "canonical": null,
+   "chart": "https://greece2040.com/wire/g40-20261228-003/chart-goods-trade-en.png",
+   "findings": [
+    "Exports to United States rose from €1.2bn in 2015 to €2.4bn in 2025.",
+    "Exports minus imports of goods fell from €0.6bn in 2015 to €0.1bn in 2025.",
+    "Greece imported €2.3bn of goods from the United States in 2025, its 11th largest supplier."
+   ],
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+   ]
+  },
+  {
+   "id": "g40-20261228-002",
+   "headline": "Where Attica stands among Greece's 13 regions, in official numbers",
+   "published": "2026-12-28",
+   "revision": 1,
+   "status": "live",
+   "langs": [
+    "el",
+    "en"
+   ],
+   "tags": {
+    "regions": [
+     "Attica"
+    ],
+    "sectors": [],
+    "countries": [],
+    "topics": [
+     "regions",
+     "economy",
+     "jobs",
+     "tourism"
+    ]
+   },
+   "url": "https://greece2040.com/wire/g40-20261228-002/",
+   "canonical": null,
+   "chart": "https://greece2040.com/wire/g40-20261228-002/chart-rank-gdp-pps-en.png",
+   "findings": [
+    "Attica has the highest GDP per head (EU = 100) of Greece's 13 regions (2024): 96.",
+    "GDP per head in purchasing power standards in Attica rose from 95 in 2014 to 96 in 2024 (EU = 100).",
+    "Attica's economy grew 1.8% in real terms in 2024; since 2019 it has grown 11.5% in total."
+   ],
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gvagr/default/table"
+   ]
+  },
+  {
+   "id": "g40-20261228-001",
+   "headline": "Tech and startups in Greece: ten years of official numbers",
+   "published": "2026-12-28",
+   "revision": 1,
+   "status": "live",
+   "langs": [
+    "el",
+    "en"
+   ],
+   "tags": {
+    "regions": [],
+    "sectors": [
+     "tech-startups"
+    ],
+    "countries": [],
+    "topics": [
+     "tech-startups",
+     "skills",
+     "research",
+     "exports"
+    ]
+   },
+   "url": "https://greece2040.com/wire/g40-20261228-001/",
+   "canonical": null,
+   "chart": "https://greece2040.com/wire/g40-20261228-001/chart-pipeline-regions-en.png",
+   "findings": [
+    "ICT specialists in Greece rose from 1.6% in 2015 to 2.5% in 2025 (% of total employment).",
+    "Greece spent 1.63% of GDP on research and development in 2025.",
+    "The Greece 2040 investment pipeline lists 124 tech and startups projects and deals; 107 state a value, together €11.9bn."
+   ],
+   "source_urls": [
+    "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table",
+    "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table",
+    "https://greece2040.com/pipeline/"
+   ]
+  },
   {
    "id": "g40-20261226-002",
    "headline": "Who Bought Greece: Week to 26 December 2026",

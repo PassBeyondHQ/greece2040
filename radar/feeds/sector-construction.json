@@ -327,52 +327,6 @@
      "regular_budget"
     ]
    }
-  },
-  {
-   "id": "kimdis:26SYMV020433018",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020433018",
-   "title": "€3.9m contract: ΔΙΑΜΟΡΦΩΣΗ ΑΝΑΤΟΛΙΚΩΝ ΤΕΙΧΩΝ ΠΑΛΙΑΣ ΠΟΛΗΣ ΧΑΝΙΩΝ ΓΙΑ ΤΗΝ ΛΕΙΤΟΥΡΓΙΑ ΚΑΙ ΟΡΓΑΝΩΣΗ ΤΟΥΣ ΩΣ ΚΟΙΝΟΧΡΗΣΤΟΥ ΧΩΡΟΥ ΚΑΙ ΧΩΡΟΥ ΚΑΤΑΦΥΓΗΣ ΜΕΤΑ ΑΠΟ ΣΕΙ",
-   "content_text": "Municipality of Chania (Crete), 2026-12-14. Value €3.9m excluding VAT. Contractor: ΕΝΩΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΦΟΡΕΩΝ ΤΟΞΟ ΑΝΩΝΥΜΗ ΕΜΠΟΡΙΚΗ ΤΕΧΝΙΚΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020433018 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "construction",
-    "Crete"
-   ],
-   "_radar": {
-    "value_eur": 3936723.71,
-    "kind": "contract",
-    "buyer": "ΔΗΜΟΣ ΧΑΝΙΩΝ",
-    "region": "EL43",
-    "municipality": "Χανίων",
-    "sector": "construction",
-    "funding": [
-     "espa"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020436485",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020436485",
-   "title": "€1.9m contract: ΚΑΤΑΣΚΕΥΗ ΚΛΕΙΣΤΟΥ ΜΕΤΑΛΛΙΚΟΥ ΓΥΜΝΑΣΤΗΡΙΟΥ",
-   "content_text": "Municipality of Dion-Olympos (Central Macedonia), 2026-12-14. Value €1.9m excluding VAT. Contractor: ΤΖΑΦΕΡΗΣ ΚΑΤΑΣΚΕΥΑΣΤΙΚΗ ΟΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020436485 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "construction",
-    "Central Macedonia"
-   ],
-   "_radar": {
-    "value_eur": 1852430.7,
-    "kind": "contract",
-    "buyer": "ΔΗΜΟΣ ΔΙΟΥ - ΟΛΥΜΠΟΥ",
-    "region": "EL52",
-    "municipality": "Δίου – Ολύμπου",
-    "sector": "construction",
-    "funding": [
-     "regular_budget"
-    ]
-   }
   }
  ]
 }

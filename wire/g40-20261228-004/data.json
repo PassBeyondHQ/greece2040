@@ -1,0 +1,565 @@
+{
+ "asset_id": "g40-20261228-004",
+ "headline": "Where Crete stands among Greece's 13 regions, in official numbers",
+ "licence": "CC BY 4.0",
+ "attribution": "Source: Greece 2040 (greece2040.com), \"Where Crete stands among Greece's 13 regions, in official numbers\", https://greece2040.com/wire/g40-20261228-004/, data: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp; Eurostat nama_10r_2gvagr. Licence: CC BY 4.0.",
+ "findings": [
+  {
+   "text": "Crete has the highest employment rate of Greece's 13 regions (2025): 75.4%.",
+   "source": {
+    "name": "Eurostat lfst_r_lfe2emprt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Employment rate in Crete rose from 56.1% in 2015 to 75.4% in 2025 (% of people aged 20–64).",
+   "source": {
+    "name": "Eurostat lfst_r_lfe2emprt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "GDP per head in Crete was 60% of the EU average in 2024, in purchasing power standards (Greece: 69%).",
+   "source": {
+    "name": "Eurostat nama_10r_2gdp",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Crete's economy grew 2.2% in real terms in 2024; since 2019 it has grown 8.0% in total.",
+   "source": {
+    "name": "Eurostat nama_10r_2gvagr",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gvagr/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Unemployment in Crete was 5.1% in 2025 (Greece 8.9%, EU 6.0%).",
+   "source": {
+    "name": "Eurostat lfst_r_lfu3rt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfu3rt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "table": "rank-employment",
+ "rows": [
+  [
+   "name",
+   "value"
+  ],
+  [
+   "Crete",
+   75.4
+  ],
+  [
+   "Peloponnese",
+   74.1
+  ],
+  [
+   "Attica",
+   73.1
+  ],
+  [
+   "Central Greece",
+   73.0
+  ],
+  [
+   "North Aegean",
+   70.0
+  ],
+  [
+   "South Aegean",
+   69.4
+  ],
+  [
+   "Thessaly",
+   69.4
+  ],
+  [
+   "Central Macedonia",
+   69.1
+  ],
+  [
+   "Epirus",
+   69.0
+  ],
+  [
+   "Ionian Islands",
+   68.7
+  ],
+  [
+   "Eastern Macedonia and Thrace",
+   67.6
+  ],
+  [
+   "Western Greece",
+   66.6
+  ],
+  [
+   "Western Macedonia",
+   61.6
+  ]
+ ],
+ "charts": [
+  {
+   "id": "rank-employment",
+   "title": "Crete has the highest employment rate of Greece's 13 regions (2025)",
+   "spec": {
+    "id": "rank-employment",
+    "kind": "hbar",
+    "title": "Crete has the highest employment rate of Greece's 13 regions (2025)",
+    "sub": "Employment rate, Greece's 13 regions · 2025",
+    "unit": "%",
+    "dec": 1,
+    "rows": [
+     [
+      "Crete",
+      75.4
+     ],
+     [
+      "Peloponnese",
+      74.1
+     ],
+     [
+      "Attica",
+      73.1
+     ],
+     [
+      "Central Greece",
+      73.0
+     ],
+     [
+      "North Aegean",
+      70.0
+     ],
+     [
+      "South Aegean",
+      69.4
+     ],
+     [
+      "Thessaly",
+      69.4
+     ],
+     [
+      "Central Macedonia",
+      69.1
+     ],
+     [
+      "Epirus",
+      69.0
+     ],
+     [
+      "Ionian Islands",
+      68.7
+     ],
+     [
+      "Eastern Macedonia and Thrace",
+      67.6
+     ],
+     [
+      "Western Greece",
+      66.6
+     ],
+     [
+      "Western Macedonia",
+      61.6
+     ]
+    ],
+    "highlight": [
+     "Crete"
+    ],
+    "highlight_only": true,
+    "note": null,
+    "value_name": "value",
+    "source": [
+     {
+      "name": "Eurostat lfst_r_lfe2emprt",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table",
+      "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfst_r_lfe2emprt?format=JSON&lang=EN&age=Y20-64&sex=T&unit=PC&geo=EL30&geo=EL41&geo=EL42&geo=EL43&geo=EL51&geo=EL52&geo=EL53&geo=EL54&geo=EL61&geo=EL62&geo=EL63&geo=EL64&geo=EL65&geo=EL&geo=EU27_2020&sinceTimePeriod=2005"
+     }
+    ]
+   }
+  },
+  {
+   "id": "employment",
+   "title": "Employment rate in Crete: 75.4% in 2025, from 56.1% in 2015",
+   "spec": {
+    "id": "employment",
+    "kind": "line",
+    "title": "Employment rate in Crete: 75.4% in 2025, from 56.1% in 2015",
+    "sub": "Employment rate, % of people aged 20–64 · 2005–2025",
+    "unit": "%",
+    "dec": 1,
+    "series": [
+     {
+      "name": "Crete",
+      "role": "greece",
+      "data": [
+       [
+        2005,
+        69.8
+       ],
+       [
+        2006,
+        70.1
+       ],
+       [
+        2007,
+        70.2
+       ],
+       [
+        2008,
+        69.3
+       ],
+       [
+        2009,
+        68.8
+       ],
+       [
+        2010,
+        67.5
+       ],
+       [
+        2011,
+        63.8
+       ],
+       [
+        2012,
+        58.7
+       ],
+       [
+        2013,
+        57.1
+       ],
+       [
+        2014,
+        57.0
+       ],
+       [
+        2015,
+        56.1
+       ],
+       [
+        2016,
+        58.2
+       ],
+       [
+        2017,
+        61.8
+       ],
+       [
+        2018,
+        65.2
+       ],
+       [
+        2019,
+        67.0
+       ],
+       [
+        2020,
+        61.9
+       ],
+       [
+        2021,
+        63.1
+       ],
+       [
+        2022,
+        68.8
+       ],
+       [
+        2023,
+        69.4
+       ],
+       [
+        2024,
+        71.4
+       ],
+       [
+        2025,
+        75.4
+       ]
+      ]
+     },
+     {
+      "name": "Greece",
+      "role": "third",
+      "data": [
+       [
+        2005,
+        64.4
+       ],
+       [
+        2006,
+        65.6
+       ],
+       [
+        2007,
+        65.8
+       ],
+       [
+        2008,
+        66.3
+       ],
+       [
+        2009,
+        65.6
+       ],
+       [
+        2010,
+        63.8
+       ],
+       [
+        2011,
+        59.6
+       ],
+       [
+        2012,
+        55.0
+       ],
+       [
+        2013,
+        52.9
+       ],
+       [
+        2014,
+        53.3
+       ],
+       [
+        2015,
+        54.9
+       ],
+       [
+        2016,
+        56.2
+       ],
+       [
+        2017,
+        57.8
+       ],
+       [
+        2018,
+        59.5
+       ],
+       [
+        2019,
+        61.2
+       ],
+       [
+        2020,
+        61.1
+       ],
+       [
+        2021,
+        62.6
+       ],
+       [
+        2022,
+        66.3
+       ],
+       [
+        2023,
+        67.4
+       ],
+       [
+        2024,
+        69.3
+       ],
+       [
+        2025,
+        71.0
+       ]
+      ]
+     },
+     {
+      "name": "EU",
+      "role": "compare",
+      "data": [
+       [
+        2005,
+        66.8
+       ],
+       [
+        2006,
+        67.9
+       ],
+       [
+        2007,
+        69.0
+       ],
+       [
+        2008,
+        69.5
+       ],
+       [
+        2009,
+        68.1
+       ],
+       [
+        2010,
+        67.8
+       ],
+       [
+        2011,
+        67.8
+       ],
+       [
+        2012,
+        67.6
+       ],
+       [
+        2013,
+        67.4
+       ],
+       [
+        2014,
+        68.1
+       ],
+       [
+        2015,
+        69.0
+       ],
+       [
+        2016,
+        70.1
+       ],
+       [
+        2017,
+        71.3
+       ],
+       [
+        2018,
+        72.3
+       ],
+       [
+        2019,
+        73.1
+       ],
+       [
+        2020,
+        72.2
+       ],
+       [
+        2021,
+        73.1
+       ],
+       [
+        2022,
+        74.6
+       ],
+       [
+        2023,
+        75.3
+       ],
+       [
+        2024,
+        75.8
+       ],
+       [
+        2025,
+        76.1
+       ]
+      ]
+     }
+    ],
+    "source": [
+     {
+      "name": "Eurostat lfst_r_lfe2emprt",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table",
+      "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfst_r_lfe2emprt?format=JSON&lang=EN&age=Y20-64&sex=T&unit=PC&geo=EL30&geo=EL41&geo=EL42&geo=EL43&geo=EL51&geo=EL52&geo=EL53&geo=EL54&geo=EL61&geo=EL62&geo=EL63&geo=EL64&geo=EL65&geo=EL&geo=EU27_2020&sinceTimePeriod=2005"
+     }
+    ],
+    "note": null,
+    "section": "Jobs"
+   }
+  },
+  {
+   "id": "rank-gdp",
+   "title": "Crete ranks 4th of 13 regions on GDP per head",
+   "spec": {
+    "id": "rank-gdp",
+    "kind": "hbar",
+    "title": "Crete ranks 4th of 13 regions on GDP per head",
+    "sub": "GDP per head in purchasing power standards, EU = 100 · 2024",
+    "unit": "",
+    "dec": 0,
+    "rows": [
+     [
+      "Attica",
+      96
+     ],
+     [
+      "South Aegean",
+      70
+     ],
+     [
+      "Ionian Islands",
+      63
+     ],
+     [
+      "Crete",
+      60
+     ],
+     [
+      "Central Greece",
+      60
+     ],
+     [
+      "Peloponnese",
+      57
+     ],
+     [
+      "Central Macedonia",
+      55
+     ],
+     [
+      "Thessaly",
+      53
+     ],
+     [
+      "Western Greece",
+      49
+     ],
+     [
+      "Western Macedonia",
+      48
+     ],
+     [
+      "Eastern Macedonia and Thrace",
+      45
+     ],
+     [
+      "Epirus",
+      45
+     ],
+     [
+      "North Aegean",
+      42
+     ]
+    ],
+    "highlight": [
+     "Crete"
+    ],
+    "source": [
+     {
+      "name": "Eurostat nama_10r_2gdp",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table",
+      "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?format=JSON&lang=EN&unit=PPS_HAB_EU27_2020&geo=EL30&geo=EL41&geo=EL42&geo=EL43&geo=EL51&geo=EL52&geo=EL53&geo=EL54&geo=EL61&geo=EL62&geo=EL63&geo=EL64&geo=EL65&geo=EL&geo=EU27_2020&sinceTimePeriod=2000"
+     }
+    ],
+    "note": null,
+    "section": "Against the other regions",
+    "value_name": "value"
+   }
+  }
+ ]
+}

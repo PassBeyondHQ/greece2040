@@ -1,0 +1,134 @@
+{
+ "asset_id": "g40-20261228-003",
+ "revision": 1,
+ "status": "live",
+ "kind": "partner_asset",
+ "headline": "Ελλάδα και Ηνωμένες Πολιτείες: δέκα χρόνια εμπορίου και επενδύσεων, σε επίσημα στοιχεία",
+ "intro": "Ελεύθερη αναδημοσίευση με αναφορά της πηγής: τα γραφήματα και τα δεδομένα πίσω από αυτά, από επίσημες πηγές (Eurostat), για όσους παρακολουθούν τις σχέσεις Ελλάδας και Ηνωμένων Πολιτειών. Οι μεταβολές στον χρόνο προκύπτουν από απλές αριθμητικές πράξεις στις ίδιες επίσημες σειρές.",
+ "findings": [
+  {
+   "text": "Οι εξαγωγές προς τις Ηνωμένες Πολιτείες αυξήθηκαν από 1,2 δισ. ευρώ το 2015 σε 2,4 δισ. ευρώ το 2025.",
+   "source": {
+    "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η διαφορά εξαγωγών μείον εισαγωγών αγαθών μειώθηκε από 0,6 δισ. ευρώ το 2015 σε 0,1 δισ. ευρώ το 2025.",
+   "source": {
+    "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η Ελλάδα εισήγαγε αγαθά αξίας 2,3 δισ. ευρώ από τις Ηνωμένες Πολιτείες το 2025, οι οποίες ήταν ο 11ος μεγαλύτερος προμηθευτής της.",
+   "source": {
+    "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η Ελλάδα πούλησε στις Ηνωμένες Πολιτείες υπηρεσίες (μεταφορές, ταξίδια, πληροφορική, επιχειρηματικές και άλλες) αξίας 3,7 δισ. ευρώ το 2025.",
+   "source": {
+    "name": "Eurostat bop_its6_det, services trade by partner",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Επενδυτές με έδρα τις Ηνωμένες Πολιτείες διοχέτευσαν στην Ελλάδα καθαρές άμεσες επενδύσεις 3.025 εκατ. ευρώ την περίοδο 2021–2025 (5η θέση μεταξύ όλων των χωρών)· το 2025 οι επενδύσεις ήταν 1.517 εκατ. ευρώ.",
+   "source": {
+    "name": "Bank of Greece, direct investment in Greece by country (net flows, BPM6)",
+    "url": "https://www.bankofgreece.gr/en/statistics/external-sector/direct-investment"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "method": "Επίσημα στατιστικά στοιχεία, με τις πιο πρόσφατες περιόδους που είχαν δημοσιευθεί έως τις 28 Δεκεμβρίου 2026· κάθε εύρημα και γράφημα παραπέμπει στην πηγή του. Οι κατατάξεις και οι μεταβολές στον χρόνο υπολογίζονται από τις ίδιες επίσημες σειρές· δεν υπάρχουν προβλέψεις ούτε εκτιμήσεις. Δημιουργία: Greece 2040, δωρεάν και ανεξάρτητο.",
+ "charts": [
+  {
+   "id": "goods-trade",
+   "title": "Η Ελλάδα πούλησε αγαθά αξίας 2,40 δισ. ευρώ στις Ηνωμένες Πολιτείες το 2025 και αγόρασε 2,34 δισ. ευρώ",
+   "png": "chart-goods-trade-el.png"
+  },
+  {
+   "id": "goods-balance",
+   "title": "Εμπορικό ισοζύγιο αγαθών της Ελλάδας με τις Ηνωμένες Πολιτείες: 0,06 δισ. ευρώ το 2025",
+   "png": "chart-goods-balance-el.png"
+  },
+  {
+   "id": "export-markets",
+   "title": "Οι Ηνωμένες Πολιτείες είναι η 5η μεγαλύτερη αγορά εξαγωγών της Ελλάδας",
+   "png": "chart-export-markets-el.png"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Eurostat Comext, εμπόριο της ΕΕ ανά κωδικό ΕΣ (DS-045409)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+  },
+  {
+   "name": "Eurostat Comext, εμπόριο της ΕΕ ανά κωδικό ΕΣ (DS-045409)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+  },
+  {
+   "name": "Eurostat Comext, εμπόριο της ΕΕ ανά κωδικό ΕΣ (DS-045409)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+  },
+  {
+   "name": "Eurostat bop_its6_det, εμπόριο υπηρεσιών ανά εταίρο",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+  },
+  {
+   "name": "Τράπεζα της Ελλάδος, άμεσες επενδύσεις στην Ελλάδα ανά χώρα (καθαρές ροές, BPM6)",
+   "url": "https://www.bankofgreece.gr/en/statistics/external-sector/direct-investment"
+  }
+ ],
+ "canonical": "https://greece2040.com/wire/g40-20261228-003/",
+ "pack_url": "https://greece2040.com/wire/g40-20261228-003/",
+ "published": "2026-12-28",
+ "updated": "2026-12-28T16:35:35+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Πηγή: Greece 2040 (greece2040.com), «Ελλάδα και Ηνωμένες Πολιτείες: δέκα χρόνια εμπορίου και επενδύσεων, σε επίσημα στοιχεία», https://greece2040.com/wire/g40-20261228-003/, στοιχεία: Bank of Greece, direct investment in Greece by country; Eurostat Comext, EU trade by HS; Eurostat bop_its6_det, services trade by partner. Άδεια CC BY 4.0.",
+ "tags": {
+  "regions": [],
+  "sectors": [],
+  "countries": [
+   "US"
+  ],
+  "topics": [
+   "trade",
+   "investment",
+   "tourism",
+   "economy"
+  ]
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20261228-003",
+   "rev": 1,
+   "ts": "2026-12-28T16:35:35+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "7386e0c366ead569"
+  }
+ ],
+ "lang": "el",
+ "source_item": "partner_test:diaspora_page-country-us",
+ "data_table": "goods-trade",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261228-003/el/\" title=\"Ελλάδα και Ηνωμένες Πολιτείες: δέκα χρόνια εμπορίου και επενδύσεων, σε επίσημα στοιχεία (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261228-003/\">Greece 2040</a>, Ελλάδα και Ηνωμένες Πολιτείες: δέκα χρόνια εμπορίου και επενδύσεων, σε επίσημα στοιχεία. Στοιχεία: Bank of Greece, direct investment in Greece by country; Eurostat Comext, EU trade by HS; Eurostat bop_its6_det, services trade by partner. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261228-003/\"><img src=\"https://greece2040.com/wire/g40-20261228-003/chart-goods-trade-el.png\" alt=\"Ελλάδα και Ηνωμένες Πολιτείες: δέκα χρόνια εμπορίου και επενδύσεων, σε επίσημα στοιχεία\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261228-003/\">Greece 2040</a>, Ελλάδα και Ηνωμένες Πολιτείες: δέκα χρόνια εμπορίου και επενδύσεων, σε επίσημα στοιχεία. Στοιχεία: Bank of Greece, direct investment in Greece by country; Eurostat Comext, EU trade by HS; Eurostat bop_its6_det, services trade by partner. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ }
+}

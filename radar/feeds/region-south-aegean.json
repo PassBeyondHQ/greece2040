@@ -74,29 +74,6 @@
      "not_stated"
     ]
    }
-  },
-  {
-   "id": "kimdis:26SYMV020460236",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460236",
-   "title": "€4.2m contract: ΣΥΜΒΑΣΗ ΕΡΓΟΥ \"ΕΠΕΚΤΑΣΗ ΛΙΜΕΝΑ ΛΕΙΨΩΝ ΚΑΤΑΣΚΕΥΗ ΑΠΟΒΑΘΡΑΣ Ο/Γ ΣΚΑΦΩΝ ΣΤΗ ΘΕΣΗ ΚΑΒΙ",
-   "content_text": "Ministry of Maritime Affairs and Insular Policy (South Aegean), 2026-12-14. Value €4.2m excluding VAT. Contractor: «SICAP ΑΝΩΝΥΜΗ ΤΕΧΝΙΚΗ ΕΤΑΙΡΕΙΑ», με δ.τ. «SICAP ATE». Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460236 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "water_waste",
-    "South Aegean"
-   ],
-   "_radar": {
-    "value_eur": 4193548.39,
-    "kind": "contract",
-    "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ",
-    "region": "EL42",
-    "municipality": null,
-    "sector": "water_waste",
-    "funding": [
-     "pde_national"
-    ]
-   }
   }
  ]
 }

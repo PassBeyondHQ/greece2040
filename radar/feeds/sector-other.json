@@ -7,6 +7,75 @@
  "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
  "items": [
   {
+   "id": "kimdis:26AWRD020548218",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020548218",
+   "title": "€1.6m award: Supply of liquid fuels",
+   "content_text": "Municipality of Aspropyrgos (Attica), 2026-12-28. Value €1.6m excluding VAT. Contractor: ΕΝΕΡΓΕΙΑ ΑΤΤΙΚΗΣ ΕΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020548218 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1579364.0,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΣ ΑΣΠΡΟΠΥΡΓΟΥ",
+    "region": "EL30",
+    "municipality": "Ασπροπύργου",
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020548782",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020548782",
+   "title": "€9.5m contract: «Αποδοχή αιτήματος της αναδόχου εταιρείας «Rosenbauer International AG» στο πλαίσιο εκτέλεσης της από 18-03-2025 Σύμβασης Ο.Ε. της 28-01-202",
+   "content_text": "Ministry of Climate Crisis and Civil Protection (Attica), 2026-12-24. Value €9.5m excluding VAT. Contractor: «Rosenbauer International AG». Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020548782 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-24T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 9497160.0,
+    "kind": "contract",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΚΛΙΜΑΤΙΚΗΣ ΚΡΙΣΗΣ ΚΑΙ ΠΟΛΙΤΙΚΗΣ ΠΡΟΣΤΑΣΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "pde_national"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020548405",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020548405",
+   "title": "€5.7m contract: «Αποδοχή αιτήματος της αναδόχου εταιρείας «Rosenbauer International AG» στο πλαίσιο εκτέλεσης της από 18-03-2025 Σύμβασης Ο.Ε. της 28-01-202",
+   "content_text": "Ministry of Climate Crisis and Civil Protection (Attica), 2026-12-24. Value €5.7m excluding VAT. Contractor: Rosenbauer International AG. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020548405 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-24T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 5744250.0,
+    "kind": "contract",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΚΛΙΜΑΤΙΚΗΣ ΚΡΙΣΗΣ ΚΑΙ ΠΟΛΙΤΙΚΗΣ ΠΡΟΣΤΑΣΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "pde_national"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26AWRD020539392",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020539392",
@@ -160,6 +229,29 @@
     "kind": "award",
     "buyer": "ΣΤΑΘΕΡΕΣ ΣΥΓΚΟΙΝΩΝΙΕΣ Α.Ε. (ΣΤΑΣΥ)",
     "region": "EL30",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020543278",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020543278",
+   "title": "€1.2m award: 1967-Έγκριση 7ης τροποποίησης του πίνακα δρομολογίων μεταφοράς μαθητών, της 2ης Πρόσκλησης Υποβολής Προσφορών, για την ανάθεση υπηρεσιών μετ",
+   "content_text": "Region of Central Macedonia. (Central Macedonia), 2026-12-22. Value €1.2m excluding VAT. Contractor: Υπεραστικό ΚΤΕΛ Κιλκίς Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020543278 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "other",
+    "Central Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 1170954.29,
+    "kind": "award",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΚΕΝΤΡΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
+    "region": "EL52",
     "municipality": null,
     "sector": "other",
     "funding": [
@@ -563,7 +655,7 @@
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020442920",
    "title": "€1.1m contract: Προμήθεια υγρών καυσίμων θέρμανσης και κίνησης για τις ανάγκες του Πανεπιστημίου Δυτ. Μακεδονίας στη Φλώρινα για τα έτη 2027-2029",
-   "content_text": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ (Western Macedonia), 2026-12-15. Value €1.1m excluding VAT. Contractor: ΡΑΣΠΟΠΤΣΗΣ ΠΑΝΤ. ΝΙΚΟΛΑΟΣ ΕΠΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020442920 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "content_text": "University of Western Macedonia (Western Macedonia), 2026-12-15. Value €1.1m excluding VAT. Contractor: ΡΑΣΠΟΠΤΣΗΣ ΠΑΝΤ. ΝΙΚΟΛΑΟΣ ΕΠΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020442920 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
    "date_published": "2026-12-15T12:00:00Z",
    "tags": [
     "other",
@@ -574,52 +666,6 @@
     "kind": "contract",
     "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
     "region": "EL53",
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020436128",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020436128",
-   "title": "€82.2m contract: Supply of aviation fuel JP-8 (NATO F-34).",
-   "content_text": "Ministry of National Defence (Attica), 2026-12-14. Value €82.2m excluding VAT. Contractor: ΕΛΛΗΝΙΚΑ ΠΕΤΡΕΛΑΙΑ ΜΟΝΟΠΡΟΣΩΠΗ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020436128 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "other",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 82200000.0,
-    "kind": "contract",
-    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
-    "region": "EL30",
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020433939",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020433939",
-   "title": "€7.3m contract: ΣΥΜΒΑΣΗ ΑΝΑΘΕΣΗΣ ΠΑΡΟΧΗΣ ΕΠΙΒΑΤΙΚΩΝ ΜΕΤΑΦΟΡΩΝ ΣΤΗΝ ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΘΕΣΣΑΛΟΝΙΚΗΣ",
-   "content_text": "ΟΡΓΑΝΙΣΜΟΣ ΣΥΓΚΟΙΝΩΝΙΑΚΟΥ ΕΡΓΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣ Α.Ε. (National / not stated), 2026-12-14. Value €7.3m excluding VAT. Contractor: ΚΤΕΛ ΘΕΣΣΑΛΟΝΙΚΗΣ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020433939 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "other",
-    "National / not stated"
-   ],
-   "_radar": {
-    "value_eur": 7270000.0,
-    "kind": "contract",
-    "buyer": "ΟΡΓΑΝΙΣΜΟΣ ΣΥΓΚΟΙΝΩΝΙΑΚΟΥ ΕΡΓΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣ Α.Ε.",
-    "region": null,
     "municipality": null,
     "sector": "other",
     "funding": [

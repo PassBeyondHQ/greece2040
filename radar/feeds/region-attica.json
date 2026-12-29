@@ -7,6 +7,98 @@
  "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
  "items": [
   {
+   "id": "kimdis:26SYMV020545822",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020545822",
+   "title": "€2.5m contract: Repair works on the Municipality of Megara road network after the recent extreme weather events of the Byron storm",
+   "content_text": "Municipality of Megara (Attica), 2026-12-28. Value €2.5m excluding VAT. Contractor: ΕΔΡΑΙΟΣ ΑΤΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020545822 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 2535075.06,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΜΕΓΑΡΕΩΝ",
+    "region": "EL30",
+    "municipality": "Μεγαρέων",
+    "sector": "infrastructure",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020548218",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020548218",
+   "title": "€1.6m award: Supply of liquid fuels",
+   "content_text": "Municipality of Aspropyrgos (Attica), 2026-12-28. Value €1.6m excluding VAT. Contractor: ΕΝΕΡΓΕΙΑ ΑΤΤΙΚΗΣ ΕΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020548218 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1579364.0,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΣ ΑΣΠΡΟΠΥΡΓΟΥ",
+    "region": "EL30",
+    "municipality": "Ασπροπύργου",
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020548782",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020548782",
+   "title": "€9.5m contract: «Αποδοχή αιτήματος της αναδόχου εταιρείας «Rosenbauer International AG» στο πλαίσιο εκτέλεσης της από 18-03-2025 Σύμβασης Ο.Ε. της 28-01-202",
+   "content_text": "Ministry of Climate Crisis and Civil Protection (Attica), 2026-12-24. Value €9.5m excluding VAT. Contractor: «Rosenbauer International AG». Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020548782 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-24T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 9497160.0,
+    "kind": "contract",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΚΛΙΜΑΤΙΚΗΣ ΚΡΙΣΗΣ ΚΑΙ ΠΟΛΙΤΙΚΗΣ ΠΡΟΣΤΑΣΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "pde_national"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020548405",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020548405",
+   "title": "€5.7m contract: «Αποδοχή αιτήματος της αναδόχου εταιρείας «Rosenbauer International AG» στο πλαίσιο εκτέλεσης της από 18-03-2025 Σύμβασης Ο.Ε. της 28-01-202",
+   "content_text": "Ministry of Climate Crisis and Civil Protection (Attica), 2026-12-24. Value €5.7m excluding VAT. Contractor: Rosenbauer International AG. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020548405 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-24T12:00:00Z",
+   "tags": [
+    "other",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 5744250.0,
+    "kind": "contract",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΚΛΙΜΑΤΙΚΗΣ ΚΡΙΣΗΣ ΚΑΙ ΠΟΛΙΤΙΚΗΣ ΠΡΟΣΤΑΣΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "pde_national"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26AWRD020526567",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020526567",
@@ -617,121 +709,6 @@
    ],
    "_radar": {
     "value_eur": 1080470.36,
-    "kind": "contract",
-    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
-    "region": "EL30",
-    "municipality": null,
-    "sector": "health",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020436128",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020436128",
-   "title": "€82.2m contract: Supply of aviation fuel JP-8 (NATO F-34).",
-   "content_text": "Ministry of National Defence (Attica), 2026-12-14. Value €82.2m excluding VAT. Contractor: ΕΛΛΗΝΙΚΑ ΠΕΤΡΕΛΑΙΑ ΜΟΝΟΠΡΟΣΩΠΗ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020436128 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "other",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 82200000.0,
-    "kind": "contract",
-    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
-    "region": "EL30",
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020439963",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020439963",
-   "title": "€3.6m contract: Τμήμα 3 (Ακτινογραφικά Ψηφιακά) (CPV 33111600-7 / ΣΥΣΚΕΥΕΣ ΑΚΤΙΝΟΓΡΑΦΙΑΣ)",
-   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-14. Value €3.6m excluding VAT. Contractor: ΑΓΚΦΑ-ΓΚΕΒΕΡΤ ΜΟΝ. ΑΕΒΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020439963 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "health",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 3551500.0,
-    "kind": "contract",
-    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
-    "region": "EL30",
-    "municipality": null,
-    "sector": "health",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020438030",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020438030",
-   "title": "€2.6m contract: ΕΡΓΟΛΑΒΙΚΗ ΣΥΜΒΑΣΗ ΤΟΥ ΕΡΓΟΥ \"ΣΥΝΤΗΡΗΣΗ, ΒΕΛΤΙΩΣΗ ΚΑΙ ΛΕΙΤΟΥΡΓΙΑ ΤΩΝ ΟΔΙΚΩΝ ΑΞΟΝΩΝ \"ΛΕΩΦ. Α. ΠΑΠΑΝΔΡΕΟΥ\" & \"ΕΠΙΒΑΤΙΚΟ ΛΙΜΑΝΙ ΠΕΙΡΑΙΑ (ΑΚΤΗ Κ",
-   "content_text": "Region of Attica (Attica), 2026-12-14. Value €2.6m excluding VAT. Contractor: LM CONSTRUCTION ΑΚΤΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020438030 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "infrastructure",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 2622374.17,
-    "kind": "contract",
-    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
-    "region": "EL30",
-    "municipality": null,
-    "sector": "infrastructure",
-    "funding": [
-     "own_funds"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020452724",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020452724",
-   "title": "€2.1m contract: ΤΡΟΠΟΠΟΙΗΣΗ ΤΗΣ ΥΠ. ΑΡΙΘ. 1189/2026 ΣΥΜΒΑΣΗΣ (ΚΑΘΑΡΙΟΤΗΤΑ ΠΕΡΙΦ. ΚΕΝΤΡ. ΑΠΟΚΕΝΤΥΡ.) ΑΑΔΕ",
-   "content_text": "ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΕΣΟΔΩΝ ΑΑΔΕ (Attica), 2026-12-14. Value €2.1m excluding VAT. Contractor: ΦΑΣΜΑ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020452724 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "water_waste",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 2060257.31,
-    "kind": "contract",
-    "buyer": "ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΕΣΟΔΩΝ ΑΑΔΕ",
-    "region": "EL30",
-    "municipality": null,
-    "sector": "water_waste",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020439573",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020439573",
-   "title": "€1.1m contract: ΕΚΤΕΛΕΣΤΙΚΗ ΣΥΜΒΑΣΗ 5A_85/2026 ΕΚΑΠΥ 1/2024 (1η)",
-   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-14. Value €1.1m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020439573 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "health",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 1149627.7,
     "kind": "contract",
     "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
     "region": "EL30",

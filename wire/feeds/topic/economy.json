@@ -1,0 +1,81 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040 data wire: economy",
+ "home_page_url": "https://greece2040.com/wire/",
+ "feed_url": "https://greece2040.com/wire/feeds/topic/economy.json",
+ "language": "en",
+ "authors": [
+  {
+   "name": "Greece 2040",
+   "url": "https://greece2040.com"
+  }
+ ],
+ "items": [
+  {
+   "id": "g40-20261228-004",
+   "url": "https://greece2040.com/wire/g40-20261228-004/",
+   "title": "Where Crete stands among Greece's 13 regions, in official numbers",
+   "content_text": "Free to republish with credit: charts and the data behind them, from official sources (Eurostat), for readers following Crete and its economy. The regional ranking and the changes over time are simple arithmetic on the same official series. Crete has the highest employment rate of Greece's 13 regions (2025): 75.4%. Employment rate in Crete rose from 56.1% in 2015 to 75.4% in 2025 (% of people aged 20–64). GDP per head in Crete was 60% of the EU average in 2024, in purchasing power standards (Greece: 69%).",
+   "image": "https://greece2040.com/wire/g40-20261228-004/chart-rank-employment-en.png",
+   "date_published": "2026-12-28T00:00:00+00:00",
+   "date_modified": "2026-12-28T16:35:50+00:00",
+   "tags": [
+    "region:crete",
+    "topic:regions",
+    "topic:economy",
+    "topic:jobs",
+    "topic:tourism"
+   ],
+   "_greece2040": {
+    "revision": 1,
+    "status": "live",
+    "licence": "CC BY 4.0",
+    "attribution": "Source: Greece 2040 (greece2040.com), \"Where Crete stands among Greece's 13 regions, in official numbers\", https://greece2040.com/wire/g40-20261228-004/, data: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp; Eurostat nama_10r_2gvagr. Licence: CC BY 4.0."
+   }
+  },
+  {
+   "id": "g40-20261228-003",
+   "url": "https://greece2040.com/wire/g40-20261228-003/",
+   "title": "Greece and the United States: ten years of trade and investment, in official numbers",
+   "content_text": "Free to republish with credit: charts and the data behind them, from official sources (Eurostat), for readers following Greece and the United States. The changes over time are simple arithmetic on the same official series. Exports to United States rose from €1.2bn in 2015 to €2.4bn in 2025. Exports minus imports of goods fell from €0.6bn in 2015 to €0.1bn in 2025. Greece imported €2.3bn of goods from the United States in 2025, its 11th largest supplier.",
+   "image": "https://greece2040.com/wire/g40-20261228-003/chart-goods-trade-en.png",
+   "date_published": "2026-12-28T00:00:00+00:00",
+   "date_modified": "2026-12-28T16:35:35+00:00",
+   "tags": [
+    "country:us",
+    "topic:trade",
+    "topic:investment",
+    "topic:tourism",
+    "topic:economy"
+   ],
+   "_greece2040": {
+    "revision": 1,
+    "status": "live",
+    "licence": "CC BY 4.0",
+    "attribution": "Source: Greece 2040 (greece2040.com), \"Greece and the United States: ten years of trade and investment, in official numbers\", https://greece2040.com/wire/g40-20261228-003/, data: Bank of Greece, direct investment in Greece by country; Eurostat Comext, EU trade by HS; Eurostat bop_its6_det, services trade by partner. Licence: CC BY 4.0."
+   }
+  },
+  {
+   "id": "g40-20261228-002",
+   "url": "https://greece2040.com/wire/g40-20261228-002/",
+   "title": "Where Attica stands among Greece's 13 regions, in official numbers",
+   "content_text": "Free to republish with credit: charts and the data behind them, from official sources (Eurostat), for readers following Attica and its economy. The regional ranking and the changes over time are simple arithmetic on the same official series. Attica has the highest GDP per head (EU = 100) of Greece's 13 regions (2024): 96. GDP per head in purchasing power standards in Attica rose from 95 in 2014 to 96 in 2024 (EU = 100). Attica's economy grew 1.8% in real terms in 2024; since 2019 it has grown 11.5% in total.",
+   "image": "https://greece2040.com/wire/g40-20261228-002/chart-rank-gdp-pps-en.png",
+   "date_published": "2026-12-28T00:00:00+00:00",
+   "date_modified": "2026-12-28T16:35:19+00:00",
+   "tags": [
+    "region:attica",
+    "topic:regions",
+    "topic:economy",
+    "topic:jobs",
+    "topic:tourism"
+   ],
+   "_greece2040": {
+    "revision": 1,
+    "status": "live",
+    "licence": "CC BY 4.0",
+    "attribution": "Source: Greece 2040 (greece2040.com), \"Where Attica stands among Greece's 13 regions, in official numbers\", https://greece2040.com/wire/g40-20261228-002/, data: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp; Eurostat nama_10r_2gvagr. Licence: CC BY 4.0."
+   }
+  }
+ ]
+}

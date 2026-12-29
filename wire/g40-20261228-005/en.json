@@ -1,0 +1,138 @@
+{
+ "asset_id": "g40-20261228-005",
+ "revision": 1,
+ "status": "live",
+ "kind": "partner_asset",
+ "headline": "Shipping in Greece: ten years of official numbers",
+ "intro": "Free to republish with credit: charts and the data behind them, from official sources (Eurostat, the Greece 2040 investment pipeline), for readers following shipping in Greece. The changes over time are simple arithmetic on the same official series.",
+ "findings": [
+  {
+   "text": "Sea transport services exports rose from €11.8bn in 2015 to €15.6bn in 2025.",
+   "source": {
+    "name": "Eurostat bop_its6_det, international trade in services",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "The Greece 2040 investment pipeline lists 73 shipping projects and deals; 45 state a value, together €6.4bn.",
+   "source": {
+    "name": "Greece 2040 Open Investment Pipeline (official records, disclosed deals and news; values as stated)",
+    "url": "https://greece2040.com/pipeline/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece ranks 3rd of 27 EU countries for sea transport income as a share of GDP.",
+   "source": {
+    "name": "Eurostat bop_its6_det, international trade in services",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece ranks 5th of 27 EU countries for sea transport exports in euros.",
+   "source": {
+    "name": "Eurostat bop_its6_det, international trade in services",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greek ports handled 172.2m tonnes of goods in 2025.",
+   "source": {
+    "name": "Eurostat mar_go_aa",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/mar_go_aa/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "method": "Official statistics, latest periods published on 2026-12-28; each finding and chart links its source. Rankings and changes over time are computed from the same official series; no forecasts, no estimates. Made by Greece 2040, free and independent.",
+ "charts": [
+  {
+   "id": "sea-transport",
+   "title": "Greek shipping earned €15.6bn from abroad in 2025",
+   "png": "chart-sea-transport-en.png"
+  },
+  {
+   "id": "pipeline-regions",
+   "title": "Where the stated shipping investment is going",
+   "png": "chart-pipeline-regions-en.png"
+  },
+  {
+   "id": "sea-transport-rank",
+   "title": "Greece ranks 3rd of 27 EU countries for sea transport income as a share of GDP",
+   "png": "chart-sea-transport-rank-en.png"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Eurostat bop_its6_det, international trade in services",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+  },
+  {
+   "name": "Greece 2040 Open Investment Pipeline (official records, disclosed deals and news; values as stated)",
+   "url": "https://greece2040.com/pipeline/"
+  },
+  {
+   "name": "Eurostat bop_its6_det, international trade in services",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+  },
+  {
+   "name": "Eurostat bop_its6_det, international trade in services",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+  },
+  {
+   "name": "Eurostat mar_go_aa",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/mar_go_aa/default/table"
+  }
+ ],
+ "canonical": "https://greece2040.com/wire/g40-20261228-005/",
+ "pack_url": "https://greece2040.com/wire/g40-20261228-005/",
+ "published": "2026-12-28",
+ "updated": "2026-12-28T16:35:51+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Source: Greece 2040 (greece2040.com), \"Shipping in Greece: ten years of official numbers\", https://greece2040.com/wire/g40-20261228-005/, data: Eurostat bop_its6_det, international trade in services; Eurostat mar_go_aa; Greece 2040 Open Investment Pipeline. Licence: CC BY 4.0.",
+ "tags": {
+  "regions": [],
+  "sectors": [
+   "shipping"
+  ],
+  "countries": [],
+  "topics": [
+   "shipping",
+   "shipping income",
+   "ports",
+   "jobs"
+  ]
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20261228-005",
+   "rev": 1,
+   "ts": "2026-12-28T16:35:51+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "9f3676f463d09d7e"
+  }
+ ],
+ "lang": "en",
+ "source_item": "partner_test:shipping_newsletter-sector-shipping",
+ "data_table": "sea-transport",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261228-005/\" title=\"Shipping in Greece: ten years of official numbers (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Chart: <a href=\"https://greece2040.com/wire/g40-20261228-005/\">Greece 2040</a>, Shipping in Greece: ten years of official numbers. Data: Eurostat bop_its6_det, international trade in services; Eurostat mar_go_aa; Greece 2040 Open Investment Pipeline. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261228-005/\"><img src=\"https://greece2040.com/wire/g40-20261228-005/chart-sea-transport-en.png\" alt=\"Shipping in Greece: ten years of official numbers\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Chart: <a href=\"https://greece2040.com/wire/g40-20261228-005/\">Greece 2040</a>, Shipping in Greece: ten years of official numbers. Data: Eurostat bop_its6_det, international trade in services; Eurostat mar_go_aa; Greece 2040 Open Investment Pipeline. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ },
+ "langs": [
+  "en",
+  "el"
+ ]
+}

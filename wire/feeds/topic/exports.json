@@ -1,0 +1,37 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040 data wire: exports",
+ "home_page_url": "https://greece2040.com/wire/",
+ "feed_url": "https://greece2040.com/wire/feeds/topic/exports.json",
+ "language": "en",
+ "authors": [
+  {
+   "name": "Greece 2040",
+   "url": "https://greece2040.com"
+  }
+ ],
+ "items": [
+  {
+   "id": "g40-20261228-001",
+   "url": "https://greece2040.com/wire/g40-20261228-001/",
+   "title": "Tech and startups in Greece: ten years of official numbers",
+   "content_text": "Free to republish with credit: charts and the data behind them, from official sources (Eurostat, the Greece 2040 investment pipeline), for readers following tech and startups in Greece. The changes over time are simple arithmetic on the same official series. ICT specialists in Greece rose from 1.6% in 2015 to 2.5% in 2025 (% of total employment). Greece spent 1.63% of GDP on research and development in 2025. The Greece 2040 investment pipeline lists 124 tech and startups projects and deals; 107 state a value, together €11.9bn.",
+   "image": "https://greece2040.com/wire/g40-20261228-001/chart-pipeline-regions-en.png",
+   "date_published": "2026-12-28T00:00:00+00:00",
+   "date_modified": "2026-12-28T16:35:01+00:00",
+   "tags": [
+    "sector:tech-startups",
+    "topic:tech-startups",
+    "topic:skills",
+    "topic:research",
+    "topic:exports"
+   ],
+   "_greece2040": {
+    "revision": 1,
+    "status": "live",
+    "licence": "CC BY 4.0",
+    "attribution": "Source: Greece 2040 (greece2040.com), \"Tech and startups in Greece: ten years of official numbers\", https://greece2040.com/wire/g40-20261228-001/, data: Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard; Eurostat isoc_sks_itspt; Eurostat rd_e_gerdtot via the Greece 2040 scorecard; Greece 2040 Open Investment Pipeline. Licence: CC BY 4.0."
+   }
+  }
+ ]
+}

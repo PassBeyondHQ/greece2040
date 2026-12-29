@@ -1,0 +1,138 @@
+{
+ "asset_id": "g40-20261228-003",
+ "revision": 1,
+ "status": "live",
+ "kind": "partner_asset",
+ "headline": "Greece and the United States: ten years of trade and investment, in official numbers",
+ "intro": "Free to republish with credit: charts and the data behind them, from official sources (Eurostat), for readers following Greece and the United States. The changes over time are simple arithmetic on the same official series.",
+ "findings": [
+  {
+   "text": "Exports to United States rose from €1.2bn in 2015 to €2.4bn in 2025.",
+   "source": {
+    "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Exports minus imports of goods fell from €0.6bn in 2015 to €0.1bn in 2025.",
+   "source": {
+    "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece imported €2.3bn of goods from the United States in 2025, its 11th largest supplier.",
+   "source": {
+    "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece sold €3.7bn of services (transport, travel, IT, business and other) to the United States in 2025.",
+   "source": {
+    "name": "Eurostat bop_its6_det, services trade by partner",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Investors recorded in the United States put a net €3,025m of direct investment into Greece in 2021–2025 (5th of all countries); €1,517m in 2025.",
+   "source": {
+    "name": "Bank of Greece, direct investment in Greece by country (net flows, BPM6)",
+    "url": "https://www.bankofgreece.gr/en/statistics/external-sector/direct-investment"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "method": "Official statistics, latest periods published on 2026-12-28; each finding and chart links its source. Rankings and changes over time are computed from the same official series; no forecasts, no estimates. Made by Greece 2040, free and independent.",
+ "charts": [
+  {
+   "id": "goods-trade",
+   "title": "Greece sold €2.40bn of goods to the United States in 2025 and bought €2.34bn",
+   "png": "chart-goods-trade-en.png"
+  },
+  {
+   "id": "goods-balance",
+   "title": "Greece's goods trade balance with the United States: €0.06bn in 2025",
+   "png": "chart-goods-balance-en.png"
+  },
+  {
+   "id": "export-markets",
+   "title": "The United States is Greece's 5th largest export market",
+   "png": "chart-export-markets-en.png"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+  },
+  {
+   "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+  },
+  {
+   "name": "Eurostat Comext, EU trade by HS (DS-045409)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table"
+  },
+  {
+   "name": "Eurostat bop_its6_det, services trade by partner",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table"
+  },
+  {
+   "name": "Bank of Greece, direct investment in Greece by country (net flows, BPM6)",
+   "url": "https://www.bankofgreece.gr/en/statistics/external-sector/direct-investment"
+  }
+ ],
+ "canonical": "https://greece2040.com/wire/g40-20261228-003/",
+ "pack_url": "https://greece2040.com/wire/g40-20261228-003/",
+ "published": "2026-12-28",
+ "updated": "2026-12-28T16:35:35+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Source: Greece 2040 (greece2040.com), \"Greece and the United States: ten years of trade and investment, in official numbers\", https://greece2040.com/wire/g40-20261228-003/, data: Bank of Greece, direct investment in Greece by country; Eurostat Comext, EU trade by HS; Eurostat bop_its6_det, services trade by partner. Licence: CC BY 4.0.",
+ "tags": {
+  "regions": [],
+  "sectors": [],
+  "countries": [
+   "US"
+  ],
+  "topics": [
+   "trade",
+   "investment",
+   "tourism",
+   "economy"
+  ]
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20261228-003",
+   "rev": 1,
+   "ts": "2026-12-28T16:35:35+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "7386e0c366ead569"
+  }
+ ],
+ "lang": "en",
+ "source_item": "partner_test:diaspora_page-country-us",
+ "data_table": "goods-trade",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261228-003/\" title=\"Greece and the United States: ten years of trade and investment, in official numbers (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Chart: <a href=\"https://greece2040.com/wire/g40-20261228-003/\">Greece 2040</a>, Greece and the United States: ten years of trade and investment, in official numbers. Data: Bank of Greece, direct investment in Greece by country; Eurostat Comext, EU trade by HS; Eurostat bop_its6_det, services trade by partner. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261228-003/\"><img src=\"https://greece2040.com/wire/g40-20261228-003/chart-goods-trade-en.png\" alt=\"Greece and the United States: ten years of trade and investment, in official numbers\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Chart: <a href=\"https://greece2040.com/wire/g40-20261228-003/\">Greece 2040</a>, Greece and the United States: ten years of trade and investment, in official numbers. Data: Bank of Greece, direct investment in Greece by country; Eurostat Comext, EU trade by HS; Eurostat bop_its6_det, services trade by partner. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ },
+ "langs": [
+  "en",
+  "el"
+ ]
+}

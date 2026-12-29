@@ -1,0 +1,134 @@
+{
+ "asset_id": "g40-20261228-002",
+ "revision": 1,
+ "status": "live",
+ "kind": "partner_asset",
+ "headline": "Πού βρίσκεται η Αττική ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία",
+ "intro": "Ελεύθερη αναδημοσίευση με αναφορά της πηγής: γραφήματα και τα δεδομένα πίσω από αυτά, από επίσημες πηγές (Eurostat), για όσους παρακολουθούν την Αττική και την οικονομία της. Η κατάταξη των περιφερειών και οι μεταβολές στον χρόνο προκύπτουν με απλή αριθμητική από τις ίδιες επίσημες σειρές δεδομένων.",
+ "findings": [
+  {
+   "text": "Η Αττική έχει το υψηλότερο κατά κεφαλήν ΑΕΠ (ΕΕ = 100) μεταξύ των 13 περιφερειών της Ελλάδας (2024): 96.",
+   "source": {
+    "name": "Eurostat nama_10r_2gdp",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Το κατά κεφαλήν ΑΕΠ σε μονάδες αγοραστικής δύναμης (ΜΑΔ) στην Αττική αυξήθηκε από 95 το 2014 σε 96 το 2024 (ΕΕ = 100).",
+   "source": {
+    "name": "Eurostat nama_10r_2gdp",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η οικονομία της Αττικής αναπτύχθηκε κατά 1,8% σε πραγματικούς όρους το 2024· από το 2019 έχει αναπτυχθεί συνολικά κατά 11,5%.",
+   "source": {
+    "name": "Eurostat nama_10r_2gvagr",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gvagr/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Το ποσοστό απασχόλησης στην Αττική ήταν 73,1% το 2025 (Ελλάδα 71,0%, ΕΕ 76,1%).",
+   "source": {
+    "name": "Eurostat lfst_r_lfe2emprt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Η ανεργία στην Αττική ήταν 8,1% το 2025 (Ελλάδα 8,9%, ΕΕ 6,0%).",
+   "source": {
+    "name": "Eurostat lfst_r_lfu3rt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfu3rt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "method": "Επίσημα στατιστικά στοιχεία, με τις πιο πρόσφατες περιόδους που είχαν δημοσιευθεί στις 28 Δεκεμβρίου 2026. Κάθε εύρημα και κάθε γράφημα παραπέμπει στην πηγή του. Οι κατατάξεις και οι μεταβολές στον χρόνο υπολογίζονται από τις ίδιες επίσημες σειρές· δεν υπάρχουν προβλέψεις ούτε εκτιμήσεις. Δημιουργία: Greece 2040, δωρεάν και ανεξάρτητο.",
+ "charts": [
+  {
+   "id": "rank-gdp-pps",
+   "title": "Η Αττική έχει το υψηλότερο κατά κεφαλήν ΑΕΠ (ΕΕ = 100) μεταξύ των 13 περιφερειών της Ελλάδας (2024)",
+   "png": "chart-rank-gdp-pps-el.png"
+  },
+  {
+   "id": "gdp-pps",
+   "title": "Κατά κεφαλήν ΑΕΠ στην Αττική: 96% του μέσου όρου της ΕΕ το 2024",
+   "png": "chart-gdp-pps-el.png"
+  },
+  {
+   "id": "jobs-by-sector",
+   "title": "Πού εργάζονται οι κάτοικοι της Αττικής",
+   "png": "chart-jobs-by-sector-el.png"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Eurostat nama_10r_2gdp",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+  },
+  {
+   "name": "Eurostat nama_10r_2gdp",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
+  },
+  {
+   "name": "Eurostat nama_10r_2gvagr",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gvagr/default/table"
+  },
+  {
+   "name": "Eurostat lfst_r_lfe2emprt",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table"
+  },
+  {
+   "name": "Eurostat lfst_r_lfu3rt",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfu3rt/default/table"
+  }
+ ],
+ "canonical": "https://greece2040.com/wire/g40-20261228-002/",
+ "pack_url": "https://greece2040.com/wire/g40-20261228-002/",
+ "published": "2026-12-28",
+ "updated": "2026-12-28T16:35:19+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Πηγή: Greece 2040 (greece2040.com), «Πού βρίσκεται η Αττική ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία», https://greece2040.com/wire/g40-20261228-002/, στοιχεία: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp; Eurostat nama_10r_2gvagr. Άδεια CC BY 4.0.",
+ "tags": {
+  "regions": [
+   "Attica"
+  ],
+  "sectors": [],
+  "countries": [],
+  "topics": [
+   "regions",
+   "economy",
+   "jobs",
+   "tourism"
+  ]
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20261228-002",
+   "rev": 1,
+   "ts": "2026-12-28T16:35:19+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "acb804d0851a2c0e"
+  }
+ ],
+ "lang": "el",
+ "source_item": "partner_test:chamber-region-attica",
+ "data_table": "rank-gdp-pps",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261228-002/el/\" title=\"Πού βρίσκεται η Αττική ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261228-002/\">Greece 2040</a>, Πού βρίσκεται η Αττική ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία. Στοιχεία: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261228-002/\"><img src=\"https://greece2040.com/wire/g40-20261228-002/chart-rank-gdp-pps-el.png\" alt=\"Πού βρίσκεται η Αττική ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261228-002/\">Greece 2040</a>, Πού βρίσκεται η Αττική ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία. Στοιχεία: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ }
+}

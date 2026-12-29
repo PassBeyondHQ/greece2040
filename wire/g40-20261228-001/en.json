@@ -1,0 +1,138 @@
+{
+ "asset_id": "g40-20261228-001",
+ "revision": 1,
+ "status": "live",
+ "kind": "partner_asset",
+ "headline": "Tech and startups in Greece: ten years of official numbers",
+ "intro": "Free to republish with credit: charts and the data behind them, from official sources (Eurostat, the Greece 2040 investment pipeline), for readers following tech and startups in Greece. The changes over time are simple arithmetic on the same official series.",
+ "findings": [
+  {
+   "text": "ICT specialists in Greece rose from 1.6% in 2015 to 2.5% in 2025 (% of total employment).",
+   "source": {
+    "name": "Eurostat isoc_sks_itspt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece spent 1.63% of GDP on research and development in 2025.",
+   "source": {
+    "name": "Eurostat rd_e_gerdtot via the Greece 2040 scorecard",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "The Greece 2040 investment pipeline lists 124 tech and startups projects and deals; 107 state a value, together €11.9bn.",
+   "source": {
+    "name": "Greece 2040 Open Investment Pipeline (official records, disclosed deals and news; values as stated)",
+    "url": "https://greece2040.com/pipeline/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece ranks 27th of 27 EU countries for ICT specialists.",
+   "source": {
+    "name": "Eurostat isoc_sks_itspt",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Greece ranks 24th of 27 EU countries for basic digital skills.",
+   "source": {
+    "name": "Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sk_dskl_i21/default/table"
+   },
+   "kind": "neutral",
+   "verified": true
+  }
+ ],
+ "method": "Official statistics, latest periods published on 2026-12-28; each finding and chart links its source. Rankings and changes over time are computed from the same official series; no forecasts, no estimates. Made by Greece 2040, free and independent.",
+ "charts": [
+  {
+   "id": "pipeline-regions",
+   "title": "Where the stated tech and startups investment is going",
+   "png": "chart-pipeline-regions-en.png"
+  },
+  {
+   "id": "ict-specialists",
+   "title": "ICT specialists: 2.5% of jobs in Greece in 2025 (EU 5.0%)",
+   "png": "chart-ict-specialists-en.png"
+  },
+  {
+   "id": "ict-rank",
+   "title": "Greece ranks 27th of 27 EU countries for ICT specialists",
+   "png": "chart-ict-rank-en.png"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Eurostat isoc_sks_itspt",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+  },
+  {
+   "name": "Eurostat rd_e_gerdtot via the Greece 2040 scorecard",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table"
+  },
+  {
+   "name": "Greece 2040 Open Investment Pipeline (official records, disclosed deals and news; values as stated)",
+   "url": "https://greece2040.com/pipeline/"
+  },
+  {
+   "name": "Eurostat isoc_sks_itspt",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+  },
+  {
+   "name": "Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sk_dskl_i21/default/table"
+  }
+ ],
+ "canonical": "https://greece2040.com/wire/g40-20261228-001/",
+ "pack_url": "https://greece2040.com/wire/g40-20261228-001/",
+ "published": "2026-12-28",
+ "updated": "2026-12-28T16:35:01+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Source: Greece 2040 (greece2040.com), \"Tech and startups in Greece: ten years of official numbers\", https://greece2040.com/wire/g40-20261228-001/, data: Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard; Eurostat isoc_sks_itspt; Eurostat rd_e_gerdtot via the Greece 2040 scorecard; Greece 2040 Open Investment Pipeline. Licence: CC BY 4.0.",
+ "tags": {
+  "regions": [],
+  "sectors": [
+   "tech-startups"
+  ],
+  "countries": [],
+  "topics": [
+   "tech-startups",
+   "skills",
+   "research",
+   "exports"
+  ]
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20261228-001",
+   "rev": 1,
+   "ts": "2026-12-28T16:35:01+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "26b2a3934ec06ec2"
+  }
+ ],
+ "lang": "en",
+ "source_item": "partner_test:analyst-sector-tech-startups",
+ "data_table": "pipeline-regions",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261228-001/\" title=\"Tech and startups in Greece: ten years of official numbers (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Chart: <a href=\"https://greece2040.com/wire/g40-20261228-001/\">Greece 2040</a>, Tech and startups in Greece: ten years of official numbers. Data: Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard; Eurostat isoc_sks_itspt; Eurostat rd_e_gerdtot via the Greece 2040 scorecard. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261228-001/\"><img src=\"https://greece2040.com/wire/g40-20261228-001/chart-pipeline-regions-en.png\" alt=\"Tech and startups in Greece: ten years of official numbers\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Chart: <a href=\"https://greece2040.com/wire/g40-20261228-001/\">Greece 2040</a>, Tech and startups in Greece: ten years of official numbers. Data: Eurostat isoc_sk_dskl_i21 via the Greece 2040 scorecard; Eurostat isoc_sks_itspt; Eurostat rd_e_gerdtot via the Greece 2040 scorecard. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ },
+ "langs": [
+  "en",
+  "el"
+ ]
+}

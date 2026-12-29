@@ -1,0 +1,37 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Greece 2040: Crete",
+ "home_page_url": "https://greece2040.com/wire/",
+ "feed_url": "https://greece2040.com/wire/feeds/el/region/crete.json",
+ "language": "el",
+ "authors": [
+  {
+   "name": "Greece 2040",
+   "url": "https://greece2040.com"
+  }
+ ],
+ "items": [
+  {
+   "id": "g40-20261228-004",
+   "url": "https://greece2040.com/wire/g40-20261228-004/el/",
+   "title": "Πού βρίσκεται η Κρήτη ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία",
+   "content_text": "Ελεύθερη αναδημοσίευση με αναφορά της πηγής: γραφήματα και τα δεδομένα πίσω από αυτά, από επίσημες πηγές (Eurostat), για όσους παρακολουθούν την Κρήτη και την οικονομία της. Η κατάταξη των περιφερειών και οι μεταβολές στον χρόνο προκύπτουν με απλές πράξεις στις ίδιες επίσημες χρονοσειρές. Η Κρήτη έχει το υψηλότερο ποσοστό απασχόλησης ανάμεσα στις 13 περιφέρειες της Ελλάδας (2025): 75,4%. Το ποσοστό απασχόλησης στην Κρήτη αυξήθηκε από 56,1% το 2015 σε 75,4% το 2025 (% των ατόμων ηλικίας 20–64 ετών). Το κατά κεφαλήν ΑΕΠ της Κρήτης ήταν το 2024 στο 60% του μέσου όρου της ΕΕ, σε μονάδες αγοραστικής δύναμης (ΜΑΔ) (Ελλάδα: 69%).",
+   "image": "https://greece2040.com/wire/g40-20261228-004/chart-rank-employment-el.png",
+   "date_published": "2026-12-28T00:00:00+00:00",
+   "date_modified": "2026-12-28T16:35:50+00:00",
+   "tags": [
+    "region:crete",
+    "topic:regions",
+    "topic:economy",
+    "topic:jobs",
+    "topic:tourism"
+   ],
+   "_greece2040": {
+    "revision": 1,
+    "status": "live",
+    "licence": "CC BY 4.0",
+    "attribution": "Πηγή: Greece 2040 (greece2040.com), «Πού βρίσκεται η Κρήτη ανάμεσα στις 13 περιφέρειες της Ελλάδας, με επίσημα στοιχεία», https://greece2040.com/wire/g40-20261228-004/, στοιχεία: Eurostat lfst_r_lfe2emprt; Eurostat lfst_r_lfu3rt; Eurostat nama_10r_2gdp; Eurostat nama_10r_2gvagr. Άδεια CC BY 4.0."
+   }
+  }
+ ]
+}
