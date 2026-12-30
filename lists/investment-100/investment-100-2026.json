@@ -719,6 +719,49 @@
    "rank": 14,
    "category": "investment",
    "category_label": "New investment",
+   "id": "55b4a226fe03",
+   "investor": "Emerald Development",
+   "parent": "",
+   "announced": "2026-12-29",
+   "completed": "",
+   "primary_sources": [],
+   "secondary_sources": [
+    {
+     "name": "bgnes.com",
+     "url": "http://www.bgnes.com/economy/crete-approves-500-million-tourism-complex-expected-to-double-local-population",
+     "date": "2026-12-29",
+     "kind": "news"
+    }
+   ],
+   "note": "",
+   "project": "Triopetra resort complex with five-star hotel, spa, conference centre, villas and apartments on about 120 hectares",
+   "title": "Emerald Development's €500m Triopetra tourism resort in Rethymno, Crete, gets environmental approval",
+   "type": "new facility",
+   "sector": "Hospitality & tourism",
+   "region": "Crete",
+   "location": "Triopetra, Rethymno",
+   "value_eur": 500000000.0,
+   "value_basis": "investment budget",
+   "value_quote": "A €500 million tourism project",
+   "value_url": "http://www.bgnes.com/economy/crete-approves-500-million-tourism-complex-expected-to-double-local-population",
+   "status": "approved",
+   "date": "2026-12-29",
+   "origin": "Cyprus",
+   "side": "foreign",
+   "sources": [
+    {
+     "name": "bgnes.com",
+     "url": "http://www.bgnes.com/economy/crete-approves-500-million-tourism-complex-expected-to-double-local-population",
+     "date": "2026-12-29",
+     "kind": "news"
+    }
+   ],
+   "earlier": []
+  },
+  {
+   "rank": 15,
+   "category": "investment",
+   "category_label": "New investment",
    "id": "58736120b7c5",
    "investor": "Ella Resorts (HIG Capital investment arm)",
    "parent": "",
@@ -771,7 +814,7 @@
    "earlier": []
   },
   {
-   "rank": 15,
+   "rank": 16,
    "category": "investment",
    "category_label": "New investment",
    "id": "db37f1606601",
@@ -839,7 +882,7 @@
    "earlier": []
   },
   {
-   "rank": 16,
+   "rank": 17,
    "category": "investment",
    "category_label": "New investment",
    "id": "36c6a75ec770",
@@ -882,7 +925,7 @@
    "earlier": []
   },
   {
-   "rank": 17,
+   "rank": 18,
    "category": "investment",
    "category_label": "New investment",
    "id": "541c0f992de5",
@@ -925,7 +968,7 @@
    "earlier": []
   },
   {
-   "rank": 18,
+   "rank": 19,
    "category": "investment",
    "category_label": "New investment",
    "id": "34385717dea3",
@@ -968,7 +1011,7 @@
    "earlier": []
   },
   {
-   "rank": 19,
+   "rank": 20,
    "category": "investment",
    "category_label": "New investment",
    "id": "c10991656eaf",
@@ -1011,7 +1054,7 @@
    "earlier": []
   },
   {
-   "rank": 20,
+   "rank": 21,
    "category": "investment",
    "category_label": "New investment",
    "id": "7a444797738b",
@@ -1054,7 +1097,7 @@
    "earlier": []
   },
   {
-   "rank": 21,
+   "rank": 22,
    "category": "investment",
    "category_label": "New investment",
    "id": "700338b9833b",
@@ -1097,7 +1140,7 @@
    "earlier": []
   },
   {
-   "rank": 22,
+   "rank": 23,
    "category": "investment",
    "category_label": "New investment",
    "id": "f43827acb7f0",
@@ -1176,7 +1219,7 @@
    "earlier": []
   },
   {
-   "rank": 23,
+   "rank": 24,
    "category": "investment",
    "category_label": "New investment",
    "id": "a499bdc820a1",
@@ -1219,7 +1262,7 @@
    "earlier": []
   },
   {
-   "rank": 24,
+   "rank": 25,
    "category": "investment",
    "category_label": "New investment",
    "id": "7451b91071c8",
@@ -1262,7 +1305,7 @@
    "earlier": []
   },
   {
-   "rank": 25,
+   "rank": 26,
    "category": "investment",
    "category_label": "New investment",
    "id": "cc36cb2d670c",
@@ -1317,7 +1360,7 @@
    "earlier": []
   },
   {
-   "rank": 26,
+   "rank": 27,
    "category": "investment",
    "category_label": "New investment",
    "id": "86b63286ea94",
@@ -1360,7 +1403,7 @@
    "earlier": []
   },
   {
-   "rank": 27,
+   "rank": 28,
    "category": "investment",
    "category_label": "New investment",
    "id": "b6c9d6524544",
@@ -1403,7 +1446,7 @@
    "earlier": []
   },
   {
-   "rank": 28,
+   "rank": 29,
    "category": "investment",
    "category_label": "New investment",
    "id": "7304443d6560",
@@ -1446,7 +1489,7 @@
    "earlier": []
   },
   {
-   "rank": 29,
+   "rank": 30,
    "category": "investment",
    "category_label": "New investment",
    "id": "6f9f818093ea",
@@ -1489,7 +1532,7 @@
    "earlier": []
   },
   {
-   "rank": 30,
+   "rank": 31,
    "category": "investment",
    "category_label": "New investment",
    "id": "260af3d61384",
@@ -1532,7 +1575,7 @@
    "earlier": []
   },
   {
-   "rank": 31,
+   "rank": 32,
    "category": "investment",
    "category_label": "New investment",
    "id": "9e6f37ca0a3d",
@@ -1575,7 +1618,7 @@
    "earlier": []
   },
   {
-   "rank": 32,
+   "rank": 33,
    "category": "investment",
    "category_label": "New investment",
    "id": "48364a858171",
@@ -1618,7 +1661,7 @@
    "earlier": []
   },
   {
-   "rank": 33,
+   "rank": 34,
    "category": "investment",
    "category_label": "New investment",
    "id": "fa6aaa39baf9",
@@ -1661,7 +1704,7 @@
    "earlier": []
   },
   {
-   "rank": 34,
+   "rank": 35,
    "category": "investment",
    "category_label": "New investment",
    "id": "b4f8c44d7e87",
@@ -1704,7 +1747,7 @@
    "earlier": []
   },
   {
-   "rank": 35,
+   "rank": 36,
    "category": "investment",
    "category_label": "New investment",
    "id": "b2e8ab6b166b",
@@ -1747,7 +1790,7 @@
    "earlier": []
   },
   {
-   "rank": 36,
+   "rank": 37,
    "category": "investment",
    "category_label": "New investment",
    "id": "668d9ad8c199",
@@ -1790,7 +1833,7 @@
    "earlier": []
   },
   {
-   "rank": 37,
+   "rank": 38,
    "category": "investment",
    "category_label": "New investment",
    "id": "5863692afa67",
@@ -1833,7 +1876,7 @@
    "earlier": []
   },
   {
-   "rank": 38,
+   "rank": 39,
    "category": "investment",
    "category_label": "New investment",
    "id": "5719980af7ca",
@@ -1876,7 +1919,7 @@
    "earlier": []
   },
   {
-   "rank": 39,
+   "rank": 40,
    "category": "investment",
    "category_label": "New investment",
    "id": "04d65e79f496",
@@ -1919,7 +1962,7 @@
    "earlier": []
   },
   {
-   "rank": 40,
+   "rank": 41,
    "category": "investment",
    "category_label": "New investment",
    "id": "648fb75a60ce",
@@ -1962,7 +2005,7 @@
    "earlier": []
   },
   {
-   "rank": 41,
+   "rank": 42,
    "category": "investment",
    "category_label": "New investment",
    "id": "dbdd87be67cd",
@@ -2005,7 +2048,7 @@
    "earlier": []
   },
   {
-   "rank": 42,
+   "rank": 43,
    "category": "investment",
    "category_label": "New investment",
    "id": "b0561ab7cee4",
@@ -2048,7 +2091,7 @@
    "earlier": []
   },
   {
-   "rank": 43,
+   "rank": 44,
    "category": "investment",
    "category_label": "New investment",
    "id": "e1ec94ad90dc",
@@ -2091,7 +2134,7 @@
    "earlier": []
   },
   {
-   "rank": 44,
+   "rank": 45,
    "category": "investment",
    "category_label": "New investment",
    "id": "0597c4e011fc",

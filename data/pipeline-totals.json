@@ -1,11 +1,11 @@
 {
  "licence": "Greece 2040 compilation, CC BY 4.0: free to use with credit to Greece 2040 (greece2040.com).",
  "source_terms": "Official records come from Diavgeia, TED, Enterprise Greece, Growthfund and Greece 2.0 and stay under those portals' own terms. News items are described in our own words with a link to the original report, which belongs to its publisher.",
- "generated": "2026-12-30T04:00:18Z",
+ "generated": "2026-12-30T05:20:53Z",
  "note": "Counts of merged projects and deals. Values are summed only within one value type (by_value_type): transaction prices, investment budgets, financing, tender estimates, contract values and recovery-fund budgets are different things and are never added together. Items without a stated value count in 'items' but add nothing. None of these sums is FDI, new cash or money spent.",
  "all": {
-  "items": 1405,
-  "with_value": 989
+  "items": 1410,
+  "with_value": 994
  },
  "by_value_type": {
   "transaction_done": {
@@ -26,8 +26,8 @@
    "label": "Announced or approved private investment budgets",
    "is": "the budget a company or a decision states for a plan or project",
    "is_not": "money already invested, FDI or national investment; budgets are spent over years, if at all",
-   "items": 73,
-   "stated_value_eur": 35652087113.8
+   "items": 74,
+   "stated_value_eur": 36152087113.8
   },
   "financing": {
    "label": "Financing for private projects",
@@ -40,15 +40,15 @@
    "label": "Public tenders: estimated values",
    "is": "the public buyer's estimate before bidding, excluding VAT",
    "is_not": "a contract or a payment",
-   "items": 138,
-   "stated_value_eur": 28624899902.539993
+   "items": 140,
+   "stated_value_eur": 29615999902.539993
   },
   "contract": {
    "label": "Awarded or signed public contracts and concessions",
    "is": "the value of the contract or concession, excluding VAT on TED",
    "is_not": "payments made: contracts are paid over their life",
-   "items": 346,
-   "stated_value_eur": 44852165466.49999
+   "items": 348,
+   "stated_value_eur": 44931656699.28999
   },
   "rrf": {
    "label": "Recovery-fund (Greece 2.0) project budgets",
@@ -59,8 +59,8 @@
   }
  },
  "private": {
-  "items": 509,
-  "with_value": 132,
+  "items": 510,
+  "with_value": 133,
   "by_value_type": {
    "transaction_done": {
     "label": "Signed or completed private transactions",
@@ -80,8 +80,8 @@
     "label": "Announced or approved private investment budgets",
     "is": "the budget a company or a decision states for a plan or project",
     "is_not": "money already invested, FDI or national investment; budgets are spent over years, if at all",
-    "items": 73,
-    "stated_value_eur": 35652087113.8
+    "items": 74,
+    "stated_value_eur": 36152087113.8
    },
    "financing": {
     "label": "Financing for private projects",
@@ -133,13 +133,13 @@
     "items": 25,
     "with_value": 9
    },
+   "Hospitality & tourism": {
+    "items": 124,
+    "with_value": 26
+   },
    "Real estate": {
     "items": 51,
     "with_value": 18
-   },
-   "Hospitality & tourism": {
-    "items": 123,
-    "with_value": 25
    },
    "Financial services": {
     "items": 13,
@@ -200,8 +200,8 @@
     "with_value": 9
    },
    "Crete": {
-    "items": 33,
-    "with_value": 8
+    "items": 34,
+    "with_value": 9
    },
    "Central Greece": {
     "items": 74,
@@ -254,8 +254,8 @@
     "with_value": 8
    },
    "Foreign": {
-    "items": 25,
-    "with_value": 12
+    "items": 26,
+    "with_value": 13
    }
   },
   "by_type": {
@@ -272,8 +272,8 @@
     "with_value": 6
    },
    "new facility": {
-    "items": 40,
-    "with_value": 12
+    "items": 41,
+    "with_value": 13
    },
    "strategic investment": {
     "items": 86,
@@ -341,13 +341,13 @@
     "items": 32,
     "with_value": 10
    },
+   "approved": {
+    "items": 251,
+    "with_value": 29
+   },
    "signed": {
     "items": 29,
     "with_value": 15
-   },
-   "approved": {
-    "items": 250,
-    "with_value": 28
    },
    "under construction": {
     "items": 22,
@@ -368,8 +368,8 @@
   }
  },
  "public": {
-  "items": 896,
-  "with_value": 857,
+  "items": 900,
+  "with_value": 861,
   "by_value_type": {
    "transaction_done": {
     "label": "Signed or completed private transactions",
@@ -403,15 +403,15 @@
     "label": "Public tenders: estimated values",
     "is": "the public buyer's estimate before bidding, excluding VAT",
     "is_not": "a contract or a payment",
-    "items": 138,
-    "stated_value_eur": 28624899902.539993
+    "items": 140,
+    "stated_value_eur": 29615999902.539993
    },
    "contract": {
     "label": "Awarded or signed public contracts and concessions",
     "is": "the value of the contract or concession, excluding VAT on TED",
     "is_not": "payments made: contracts are paid over their life",
-    "items": 346,
-    "stated_value_eur": 44852165466.49999
+    "items": 348,
+    "stated_value_eur": 44931656699.28999
    },
    "rrf": {
     "label": "Recovery-fund (Greece 2.0) project budgets",
@@ -423,74 +423,74 @@
   },
   "by_sector": {
    "Transport & infrastructure": {
-    "items": 149,
-    "with_value": 146
+    "items": 148,
+    "with_value": 145
    },
    "Public services": {
-    "items": 183,
-    "with_value": 177
+    "items": 185,
+    "with_value": 179
    },
    "Energy": {
-    "items": 56,
-    "with_value": 56
+    "items": 55,
+    "with_value": 55
    },
    "Health & pharma": {
-    "items": 84,
-    "with_value": 84
+    "items": 83,
+    "with_value": 83
    },
    "Defence": {
-    "items": 16,
-    "with_value": 12
+    "items": 18,
+    "with_value": 14
    },
    "Water & waste": {
-    "items": 67,
-    "with_value": 64
-   },
-   "Tech & data centres": {
-    "items": 101,
-    "with_value": 96
+    "items": 71,
+    "with_value": 68
    },
    "Real estate": {
-    "items": 31,
-    "with_value": 28
+    "items": 38,
+    "with_value": 34
+   },
+   "Tech & data centres": {
+    "items": 93,
+    "with_value": 88
    },
    "Other": {
     "items": 105,
     "with_value": 105
    },
-   "Ports & shipping": {
-    "items": 49,
-    "with_value": 37
-   },
    "Agri-food": {
-    "items": 17,
-    "with_value": 17
+    "items": 19,
+    "with_value": 19
    },
-   "Financial services": {
-    "items": 8,
-    "with_value": 8
+   "Ports & shipping": {
+    "items": 48,
+    "with_value": 36
    },
    "Industry & manufacturing": {
-    "items": 7,
+    "items": 8,
     "with_value": 7
    },
+   "Financial services": {
+    "items": 6,
+    "with_value": 6
+   },
    "Hospitality & tourism": {
-    "items": 16,
-    "with_value": 14
+    "items": 17,
+    "with_value": 16
    },
    "Logistics": {
     "items": 2,
     "with_value": 2
    },
    "Retail & consumer": {
-    "items": 5,
+    "items": 4,
     "with_value": 4
    }
   },
   "by_region": {
    "Attica": {
-    "items": 326,
-    "with_value": 311
+    "items": 328,
+    "with_value": 313
    },
    "Not stated": {
     "items": 240,
@@ -508,13 +508,13 @@
     "items": 57,
     "with_value": 54
    },
+   "South Aegean": {
+    "items": 27,
+    "with_value": 27
+   },
    "Crete": {
     "items": 21,
     "with_value": 21
-   },
-   "South Aegean": {
-    "items": 26,
-    "with_value": 26
    },
    "Eastern Macedonia and Thrace": {
     "items": 23,
@@ -533,8 +533,8 @@
     "with_value": 13
    },
    "Epirus": {
-    "items": 9,
-    "with_value": 9
+    "items": 10,
+    "with_value": 10
    },
    "Ionian Islands": {
     "items": 10,
@@ -555,12 +555,12 @@
   },
   "by_origin": {
    "Origin not stated": {
-    "items": 690,
-    "with_value": 655
+    "items": 693,
+    "with_value": 658
    },
    "Greek": {
-    "items": 195,
-    "with_value": 192
+    "items": 196,
+    "with_value": 193
    },
    "Greek and foreign": {
     "items": 2,
@@ -573,8 +573,8 @@
   },
   "by_type": {
    "public contract": {
-    "items": 423,
-    "with_value": 408
+    "items": 426,
+    "with_value": 411
    },
    "RRF project": {
     "items": 373,
@@ -592,6 +592,10 @@
     "items": 1,
     "with_value": 1
    },
+   "investment plan": {
+    "items": 1,
+    "with_value": 1
+   },
    "acquisition": {
     "items": 1,
     "with_value": 0
@@ -599,16 +603,16 @@
   },
   "by_status": {
    "awarded": {
-    "items": 352,
-    "with_value": 341
+    "items": 353,
+    "with_value": 342
    },
    "tender": {
-    "items": 160,
-    "with_value": 136
+    "items": 162,
+    "with_value": 138
    },
    "approved": {
-    "items": 373,
-    "with_value": 373
+    "items": 374,
+    "with_value": 374
    },
    "signed": {
     "items": 7,

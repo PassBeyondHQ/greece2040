@@ -25,7 +25,7 @@
  "excluded": {
   "flagged": 912,
   "flagged_eur": 5930456362681.28,
-  "ted_twins": 2800,
+  "ted_twins": 2798,
   "ted_notices": 10348,
   "cancelled": 4808,
   "amendments": 4792,
@@ -33,7 +33,7 @@
   "personal": 773,
   "frameworks": 280,
   "withheld_winners": 16178,
-  "revised": 6032,
+  "revised": 6036,
   "credit": 254,
   "central_unplaced": 1172
  },
@@ -45,9 +45,9 @@
     "acts_fetched": 60577
    },
    "notice": {
-    "days_ok": 364,
+    "days_ok": 363,
     "days_total": 364,
-    "acts_fetched": 18425
+    "acts_fetched": 18291
    },
    "auction": {
     "days_ok": 364,
