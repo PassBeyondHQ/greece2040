@@ -76,6 +76,29 @@
    }
   },
   {
+   "id": "kimdis:26AWRD020551344",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020551344",
+   "title": "€3.0m award: 2024-Έγκριση του 4ου ΑΠΕ Τακτοποιητικού της Αρχικής Σύμβασης και του 1ου ΑΠΕ Τακτοποιητικού της 1ης Συμπληρωματικής Σύμβασης Εργασιών (1η Σ.",
+   "content_text": "Region of Central Macedonia. (Central Macedonia), 2026-12-22. Value €3.0m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020551344 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Central Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 3049595.5,
+    "kind": "award",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΚΕΝΤΡΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
+    "region": "EL52",
+    "municipality": null,
+    "sector": "infrastructure",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26AWRD020543278",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020543278",
@@ -141,75 +164,6 @@
     "sector": "other",
     "funding": [
      "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020450543",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020450543",
-   "title": "€4.6m contract: 2026/18 IPIROTIKI FACILITY SERVICES AE Υπηρεσιών Καθαριότητας",
-   "content_text": "AHEPA University General Hospital of Thessaloniki (Central Macedonia), 2026-12-15. Value €4.6m excluding VAT. Contractor: IPIROTIKI FACILITY SERVICES AE. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020450543 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "water_waste",
-    "Central Macedonia"
-   ],
-   "_radar": {
-    "value_eur": 4629868.8,
-    "kind": "contract",
-    "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΑΚΟ ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ ΑΧΕΠΑ",
-    "region": "EL52",
-    "municipality": null,
-    "sector": "water_waste",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020453662",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020453662",
-   "title": "€3.0m contract: «Ανέγερση δύο κτιριακών υποδομών για Στέγες Υποστηριζόμενης Διαβίωσης (Σ.Υ.Δ.) στον Δήμο Θέρμης της Ιεράς Μητρόπολης Θεσσαλονίκης»",
-   "content_text": "ΑΝΑΠΤΥΞΙΑΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΚΕΝΤΡΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ Α.Ε. (Central Macedonia), 2026-12-15. Value €3.0m excluding VAT. Contractor: ΣΤΑΤ ΑΝΩΝΥΜΗ ΤΕΧΝΙΚΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020453662 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "health",
-    "Central Macedonia"
-   ],
-   "_radar": {
-    "value_eur": 2983870.94,
-    "kind": "contract",
-    "buyer": "ΑΝΑΠΤΥΞΙΑΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΚΕΝΤΡΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ Α.Ε.",
-    "region": "EL52",
-    "municipality": null,
-    "sector": "health",
-    "funding": [
-     "espa"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020483368",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020483368",
-   "title": "€1.7m award: ΠΡΟΜΗΘΕΙΑ ΚΑΥΣΙΜΩΝ ΚΑΙ ΕΛΑΙΟΛΙΠΑΝΤΙΚΩΝ- ΠΡΟΣΘΕΤΩΝ",
-   "content_text": "Municipality of Pavlos Melas (Central Macedonia), 2026-12-15. Value €1.7m excluding VAT. Contractor: ΕΛΛΗΝΙΚΑ ΚΑΥΣΙΜΑ ΟΡΥΚΤΕΛΑΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020483368 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "other",
-    "Central Macedonia"
-   ],
-   "_radar": {
-    "value_eur": 1722874.5,
-    "kind": "award",
-    "buyer": "ΔΗΜΟΣ ΠΑΥΛΟΥ ΜΕΛΑ",
-    "region": "EL52",
-    "municipality": "Παύλου Μελά",
-    "sector": "other",
-    "funding": [
-     "not_stated"
     ]
    }
   }

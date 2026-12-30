@@ -30,6 +30,29 @@
    }
   },
   {
+   "id": "kimdis:26AWRD020561017",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020561017",
+   "title": "€2.2m award: Η Αριθ.2052/2026 Απόφαση της ΠΕΠ για την ανάθεση του έργου \"ΑΠΟΚΑΤΑΣΤΑΣΗ ΒΛΑΒΩΝ ΕΠΑΡΧΙΑΚΗΣ ΟΔΟΥ ΑΠΟ ΑΛΕΥΡΑΔΑ ΠΡΟΣ ΤΡΙΚΛΙΝΟ ΤΟΥ ΔΗΜΟΥ ΑΜΦΙΛΟΧ",
+   "content_text": "Region of Western Greece (Western Greece), 2026-12-28. Value €2.2m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020561017 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Western Greece"
+   ],
+   "_radar": {
+    "value_eur": 2192722.58,
+    "kind": "award",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ",
+    "region": "EL63",
+    "municipality": null,
+    "sector": "infrastructure",
+    "funding": [
+     "espa"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26AWRD020550026",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020550026",
@@ -42,6 +65,29 @@
    ],
    "_radar": {
     "value_eur": 1887355.45,
+    "kind": "award",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ",
+    "region": "EL63",
+    "municipality": null,
+    "sector": "infrastructure",
+    "funding": [
+     "espa"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020561157",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020561157",
+   "title": "€1.9m award: Η Αριθ.2054/2026 Απόφαση της ΠΕΠ για την ανάθεση του έργου: «ΑΡΣΗ ΚΑΤΑΠΤΩΣΕΩΝ ΚΑΙ ΑΠΟΚΑΤΑΣΤΑΣΗ ΚΑΘΙΖΗΣΗΣ ΟΔΟΣΤΡΩΜΑΤΟΣ ΣΤΗΝ Ε.Ο. ΠΑΤΡΩΝ – ΤΡΙ",
+   "content_text": "Region of Western Greece (Western Greece), 2026-12-28. Value €1.9m excluding VAT. Contractor: ΤΡΙΧΩΝΙΣ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020561157 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Western Greece"
+   ],
+   "_radar": {
+    "value_eur": 1855758.14,
     "kind": "award",
     "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ",
     "region": "EL63",
@@ -145,6 +191,29 @@
    }
   },
   {
+   "id": "kimdis:26AWRD020551344",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020551344",
+   "title": "€3.0m award: 2024-Έγκριση του 4ου ΑΠΕ Τακτοποιητικού της Αρχικής Σύμβασης και του 1ου ΑΠΕ Τακτοποιητικού της 1ης Συμπληρωματικής Σύμβασης Εργασιών (1η Σ.",
+   "content_text": "Region of Central Macedonia. (Central Macedonia), 2026-12-22. Value €3.0m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020551344 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Central Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 3049595.5,
+    "kind": "award",
+    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΚΕΝΤΡΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
+    "region": "EL52",
+    "municipality": null,
+    "sector": "infrastructure",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26SYMV020509824",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020509824",
@@ -210,98 +279,6 @@
     "sector": "infrastructure",
     "funding": [
      "espa"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020489642",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020489642",
-   "title": "€1.8m award: Αρ.1988/2026 απόφαση ΠΕΠ-«Αποκατάσταση βλαβών από θεομηνίες (πλημμύρες) Ιανουαρίου - Φεβρουαρίου έτους 2026 στο επαρχιακό οδικό δίκτυο εντός",
-   "content_text": "Region of Western Greece (Western Greece), 2026-12-15. Value €1.8m excluding VAT. Contractor: «ΑΝΔΡΕΑΣ ΚΑΙ ΘΕΜΙΣΤΟΚΛΗΣ ΝΙΚΙΑ ΝΙΚΟΛΕΤΟΠΟΥΛΟΙ ΑΝΩΝΥΜΗ ΒΙΟΜΗΧΑΝΙΚΗ ΕΜΠΟΡΙΚΗ ΤΕΧΝΙΚΗ ΕΤΑΙΡΕΙΑ». Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020489642 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "infrastructure",
-    "Western Greece"
-   ],
-   "_radar": {
-    "value_eur": 1824521.11,
-    "kind": "award",
-    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ",
-    "region": "EL63",
-    "municipality": null,
-    "sector": "infrastructure",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020490673",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020490673",
-   "title": "€1.8m award: Αρ. 1990/2026 απόφαση ΠΕΠ-«Αποκατάσταση βλαβών από θεομηνίες (πλημμύρες) Ιανουαρίου - Φεβρουαρίου έτους 2026 στο επαρχιακό οδικό δίκτυο εντό",
-   "content_text": "Region of Western Greece (Western Greece), 2026-12-15. Value €1.8m excluding VAT. Contractor: ΔΟΞΑ ΑΒΕΤΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020490673 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "infrastructure",
-    "Western Greece"
-   ],
-   "_radar": {
-    "value_eur": 1770094.8,
-    "kind": "award",
-    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ",
-    "region": "EL63",
-    "municipality": null,
-    "sector": "infrastructure",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020490453",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020490453",
-   "title": "€1.5m award: Αρ. 1989/2026 απόφαση ΠΕΠ-\"«Αποκατάσταση Βλαβών από Θεομηνίες (Πλημμύρες) Ιανουάριου- Φεβρουάριου Έτους 2026 στο Επαρχιακό Οδικό Δίκτυο εντό",
-   "content_text": "Region of Western Greece (Western Greece), 2026-12-15. Value €1.5m excluding VAT. Contractor: ΔΙΑΣΤΑΣΗ ΤΕΧΝΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ με δ.τ. ΔΙΑΣΤΑΣΗ Α.Τ.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020490453 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "infrastructure",
-    "Western Greece"
-   ],
-   "_radar": {
-    "value_eur": 1491273.85,
-    "kind": "award",
-    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ",
-    "region": "EL63",
-    "municipality": null,
-    "sector": "infrastructure",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020451694",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451694",
-   "title": "€1.4m contract: ΣΥΜΒΑΣΗ ΕΡΓΟΥ: ΑΠΟΚΑΤΑΣΤΑΣΗ ΖΗΜΙΩΝ ΠΟΥ ΠΡΟΚΛΗΘΗΚΑΝ ΑΠΟ ΤΑ ΠΛΗΜΜΥΡΙΚΑ ΦΑΙΝΟΜΕΝΑ ΤΟΥ ΦΕΒΡΟΥΑΡΙΟΥ 2026",
-   "content_text": "Municipality of Olympia (Western Greece), 2026-12-15. Value €1.4m excluding VAT. Contractor: ΤΡΙΧΩΝΙΣ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020451694 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "infrastructure",
-    "Western Greece"
-   ],
-   "_radar": {
-    "value_eur": 1436583.88,
-    "kind": "contract",
-    "buyer": "ΔΗΜΟΣ ΑΡΧΑΙΑΣ ΟΛΥΜΠΙΑΣ",
-    "region": "EL63",
-    "municipality": "Αρχαίας Ολυμπίας",
-    "sector": "infrastructure",
-    "funding": [
-     "not_stated"
     ]
    }
   }

@@ -74,29 +74,6 @@
      "not_stated"
     ]
    }
-  },
-  {
-   "id": "kimdis:26SYMV020442920",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020442920",
-   "title": "€1.1m contract: Προμήθεια υγρών καυσίμων θέρμανσης και κίνησης για τις ανάγκες του Πανεπιστημίου Δυτ. Μακεδονίας στη Φλώρινα για τα έτη 2027-2029",
-   "content_text": "University of Western Macedonia (Western Macedonia), 2026-12-15. Value €1.1m excluding VAT. Contractor: ΡΑΣΠΟΠΤΣΗΣ ΠΑΝΤ. ΝΙΚΟΛΑΟΣ ΕΠΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020442920 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "other",
-    "Western Macedonia"
-   ],
-   "_radar": {
-    "value_eur": 1077526.33,
-    "kind": "contract",
-    "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
-    "region": "EL53",
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "regular_budget"
-    ]
-   }
   }
  ]
 }

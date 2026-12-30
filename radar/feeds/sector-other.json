@@ -467,6 +467,29 @@
    }
   },
   {
+   "id": "kimdis:26AWRD020551294",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020551294",
+   "title": "€1.5m award: ΑΠΟΦΑΣΗ ΚΑΤΑΚΥΡΩΣΗΣ ΠΡΟΜΗΘΕΙΑΣ 15 ΑΣΘΕΝΟΦΟΡΩΝ-ΟΧΗΜΑΤΩΝ ΠΕΡΙΦ. ΗΠΕΊΡΟΥ",
+   "content_text": "6th Health District of Peloponnese, Ionian Islands, Epirus & Western Greece (Epirus), 2026-12-17. Value €1.5m excluding VAT. Contractor: STAR AUTOMOTIVE ΕΛΛΑΣ ΜΟΝΟΠΡΟΣΩΠΗ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020551294 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-17T12:00:00Z",
+   "tags": [
+    "other",
+    "Epirus"
+   ],
+   "_radar": {
+    "value_eur": 1537500.0,
+    "kind": "award",
+    "buyer": "6Η ΔΥΠΕ ΠΕΛΛΟΠΟΝΗΣΟΥ ΙΟΝΙΩΝ, ΗΠΕΙΡΟΥ & ΔΥΤ.ΕΛΛΑΔΑΣ",
+    "region": "EL54",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26SYMV020472396",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020472396",
@@ -582,6 +605,29 @@
    }
   },
   {
+   "id": "kimdis:26AWRD020550776",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020550776",
+   "title": "€1.3m award: ΠΡΟΜΗΘΕΙΑ ΚΑΥΣΙΜΩΝ (ΠΕΤΡΕΛΑΙΟ ΚΙΝΗΣΗΣ, ΒΕΝΖΙΝΗ ΑΜΟΛΥΒΔΗ, ΠΕΤΡΕΛΑΙΟ ΘΕΡΜΑΝΣΗΣ) ΤΟΥ ΔΗΜΟΥ ΕΛΑΣΣΟΝΑΣ ΚΑΙ ΠΡΟΜΗΘΕΙΑ ΠΕΤΡΕΛΑΙΟΥ ΚΙΝΗΣΗΣ ΚΑΙ ΑΜΟΛΥ",
+   "content_text": "Municipality of Elassona (Thessaly), 2026-12-16. Value €1.3m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020550776 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "other",
+    "Thessaly"
+   ],
+   "_radar": {
+    "value_eur": 1284780.0,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΣ ΕΛΑΣΣΟΝΑΣ",
+    "region": "EL61",
+    "municipality": "Ελασσόνας",
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26SYMV020465468",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020465468",
@@ -601,75 +647,6 @@
     "sector": "other",
     "funding": [
      "own_funds"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020483368",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020483368",
-   "title": "€1.7m award: ΠΡΟΜΗΘΕΙΑ ΚΑΥΣΙΜΩΝ ΚΑΙ ΕΛΑΙΟΛΙΠΑΝΤΙΚΩΝ- ΠΡΟΣΘΕΤΩΝ",
-   "content_text": "Municipality of Pavlos Melas (Central Macedonia), 2026-12-15. Value €1.7m excluding VAT. Contractor: ΕΛΛΗΝΙΚΑ ΚΑΥΣΙΜΑ ΟΡΥΚΤΕΛΑΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020483368 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "other",
-    "Central Macedonia"
-   ],
-   "_radar": {
-    "value_eur": 1722874.5,
-    "kind": "award",
-    "buyer": "ΔΗΜΟΣ ΠΑΥΛΟΥ ΜΕΛΑ",
-    "region": "EL52",
-    "municipality": "Παύλου Μελά",
-    "sector": "other",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020470131",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020470131",
-   "title": "€1.7m award: Απόφαση Κατακύρωσης για τον Διεθνή Ηλεκτρονικό Διαγωνισμό μέσω ΕΣΗΔΗΣ(Α/Α 481064,1), για το έργο με τίτλο «Παροχή υπηρεσιών υποστήριξης ,παρ",
-   "content_text": "Ministry of the Interior (Attica), 2026-12-15. Value €1.7m excluding VAT. Contractor: BRIGHT BUSINESS SOLUTION ΜΟΝΟΠΡΟΣΩΠΗ A.E. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020470131 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "other",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 1694238.0,
-    "kind": "award",
-    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΣΩΤΕΡΙΚΩΝ",
-    "region": "EL30",
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020442920",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020442920",
-   "title": "€1.1m contract: Προμήθεια υγρών καυσίμων θέρμανσης και κίνησης για τις ανάγκες του Πανεπιστημίου Δυτ. Μακεδονίας στη Φλώρινα για τα έτη 2027-2029",
-   "content_text": "University of Western Macedonia (Western Macedonia), 2026-12-15. Value €1.1m excluding VAT. Contractor: ΡΑΣΠΟΠΤΣΗΣ ΠΑΝΤ. ΝΙΚΟΛΑΟΣ ΕΠΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020442920 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "other",
-    "Western Macedonia"
-   ],
-   "_radar": {
-    "value_eur": 1077526.33,
-    "kind": "contract",
-    "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
-    "region": "EL53",
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "regular_budget"
     ]
    }
   }

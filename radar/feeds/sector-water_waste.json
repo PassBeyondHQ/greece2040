@@ -235,52 +235,6 @@
      "regular_budget"
     ]
    }
-  },
-  {
-   "id": "kimdis:26SYMV020450543",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020450543",
-   "title": "€4.6m contract: 2026/18 IPIROTIKI FACILITY SERVICES AE Υπηρεσιών Καθαριότητας",
-   "content_text": "AHEPA University General Hospital of Thessaloniki (Central Macedonia), 2026-12-15. Value €4.6m excluding VAT. Contractor: IPIROTIKI FACILITY SERVICES AE. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020450543 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "water_waste",
-    "Central Macedonia"
-   ],
-   "_radar": {
-    "value_eur": 4629868.8,
-    "kind": "contract",
-    "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΑΚΟ ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ ΑΧΕΠΑ",
-    "region": "EL52",
-    "municipality": null,
-    "sector": "water_waste",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020458229",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020458229",
-   "title": "€2.9m award: ΑΠΟΣΠΑΣΜΑ ΠΡΑΚΤΙΚΟΥ 55, 55η ΤΑΚΤΙΚΗ ΣΥΝΕΔΡΙΑΣΗ ΤΗΣ ΠΕΡΙΦΕΡΕΙΑΚΗΣ ΕΠΙΤΡΟΠΗΣ ΤΗΣ ΠΕΡΙΦΕΡΕΙΑΣ ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ",
-   "content_text": "Region of Western Greece (Western Greece), 2026-12-15. Value €2.9m excluding VAT. Contractor: Β. ΒΛΑΣΤΑΡΑΣ Α.Τ.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020458229 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "water_waste",
-    "Western Greece"
-   ],
-   "_radar": {
-    "value_eur": 2890107.85,
-    "kind": "award",
-    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ",
-    "region": "EL63",
-    "municipality": null,
-    "sector": "water_waste",
-    "funding": [
-     "not_stated"
-    ]
-   }
   }
  ]
 }
