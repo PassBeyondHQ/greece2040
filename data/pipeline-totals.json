@@ -1,11 +1,11 @@
 {
  "licence": "Greece 2040 compilation, CC BY 4.0: free to use with credit to Greece 2040 (greece2040.com).",
  "source_terms": "Official records come from Diavgeia, TED, Enterprise Greece, Growthfund and Greece 2.0 and stay under those portals' own terms. News items are described in our own words with a link to the original report, which belongs to its publisher.",
- "generated": "2026-12-31T04:00:57Z",
+ "generated": "2026-12-31T05:20:29Z",
  "note": "Counts of merged projects and deals. Values are summed only within one value type (by_value_type): transaction prices, investment budgets, financing, tender estimates, contract values and recovery-fund budgets are different things and are never added together. Items without a stated value count in 'items' but add nothing. None of these sums is FDI, new cash or money spent.",
  "all": {
-  "items": 1410,
-  "with_value": 994
+  "items": 1411,
+  "with_value": 995
  },
  "by_value_type": {
   "transaction_done": {
@@ -40,15 +40,15 @@
    "label": "Public tenders: estimated values",
    "is": "the public buyer's estimate before bidding, excluding VAT",
    "is_not": "a contract or a payment",
-   "items": 140,
-   "stated_value_eur": 29615999902.539993
+   "items": 142,
+   "stated_value_eur": 29734989902.539993
   },
   "contract": {
    "label": "Awarded or signed public contracts and concessions",
    "is": "the value of the contract or concession, excluding VAT on TED",
    "is_not": "payments made: contracts are paid over their life",
-   "items": 348,
-   "stated_value_eur": 44931656699.28999
+   "items": 347,
+   "stated_value_eur": 44921666699.28999
   },
   "rrf": {
    "label": "Recovery-fund (Greece 2.0) project budgets",
@@ -368,8 +368,8 @@
   }
  },
  "public": {
-  "items": 900,
-  "with_value": 861,
+  "items": 901,
+  "with_value": 862,
   "by_value_type": {
    "transaction_done": {
     "label": "Signed or completed private transactions",
@@ -403,15 +403,15 @@
     "label": "Public tenders: estimated values",
     "is": "the public buyer's estimate before bidding, excluding VAT",
     "is_not": "a contract or a payment",
-    "items": 140,
-    "stated_value_eur": 29615999902.539993
+    "items": 142,
+    "stated_value_eur": 29734989902.539993
    },
    "contract": {
     "label": "Awarded or signed public contracts and concessions",
     "is": "the value of the contract or concession, excluding VAT on TED",
     "is_not": "payments made: contracts are paid over their life",
-    "items": 348,
-    "stated_value_eur": 44931656699.28999
+    "items": 347,
+    "stated_value_eur": 44921666699.28999
    },
    "rrf": {
     "label": "Recovery-fund (Greece 2.0) project budgets",
@@ -423,8 +423,8 @@
   },
   "by_sector": {
    "Transport & infrastructure": {
-    "items": 148,
-    "with_value": 145
+    "items": 149,
+    "with_value": 146
    },
    "Public services": {
     "items": 185,
@@ -489,8 +489,8 @@
   },
   "by_region": {
    "Attica": {
-    "items": 328,
-    "with_value": 313
+    "items": 329,
+    "with_value": 314
    },
    "Not stated": {
     "items": 240,
@@ -559,8 +559,8 @@
     "with_value": 658
    },
    "Greek": {
-    "items": 196,
-    "with_value": 193
+    "items": 197,
+    "with_value": 194
    },
    "Greek and foreign": {
     "items": 2,
@@ -573,8 +573,8 @@
   },
   "by_type": {
    "public contract": {
-    "items": 426,
-    "with_value": 411
+    "items": 427,
+    "with_value": 412
    },
    "RRF project": {
     "items": 373,
@@ -607,12 +607,12 @@
     "with_value": 342
    },
    "tender": {
-    "items": 162,
-    "with_value": 138
+    "items": 163,
+    "with_value": 139
    },
    "approved": {
-    "items": 374,
-    "with_value": 374
+    "items": 373,
+    "with_value": 373
    },
    "signed": {
     "items": 7,
@@ -627,8 +627,8 @@
     "with_value": 1
    },
    "announced": {
-    "items": 1,
-    "with_value": 1
+    "items": 2,
+    "with_value": 2
    }
   }
  },
