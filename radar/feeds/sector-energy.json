@@ -5,5 +5,29 @@
  "feed_url": "https://greece2040.com/radar/feeds/sector-energy.json",
  "language": "en",
  "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
- "items": []
+ "items": [
+  {
+   "id": "kimdis:26AWRD020572270",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020572270",
+   "title": "€11.9m award: ΔΕΑ-42344 «Προμήθεια υλικών και πλήρης κατασκευή της Εναέριας Γ.Μ. 150kV Υ/Σ ΣΦΗΚΙΑΣ – ΤΑΠ ΑΙΓΙΝΙΟΥ, Εγκατάσταση Αγωγού Προστασίας τύπου OPG",
+   "content_text": "ADMIE S.A. (Independent Power Transmission Operator) (National / not stated), 2026-12-29. Value €11.9m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020572270 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-29T12:00:00Z",
+   "tags": [
+    "energy",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 11924980.0,
+    "kind": "award",
+    "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ ΑΔΜΗΕ ΑΕ",
+    "region": null,
+    "municipality": null,
+    "sector": "energy",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  }
+ ]
 }

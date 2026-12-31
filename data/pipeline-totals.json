@@ -1,7 +1,7 @@
 {
  "licence": "Greece 2040 compilation, CC BY 4.0: free to use with credit to Greece 2040 (greece2040.com).",
  "source_terms": "Official records come from Diavgeia, TED, Enterprise Greece, Growthfund and Greece 2.0 and stay under those portals' own terms. News items are described in our own words with a link to the original report, which belongs to its publisher.",
- "generated": "2026-12-30T05:20:53Z",
+ "generated": "2026-12-31T04:00:57Z",
  "note": "Counts of merged projects and deals. Values are summed only within one value type (by_value_type): transaction prices, investment budgets, financing, tender estimates, contract values and recovery-fund budgets are different things and are never added together. Items without a stated value count in 'items' but add nothing. None of these sums is FDI, new cash or money spent.",
  "all": {
   "items": 1410,

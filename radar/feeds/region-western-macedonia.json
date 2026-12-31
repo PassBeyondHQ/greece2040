@@ -51,29 +51,6 @@
      "not_stated"
     ]
    }
-  },
-  {
-   "id": "kimdis:26AWRD020518892",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020518892",
-   "title": "€1.5m award: παροχή υπηρεσιών καθαριότητας του Πανεπιστημίου Δυτ. Μακεδονίας σε Κοζάνη & Φλώρινα, για χρονικό διάστημα τριών ετών",
-   "content_text": "University of Western Macedonia (Western Macedonia), 2026-12-16. Value €1.5m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020518892 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "water_waste",
-    "Western Macedonia"
-   ],
-   "_radar": {
-    "value_eur": 1452156.5,
-    "kind": "award",
-    "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
-    "region": "EL53",
-    "municipality": null,
-    "sector": "water_waste",
-    "funding": [
-     "not_stated"
-    ]
-   }
   }
  ]
 }

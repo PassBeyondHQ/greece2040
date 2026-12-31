@@ -30,6 +30,52 @@
    }
   },
   {
+   "id": "kimdis:26SYMV020558796",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020558796",
+   "title": "€1.3m contract: Amendment of contract No. 1092026 for procurement and installation of equipment for Agios Dimitrios Grove",
+   "content_text": "Municipality of Petroupoli (Attica), 2026-12-29. Value €1.3m excluding VAT. Contractor: DIMCOM ΜΟΝΟΠΡΟΣΩΠΗ ΕΠΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020558796 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-29T12:00:00Z",
+   "tags": [
+    "construction",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1276911.0,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΣ ΠΕΤΡΟΥΠΟΛΗΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "construction",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26SYMV020563295",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020563295",
+   "title": "€11.6m contract: Works contract: renewable energy projects on Mount Athos (supply and installation of photovoltaic systems)",
+   "content_text": "Holy Community of Mount Athos (Central Macedonia), 2026-12-28. Value €11.6m excluding VAT. Contractor: UTC TEAM TEXNIKH ΙΔΙΩΤΙΚΗ ΚΕΦΑΛΑΙΟΥΧΙΚΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020563295 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "construction",
+    "Central Macedonia"
+   ],
+   "_radar": {
+    "value_eur": 11575616.4,
+    "kind": "contract",
+    "buyer": "ΙΕΡΑ ΚΟΙΝΟΤΗΤΑ ΑΓΙΟΥ ΟΡΟΥΣ",
+    "region": "EL52",
+    "municipality": null,
+    "sector": "construction",
+    "funding": [
+     "espa"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26SYMV020554171",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020554171",
@@ -299,75 +345,6 @@
     "buyer": "ΔΗΜΟΣ ΣΠΑΤΩΝ - ΑΡΤΕΜΙΔΟΣ",
     "region": "EL30",
     "municipality": "Σπάτων – Αρτέμιδος",
-    "sector": "construction",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020460825",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460825",
-   "title": "€2.6m contract: ΣΥΜΒΑΣΗ «ΜΕΛΕΤΗ-ΚΑΤΑΣΚΕΥΗ ΝΕΟΥ ΒΡΕΦΟΝΗΠΙΑΚΟΥ ΚΑΙ ΒΡΕΦΙΚΟΥ ΣΤΑΘΜΟΥ ΣΤΟ Ο.Τ. 1395 ΤΟΥ ΔΗΜΟΥ ΠΕΡΙΣΤΕΡΙΟΥ»",
-   "content_text": "Municipality of Peristeri (Attica), 2026-12-16. Value €2.6m excluding VAT. Contractor: ΧΩΡΟΤΕΧΝΙΚΗ ΑΝΩΝΥΜΗ ΤΕΧΝΙΚΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460825 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "construction",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 2555782.7,
-    "kind": "contract",
-    "buyer": "ΔΗΜΟΣ ΠΕΡΙΣΤΕΡΙΟΥ",
-    "region": "EL30",
-    "municipality": "Περιστερίου",
-    "sector": "construction",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020466254",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020466254",
-   "title": "€1.7m award: Αποκατάσταση Διατηρητέου Κτηρίου του Παλαιού Πρωτοδικείου και προσαρμογή του για την στέγαση των ΓΑΚ- Αρχείων Ν. Λακωνίας",
-   "content_text": "Ministry of National Defence (Peloponnese), 2026-12-16. Value €1.7m excluding VAT. Contractor: ΒΑΣΚΟ ΑΤΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020466254 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "construction",
-    "Peloponnese"
-   ],
-   "_radar": {
-    "value_eur": 1680155.2,
-    "kind": "award",
-    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
-    "region": "EL65",
-    "municipality": null,
-    "sector": "construction",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020459627",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020459627",
-   "title": "€1.6m contract: Προμήθεια Βιομηχανικών – Ιατρικών Υγρών και Αερίων και συναφούς Μίσθωσης Δεξαμενών και Φιαλών για Κάλυψη Αναγκών Μονάδων ΠΑ",
-   "content_text": "Ministry of National Defence (National / not stated), 2026-12-16. Value €1.6m excluding VAT. Contractor: SOL HELLAS AE. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020459627 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "construction",
-    "National / not stated"
-   ],
-   "_radar": {
-    "value_eur": 1578873.0,
-    "kind": "contract",
-    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
-    "region": null,
-    "municipality": null,
     "sector": "construction",
     "funding": [
      "regular_budget"

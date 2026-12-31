@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T05:05:01+00:00",
+ "generated": "2026-12-31T04:05:27+00:00",
  "licence": "CC BY 4.0",
  "packs": [
   {
    "id": "g40-20261229-001",
    "headline": "Who Bought Greece: Week to 3 January 2027",
    "published": "2026-12-29",
-   "revision": 1,
+   "revision": 2,
    "status": "live",
    "langs": [
     "el",
@@ -25,14 +25,14 @@
    "canonical": "https://greece2040.com/pipeline/weekly/2027-01-03.html",
    "chart": "https://greece2040.com/wire/g40-20261229-001/chart-img1-en.png",
    "findings": [
-    "This week: 0 deals, 1 private investment projects and approvals, 1 public contracts, PPPs and concessions; 2 state a value: announced or approved private investment budgets €266.6m (1); awarded or signed public contracts and concessions €82.2m (1) (each type summed on its own, never added together).",
-    "SALADI PROJECT: €266.6m.",
-    "Renewal and upgrade of private cloud database and continuous database backup services: €82.2m."
+    "This week: 0 deals, 2 private investment projects and approvals, 4 public contracts, PPPs and concessions; 6 state a value: announced or approved private investment budgets €766.6m (2); public tenders: estimated values €991.1m (2); awarded or signed public contracts and concessions €151.7m (2) (each type summed on its own, never added together).",
+    "Emerald Development's €500m Triopetra tourism resort in Rethymno, Crete, gets environmental approval: €500m.",
+    "SALADI PROJECT: €266.6m."
    ],
    "source_urls": [
     "https://greece2040.com/pipeline/",
-    "https://diavgeia.gov.gr/doc/ΨΞΡΞ46ΝΛΣΞ-ΦΧ7",
-    "https://ted.europa.eu/en/notice/-/detail/905922-2026"
+    "http://www.bgnes.com/economy/crete-approves-500-million-tourism-complex-expected-to-double-local-population",
+    "https://diavgeia.gov.gr/doc/ΨΞΡΞ46ΝΛΣΞ-ΦΧ7"
    ]
   },
   {

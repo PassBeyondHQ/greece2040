@@ -7,6 +7,29 @@
  "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
  "items": [
   {
+   "id": "kimdis:26AWRD020563461",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020563461",
+   "title": "€1.5m award: Restoration of road infrastructure damage from the Thessaly flood (February 2026), Municipality of Andravida–Kyllini",
+   "content_text": "Municipality of Andravida-Kyllini (Western Greece), 2026-12-30. Value €1.5m excluding VAT. Contractor: ΧΡΗΣΤΟΣ ΑΠΟΣΤΟΛΟΠΟΥΛΟΣ ΜΟΝΟΠΡΟΣΩΠΗ ΙΔΙΩΤΙΚΗ ΚΕΦΑΛΑΙΟΥΧΙΚΗ ΕΤΑΙΡΕΙΑ με δ.τ. ΗΛΙΔΑ ΤΕΧΝΙΚΗ ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020563461 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-30T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Western Greece"
+   ],
+   "_radar": {
+    "value_eur": 1450346.88,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΣ ΑΝΔΡΑΒΙΔΑΣ - ΚΥΛΛΗΝΗΣ",
+    "region": "EL63",
+    "municipality": "Ανδραβίδας – Κυλλήνης",
+    "sector": "infrastructure",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26AWRD020561017",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020561017",

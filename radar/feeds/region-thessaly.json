@@ -7,6 +7,29 @@
  "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
  "items": [
   {
+   "id": "kimdis:26SYMV020564107",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020564107",
+   "title": "€2.2m contract: Supply of a MATERIAL HANDLER type crane",
+   "content_text": "Port Authority of Volos S.A. (Thessaly), 2026-12-30. Value €2.2m excluding VAT. Contractor: ΟΡΓΑΝΙΣΜΟΣ ΛΙΜΕΝΟΣ ΒΟΛΟΥ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020564107 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-30T12:00:00Z",
+   "tags": [
+    "other",
+    "Thessaly"
+   ],
+   "_radar": {
+    "value_eur": 2234000.0,
+    "kind": "contract",
+    "buyer": "ΟΡΓΑΝΙΣΜΟΣ ΛΙΜΕΝΟΣ ΒΟΛΟΥ Α.Ε",
+    "region": "EL61",
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "own_funds"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26SYMV020539135",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020539135",
@@ -93,29 +116,6 @@
     "region": "EL61",
     "municipality": "Αγιάς",
     "sector": "construction",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020550776",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020550776",
-   "title": "€1.3m award: ΠΡΟΜΗΘΕΙΑ ΚΑΥΣΙΜΩΝ (ΠΕΤΡΕΛΑΙΟ ΚΙΝΗΣΗΣ, ΒΕΝΖΙΝΗ ΑΜΟΛΥΒΔΗ, ΠΕΤΡΕΛΑΙΟ ΘΕΡΜΑΝΣΗΣ) ΤΟΥ ΔΗΜΟΥ ΕΛΑΣΣΟΝΑΣ ΚΑΙ ΠΡΟΜΗΘΕΙΑ ΠΕΤΡΕΛΑΙΟΥ ΚΙΝΗΣΗΣ ΚΑΙ ΑΜΟΛΥ",
-   "content_text": "Municipality of Elassona (Thessaly), 2026-12-16. Value €1.3m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020550776 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "other",
-    "Thessaly"
-   ],
-   "_radar": {
-    "value_eur": 1284780.0,
-    "kind": "award",
-    "buyer": "ΔΗΜΟΣ ΕΛΑΣΣΟΝΑΣ",
-    "region": "EL61",
-    "municipality": "Ελασσόνας",
-    "sector": "other",
     "funding": [
      "not_stated"
     ]

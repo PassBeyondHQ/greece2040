@@ -7,25 +7,71 @@
  "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
  "items": [
   {
-   "id": "kimdis:26SYMV020558796",
+   "id": "kimdis:26AWRD020563461",
    "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020558796",
-   "title": "€1.3m contract: Amendment of contract No. 1092026 for procurement and installation of equipment for Agios Dimitrios Grove",
-   "content_text": "Municipality of Petroupoli (Attica), 2026-12-29. Value €1.3m excluding VAT. Contractor: DIMCOM ΜΟΝΟΠΡΟΣΩΠΗ ΕΠΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020558796 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020563461",
+   "title": "€1.5m award: Restoration of road infrastructure damage from the Thessaly flood (February 2026), Municipality of Andravida–Kyllini",
+   "content_text": "Municipality of Andravida-Kyllini (Western Greece), 2026-12-30. Value €1.5m excluding VAT. Contractor: ΧΡΗΣΤΟΣ ΑΠΟΣΤΟΛΟΠΟΥΛΟΣ ΜΟΝΟΠΡΟΣΩΠΗ ΙΔΙΩΤΙΚΗ ΚΕΦΑΛΑΙΟΥΧΙΚΗ ΕΤΑΙΡΕΙΑ με δ.τ. ΗΛΙΔΑ ΤΕΧΝΙΚΗ ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020563461 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-30T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "Western Greece"
+   ],
+   "_radar": {
+    "value_eur": 1450346.88,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΣ ΑΝΔΡΑΒΙΔΑΣ - ΚΥΛΛΗΝΗΣ",
+    "region": "EL63",
+    "municipality": "Ανδραβίδας – Κυλλήνης",
+    "sector": "infrastructure",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020572253",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020572253",
+   "title": "€13.7m award: DEA 42355 – Design, equipment supply and installation (turnkey) of Static Var Compensator (SVC) at Argos II substation",
+   "content_text": "ADMIE S.A. (Independent Power Transmission Operator) (National / not stated), 2026-12-29. Value €13.7m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020572253 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
    "date_published": "2026-12-29T12:00:00Z",
    "tags": [
     "infrastructure",
-    "Attica"
+    "National / not stated"
    ],
    "_radar": {
-    "value_eur": 1276911.0,
-    "kind": "contract",
-    "buyer": "ΔΗΜΟΣ ΠΕΤΡΟΥΠΟΛΗΣ",
-    "region": "EL30",
+    "value_eur": 13656887.03,
+    "kind": "award",
+    "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ ΑΔΜΗΕ ΑΕ",
+    "region": null,
     "municipality": null,
     "sector": "infrastructure",
     "funding": [
-     "regular_budget"
+     "not_stated"
+    ]
+   }
+  },
+  {
+   "id": "kimdis:26AWRD020562886",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020562886",
+   "title": "€5.4m award: Έγκριση: α) των Μελετών των Τεχνικών Έργων Τ9 & Τ9Α, β) του 2ου Ανακεφαλαιωτικού Πίνακα Εργασιών (Α.Π.Ε.), γ) του 1ου ΠΚΤΜΝΕ που συνοδεύει τ",
+   "content_text": "Ministry of Infrastructure and Transport (National / not stated), 2026-12-29. Value €5.4m excluding VAT. Contractor: ΑΚΤΩΡ Α.Τ.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020562886 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-29T12:00:00Z",
+   "tags": [
+    "infrastructure",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 5403473.99,
+    "kind": "award",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΥΠΟΔΟΜΩΝ ΚΑΙ ΜΕΤΑΦΟΡΩΝ",
+    "region": null,
+    "municipality": null,
+    "sector": "infrastructure",
+    "funding": [
+     "not_stated"
     ]
    }
   },

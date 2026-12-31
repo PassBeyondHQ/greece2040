@@ -1,16 +1,25 @@
 {
  "asset_id": "g40-20261229-001",
- "revision": 1,
+ "revision": 2,
  "status": "live",
  "kind": "weekly_digest",
- "headline": "Who Bought Greece: εβδομάδα έως τις 3 Ιανουαρίου 2027",
- "intro": "0 συναλλαγές, 1 ιδιωτικό επενδυτικό σχέδιο και έγκριση, 1 δημόσια σύμβαση, ΣΔΙΤ και παραχώρηση· 2 αναφέρουν αξία: ανακοινωμένοι ή εγκεκριμένοι προϋπολογισμοί ιδιωτικών επενδύσεων 266,6 εκατ. ευρώ (1)· κατακυρωμένες ή υπογεγραμμένες δημόσιες συμβάσεις και παραχωρήσεις 82,2 εκατ. ευρώ (1) (κάθε κατηγορία αθροίζεται χωριστά, ποτέ μαζί με την άλλη).",
+ "headline": "Who Bought Greece: εβδομάδα έως 3 Ιανουαρίου 2027",
+ "intro": "0 συναλλαγές, 2 ιδιωτικά επενδυτικά έργα και εγκρίσεις, 4 δημόσιες συμβάσεις, ΣΔΙΤ και παραχωρήσεις· 6 δηλώνουν αξία: ανακοινωμένοι ή εγκεκριμένοι προϋπολογισμοί ιδιωτικών επενδύσεων 766,6 εκατ. ευρώ (2)· διαγωνισμοί του δημοσίου: εκτιμώμενες αξίες 991,1 εκατ. ευρώ (2)· κατακυρωμένες ή υπογεγραμμένες δημόσιες συμβάσεις και παραχωρήσεις 151,7 εκατ. ευρώ (2) (κάθε κατηγορία αθροίζεται χωριστά και τα ποσά δεν προστίθενται μεταξύ τους).",
  "findings": [
   {
-   "text": "Την εβδομάδα αυτή: 0 συναλλαγές, 1 ιδιωτικό επενδυτικό σχέδιο και έγκριση, 1 δημόσια σύμβαση, ΣΔΙΤ και παραχώρηση· 2 αναφέρουν αξία: ανακοινωμένοι ή εγκεκριμένοι προϋπολογισμοί ιδιωτικών επενδύσεων 266,6 εκατ. ευρώ (1)· κατακυρωμένες ή υπογεγραμμένες δημόσιες συμβάσεις και παραχωρήσεις 82,2 εκατ. ευρώ (1) (κάθε κατηγορία αθροίζεται χωριστά, ποτέ μαζί με την άλλη).",
+   "text": "Αυτή την εβδομάδα: 0 συναλλαγές, 2 ιδιωτικά επενδυτικά έργα και εγκρίσεις, 4 δημόσιες συμβάσεις, ΣΔΙΤ και παραχωρήσεις· 6 δηλώνουν αξία: ανακοινωμένοι ή εγκεκριμένοι προϋπολογισμοί ιδιωτικών επενδύσεων 766,6 εκατ. ευρώ (2)· διαγωνισμοί του δημοσίου: εκτιμώμενες αξίες 991,1 εκατ. ευρώ (2)· κατακυρωμένες ή υπογεγραμμένες δημόσιες συμβάσεις και παραχωρήσεις 151,7 εκατ. ευρώ (2) (κάθε κατηγορία αθροίζεται χωριστά και τα ποσά δεν προστίθενται μεταξύ τους).",
    "source": {
     "name": "Greece 2040 Investment Pipeline: Who Bought Greece weekly",
     "url": "https://greece2040.com/pipeline/"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Την περιβαλλοντική έγκριση έλαβε το τουριστικό θέρετρο Τριόπετρα της Emerald Development στο Ρέθυμνο της Κρήτης, ύψους 500 εκατ. ευρώ: 500 εκατ. ευρώ.",
+   "source": {
+    "name": "bgnes.com",
+    "url": "http://www.bgnes.com/economy/crete-approves-500-million-tourism-complex-expected-to-double-local-population"
    },
    "kind": "neutral",
    "verified": true
@@ -25,38 +34,47 @@
    "verified": true
   },
   {
-   "text": "Ανανέωση και αναβάθμιση υπηρεσιών ιδιωτικού νέφους (private cloud) για βάσεις δεδομένων και συνεχούς αντιγράφου ασφαλείας βάσεων δεδομένων: 82,2 εκατ. ευρώ.",
+   "text": "Μελέτη, προμήθεια και κατασκευή δύο σταθμών μετατροπής και δύο υποσταθμών για τη σύνδεση συνεχούς ρεύματος Κόρινθος–Κως (2 x 500 MW): 809,1 εκατ. ευρώ.",
    "source": {
-    "name": "TED notice 905922-2026, Ministry of Digital Governance",
-    "url": "https://ted.europa.eu/en/notice/-/detail/905922-2026"
+    "name": "TED notice 909355-2026, Independent Power Transmission Opera",
+    "url": "https://ted.europa.eu/en/notice/-/detail/909355-2026"
+   },
+   "kind": "neutral",
+   "verified": true
+  },
+  {
+   "text": "Μελέτη, προμήθεια και εγκατάσταση υπόγειων καλωδίων XLPE 400 kV: Τμήμα Α Ρουφ–Αχαρνές, Τμήμα Β Ρουφ–Κουμουνδούρου: 182 εκατ. ευρώ.",
+   "source": {
+    "name": "TED notice 907827-2026, Independent Power Transmission Opera",
+    "url": "https://ted.europa.eu/en/notice/-/detail/907827-2026"
    },
    "kind": "neutral",
    "verified": true
   }
  ],
- "method": "Οι συναλλαγές και τα σχέδια που καταγράφηκαν στην εβδομάδα προέρχονται από επίσημα μητρώα (Diavgeia, TED, Euronext Athens (Χρηματιστήριο Αθηνών), Επιτροπή Ανταγωνισμού, ανακοινώσεις συγκεντρώσεων της ΕΕ) και από δημοσιεύματα· αξίες και προέλευση επενδυτή αναγράφονται μόνο όταν τις αναφέρει η πηγή.",
+ "method": "Οι συναλλαγές και τα έργα που καταγράφηκαν μέσα στην εβδομάδα προέρχονται από επίσημα μητρώα (Diavgeia, TED, Euronext Athens (Χρηματιστήριο Αθηνών), Επιτροπή Ανταγωνισμού, ανακοινώσεις συγχωνεύσεων της ΕΕ) και από δημοσιεύματα· αξίες και προέλευση επενδυτή αναφέρονται μόνο όταν τις δηλώνει η πηγή.",
  "charts": [
   {
    "id": "img1",
-   "title": "Who Bought Greece: εβδομάδα έως τις 3 Ιανουαρίου 2027",
+   "title": "Who Bought Greece: εβδομάδα έως 3 Ιανουαρίου 2027",
    "png": "chart-img1-en.png"
   }
  ],
  "sources": [
   {
-   "name": "Greece 2040 Καταγραφή επενδύσεων (pipeline): Who Bought Greece, εβδομαδιαία έκδοση",
+   "name": "Greece 2040 καταγραφή επενδύσεων (pipeline): Who Bought Greece, εβδομαδιαία έκδοση",
    "url": "https://greece2040.com/pipeline/"
   }
  ],
  "canonical": "https://greece2040.com/pipeline/weekly/2027-01-03.html",
  "pack_url": "https://greece2040.com/wire/g40-20261229-001/",
  "published": "2026-12-29",
- "updated": "2026-12-29T05:35:27+00:00",
+ "updated": "2026-12-30T05:35:27+00:00",
  "licence": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
- "attribution": "Πηγή: Greece 2040 (greece2040.com), «Who Bought Greece: εβδομάδα έως τις 3 Ιανουαρίου 2027», https://greece2040.com/pipeline/weekly/2027-01-03.html, στοιχεία: Greece 2040 Investment Pipeline: Who Bought Greece weekly. Άδεια CC BY 4.0.",
+ "attribution": "Πηγή: Greece 2040 (greece2040.com), «Who Bought Greece: εβδομάδα έως 3 Ιανουαρίου 2027», https://greece2040.com/pipeline/weekly/2027-01-03.html, στοιχεία: Greece 2040 Investment Pipeline: Who Bought Greece weekly. Άδεια CC BY 4.0.",
  "tags": {
   "topics": [
    "investment",
@@ -74,13 +92,21 @@
    "kind": "first",
    "note": "first publication",
    "hash": "02ab784ac6cca0cb"
+  },
+  {
+   "asset_id": "g40-20261229-001",
+   "rev": 2,
+   "ts": "2026-12-30T05:35:27+00:00",
+   "kind": "update",
+   "note": "records to 2026-12-30",
+   "hash": "26b12b98bf0f43cb"
   }
  ],
  "lang": "el",
  "source_item": "pipeline_weekly:2026-W53",
  "data_table": "deals",
  "embed": {
-  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261229-001/el/\" title=\"Who Bought Greece: εβδομάδα έως τις 3 Ιανουαρίου 2027 (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261229-001/\">Greece 2040</a>, Who Bought Greece: εβδομάδα έως τις 3 Ιανουαρίου 2027. Στοιχεία: Greece 2040 Investment Pipeline: Who Bought Greece weekly. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
-  "image": "<a href=\"https://greece2040.com/wire/g40-20261229-001/\"><img src=\"https://greece2040.com/wire/g40-20261229-001/chart-img1-el.png\" alt=\"Who Bought Greece: εβδομάδα έως τις 3 Ιανουαρίου 2027\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261229-001/\">Greece 2040</a>, Who Bought Greece: εβδομάδα έως τις 3 Ιανουαρίου 2027. Στοιχεία: Greece 2040 Investment Pipeline: Who Bought Greece weekly. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20261229-001/el/\" title=\"Who Bought Greece: εβδομάδα έως 3 Ιανουαρίου 2027 (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261229-001/\">Greece 2040</a>, Who Bought Greece: εβδομάδα έως 3 Ιανουαρίου 2027. Στοιχεία: Greece 2040 Investment Pipeline: Who Bought Greece weekly. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20261229-001/\"><img src=\"https://greece2040.com/wire/g40-20261229-001/chart-img1-el.png\" alt=\"Who Bought Greece: εβδομάδα έως 3 Ιανουαρίου 2027\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20261229-001/\">Greece 2040</a>, Who Bought Greece: εβδομάδα έως 3 Ιανουαρίου 2027. Στοιχεία: Greece 2040 Investment Pipeline: Who Bought Greece weekly. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
  }
 }

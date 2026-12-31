@@ -7,6 +7,29 @@
  "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
  "items": [
   {
+   "id": "kimdis:26SYMV020567598",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020567598",
+   "title": "€1.4m contract: Item 17 PIPERACILLIN+TAZOBACTAM powder for solution for injection and infusion, (4+0.500) g/vial (ATC J01CR05)",
+   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-30. Value €1.4m excluding VAT. Contractor: VIATRIS HELLAS ΕΠΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020567598 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-30T12:00:00Z",
+   "tags": [
+    "health",
+    "Attica"
+   ],
+   "_radar": {
+    "value_eur": 1438753.39,
+    "kind": "contract",
+    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
+    "region": "EL30",
+    "municipality": null,
+    "sector": "health",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26SYMV020540997",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020540997",
@@ -95,29 +118,6 @@
     "sector": "health",
     "funding": [
      "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020465088",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020465088",
-   "title": "€1.3m award: Τροποποίηση Απόφασης 505/συν 473/01.12.2026 ΔΣ ΕΚΑΠΥ σχετικά με έγκριση πρακτικών ελέγχου επικαιροποιημένων δικαιολογητικών αναδόχων και σύν",
-   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-16. Value €1.3m excluding VAT. Contractor: ΚΟΠΕΡ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020465088 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "health",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 1307686.83,
-    "kind": "award",
-    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
-    "region": "EL30",
-    "municipality": null,
-    "sector": "health",
-    "funding": [
-     "not_stated"
     ]
    }
   }

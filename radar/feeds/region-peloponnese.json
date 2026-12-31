@@ -28,52 +28,6 @@
      "not_stated"
     ]
    }
-  },
-  {
-   "id": "kimdis:26AWRD020466254",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020466254",
-   "title": "€1.7m award: Αποκατάσταση Διατηρητέου Κτηρίου του Παλαιού Πρωτοδικείου και προσαρμογή του για την στέγαση των ΓΑΚ- Αρχείων Ν. Λακωνίας",
-   "content_text": "Ministry of National Defence (Peloponnese), 2026-12-16. Value €1.7m excluding VAT. Contractor: ΒΑΣΚΟ ΑΤΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020466254 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "construction",
-    "Peloponnese"
-   ],
-   "_radar": {
-    "value_eur": 1680155.2,
-    "kind": "award",
-    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
-    "region": "EL65",
-    "municipality": null,
-    "sector": "construction",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020460631",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460631",
-   "title": "€1.1m contract: ΔΙΑΧΕΙΡΙΣΗ ΟΓΚΩΔΩΝ ΑΠΟΒΛΗΤΩΝ & ΑΠΟΒΛΗΤΩΝ ΕΚΣΚΑΦΩΝ ΚΑΤΑΣΚΕΥΩΝ ΚΑΙ ΚΑΤΕΔΑΦΙΣΕΩΝ (Α.Ε.Κ.Κ.)",
-   "content_text": "Municipality of Korinthos (Peloponnese), 2026-12-16. Value €1.1m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020460631 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "water_waste",
-    "Peloponnese"
-   ],
-   "_radar": {
-    "value_eur": 1070025.0,
-    "kind": "contract",
-    "buyer": "ΔΗΜΟΣ ΚΟΡΙΝΘΙΩΝ",
-    "region": "EL65",
-    "municipality": "Κορινθίων",
-    "sector": "water_waste",
-    "funding": [
-     "regular_budget"
-    ]
-   }
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Greece 2040
 
-> Independent, free data site on Greece's economic transformation, built from official statistics (Eurostat, Bank of Greece, ELSTAT, OECD, IMF, World Bank, European Commission, PDMA). Every figure links to its source. Charts and datasets are free to reuse under CC BY 4.0 with credit to "Greece 2040 (greece2040.com)". Rebuilt daily; this file: 2026-12-30.
+> Independent, free data site on Greece's economic transformation, built from official statistics (Eurostat, Bank of Greece, ELSTAT, OECD, IMF, World Bank, European Commission, PDMA). Every figure links to its source. Charts and datasets are free to reuse under CC BY 4.0 with credit to "Greece 2040 (greece2040.com)". Rebuilt daily; this file: 2026-12-31.
 
 ## How to cite
 
