@@ -33,7 +33,7 @@
   "personal": 779,
   "frameworks": 285,
   "withheld_winners": 16359,
-  "revised": 6424,
+  "revised": 6434,
   "credit": 254,
   "central_unplaced": 1177
  },
@@ -60,9 +60,9 @@
     "acts_fetched": 19830
    },
    "payment": {
-    "days_ok": 365,
+    "days_ok": 366,
     "days_total": 366,
-    "acts_fetched": 20677
+    "acts_fetched": 20801
    }
   },
   "days_total": 366,
