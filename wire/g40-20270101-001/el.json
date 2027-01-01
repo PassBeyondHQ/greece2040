@@ -1,0 +1,126 @@
+{
+ "asset_id": "g40-20270101-001",
+ "revision": 1,
+ "status": "live",
+ "kind": "report",
+ "headline": "Η κατάσταση της Ελλάδας το 2027",
+ "intro": "Το ποσοστό ανεργίας στην Ελλάδα υποχώρησε από 17,4% τον Οκτώβριο του 2019 σε 7,7% τον Οκτώβριο του 2026, ενώ ο δείκτης των μη εξυπηρετούμενων δανείων μειώθηκε από 39,6% σε 2,7% στο ίδιο διάστημα έως το β΄ τρίμηνο 2026. Οι επενδύσεις αυξήθηκαν από 11,0% σε 18,0% του ΑΕΠ μεταξύ 2019 και 2025, και η απόδοση του 10ετούς ομολόγου της Ελλάδας ήταν 4,19% τον Νοέμβριο του 2026, χαμηλότερα από το 4,50% της Ιταλίας. Παραμένουν αδυναμίες: το δημόσιο χρέος ήταν 145,4% του ΑΕΠ το 2025, το υψηλότερο στην ΕΕ (ΕΕ: 81,5%), ενώ οι πραγματικές αποδοχές ανά μισθωτό μειώθηκαν κατά 27,7% μεταξύ 2010 και 2025.",
+ "findings": [
+  {
+   "text": "Η απόδοση του ελληνικού 10ετούς ομολόγου βρίσκεται κάτω από την ιταλική από τον Δεκέμβριο του 2022: 4,19% έναντι 4,50% τον Νοέμβριο του 2026.",
+   "source": {
+    "name": "Eurostat (irt_lt_mcby_m)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table"
+   },
+   "kind": "strength",
+   "verified": true
+  },
+  {
+   "text": "Το ποσοστό ανεργίας στην Ελλάδα υποχώρησε από 17,4% τον Οκτώβριο του 2019 σε 7,7% τον Οκτώβριο του 2026, η μεγαλύτερη μείωση among 26 χωρών της ΕΕ (ΕΕ: -0,5 ποσοστιαίες μονάδες).",
+   "source": {
+    "name": "Eurostat (une_rt_m)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table"
+   },
+   "kind": "strength",
+   "verified": true
+  },
+  {
+   "text": "Ο δείκτης μη εξυπηρετούμενων δανείων στην Ελλάδα μειώθηκε από 39,6% το β΄ τρίμηνο 2019 σε 2,7% το β΄ τρίμηνο 2026, η μεγαλύτερη μείωση among 27 χωρών της ΕΕ.",
+   "source": {
+    "name": "ECB (CBD2)",
+    "url": "https://data.ecb.europa.eu/data/datasets/CBD2"
+   },
+   "kind": "strength",
+   "verified": true
+  },
+  {
+   "text": "Οι επενδύσεις στην Ελλάδα αυξήθηκαν από 11,0% του ΑΕΠ το 2019 σε 18,0% του ΑΕΠ το 2025, η μεγαλύτερη αύξηση among 27 χωρών της ΕΕ (ΕΕ: -0,5 ποσοστιαίες μονάδες).",
+   "source": {
+    "name": "Eurostat (nama_10_gdp)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+   },
+   "kind": "strength",
+   "verified": true
+  },
+  {
+   "text": "Η διαφορά του ελληνικού δημόσιου χρέους από το ιταλικό, το αμέσως υψηλότερο στην ΕΕ, περιορίστηκε από 54,7 ποσοστιαίες μονάδες το 2020 σε 8,7 ποσοστιαίες μονάδες το 2025.",
+   "source": {
+    "name": "Eurostat (gov_10dd_edpt1)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table"
+   },
+   "kind": "strength",
+   "verified": true
+  }
+ ],
+ "method": "Δείτε τη σελίδα πηγών της επιστολής· κάθε αριθμός ελέγχεται με βάση το αντίστοιχο αρχείο του (letter/scripts/verify.py).",
+ "charts": [],
+ "sources": [
+  {
+   "name": "Eurostat (irt_lt_mcby_m)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table"
+  },
+  {
+   "name": "Eurostat (une_rt_m)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table"
+  },
+  {
+   "name": "ΕΚΤ (CBD2)",
+   "url": "https://data.ecb.europa.eu/data/datasets/CBD2"
+  },
+  {
+   "name": "Eurostat (nama_10_gdp)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+  },
+  {
+   "name": "Eurostat (gov_10dd_edpt1)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table"
+  },
+  {
+   "name": "παράγωγο (nama_10_lp_ulc / prc_hicp_ainr)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table | https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_ainr/default/table"
+  },
+  {
+   "name": "Eurostat (nama_10_lp_ulc)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table"
+  },
+  {
+   "name": "Ετήσια Επιστολή Greece 2040 2027 (πηγές: letter/SOURCES.md)",
+   "url": "https://greece2040.com/letter/"
+  }
+ ],
+ "canonical": "https://greece2040.com/letter/",
+ "pack_url": "https://greece2040.com/wire/g40-20270101-001/",
+ "published": "2027-01-01",
+ "updated": "2026-12-31T22:05:27+00:00",
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": "Πηγή: Greece 2040 (greece2040.com), «Η κατάσταση της Ελλάδας το 2027», https://greece2040.com/letter/, στοιχεία: ECB; Eurostat; Greece 2040 Annual Letter 2027; derived. Άδεια CC BY 4.0.",
+ "tags": {
+  "topics": [
+   "economy",
+   "investment"
+  ],
+  "regions": [],
+  "sectors": [],
+  "countries": []
+ },
+ "revisions": [
+  {
+   "asset_id": "g40-20270101-001",
+   "rev": 1,
+   "ts": "2026-12-31T22:05:27+00:00",
+   "kind": "first",
+   "note": "first publication",
+   "hash": "aa70bb549535bcb2"
+  }
+ ],
+ "lang": "el",
+ "source_item": "campaign:cmp-20270101-state-of-greece-2027",
+ "data_table": "findings",
+ "embed": {
+  "iframe": "<iframe src=\"https://greece2040.com/wire/embed/g40-20270101-001/el/\" title=\"Η κατάσταση της Ελλάδας το 2027 (Greece 2040)\" width=\"100%\" height=\"560\" style=\"border:0;max-width:880px\" loading=\"lazy\"></iframe>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20270101-001/\">Greece 2040</a>, Η κατάσταση της Ελλάδας το 2027. Στοιχεία: ECB; Eurostat; Greece 2040 Annual Letter 2027. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>",
+  "image": "<a href=\"https://greece2040.com/wire/g40-20270101-001/\"><img src=\"https://greece2040.com/wire/g40-20270101-001/chart-main-el.png\" alt=\"Η κατάσταση της Ελλάδας το 2027\" width=\"720\" style=\"max-width:100%;height:auto\"></a>\n<p style=\"font:12px/1.4 sans-serif;margin:4px 0 0\">Γράφημα: <a href=\"https://greece2040.com/wire/g40-20270101-001/\">Greece 2040</a>, Η κατάσταση της Ελλάδας το 2027. Στοιχεία: ECB; Eurostat; Greece 2040 Annual Letter 2027. <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license\">CC BY 4.0</a></p>"
+ }
+}

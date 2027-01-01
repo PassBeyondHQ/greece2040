@@ -14,7 +14,7 @@
    "content_text": "Holy Community of Mount Athos (Central Macedonia), 2026-12-28. Value €11.6m excluding VAT. Contractor: UTC TEAM TEXNIKH ΙΔΙΩΤΙΚΗ ΚΕΦΑΛΑΙΟΥΧΙΚΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020563295 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
    "date_published": "2026-12-28T12:00:00Z",
    "tags": [
-    "construction",
+    "energy",
     "Central Macedonia"
    ],
    "_radar": {
@@ -23,7 +23,7 @@
     "buyer": "ΙΕΡΑ ΚΟΙΝΟΤΗΤΑ ΑΓΙΟΥ ΟΡΟΥΣ",
     "region": "EL52",
     "municipality": null,
-    "sector": "construction",
+    "sector": "energy",
     "funding": [
      "espa"
     ]

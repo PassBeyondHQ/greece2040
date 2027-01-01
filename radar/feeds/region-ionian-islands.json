@@ -51,52 +51,6 @@
      "regular_budget"
     ]
    }
-  },
-  {
-   "id": "kimdis:26SYMV020468946",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020468946",
-   "title": "€2.5m contract: Προμήθεια μηχανολογικού εξοπλισμού με χρηματοδοτική μίσθωση (leasing)",
-   "content_text": "Municipality of Voria Kerkyra (Ionian Islands), 2026-12-17. Value €2.5m excluding VAT. Contractor: ΒΙΟΜΗΧΑΝΙΑ ΕΙΔΙΚΩΝ ΚΑΤΑΣΚΕΥΩΝ Α ΚΑΟΥΣΗΣ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020468946 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "other",
-    "Ionian Islands"
-   ],
-   "_radar": {
-    "value_eur": 2493200.0,
-    "kind": "contract",
-    "buyer": "ΔΗΜΟΣ ΒΟΡΕΙΑΣ ΚΕΡΚΥΡΑΣ",
-    "region": "EL62",
-    "municipality": "Βόρειας Κέρκυρας",
-    "sector": "other",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020518883",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020518883",
-   "title": "€1.1m award: «Προμήθεια και εγκατάσταση εφαρμογών Smart Cities για την αναβάθμιση της διοικητικής ικανότητας του Δήμου στην αντιμετώπιση φυσικών καταστρο",
-   "content_text": "Municipality of Notia Kerkyra (Ionian Islands), 2026-12-17. Value €1.1m excluding VAT. Contractor: ΣΥΣΤΗΜΑΤΑ ΕΛΕΓΧΟΥ ΤΑΚΗΣ Γ. ΖΑΡΙΦΟΠΟΥΛΟΣ Α.Ε. ΙΔΙΩΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΠΑΡΟΧΗΣ ΥΠΗΡΕΣΙΩΝ ΑΣΦΑΛΕΙΑΣ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020518883 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "tech",
-    "Ionian Islands"
-   ],
-   "_radar": {
-    "value_eur": 1137050.0,
-    "kind": "award",
-    "buyer": "ΔΗΜΟΣ ΝΟΤΙΑΣ ΚΕΡΚΥΡΑΣ",
-    "region": "EL62",
-    "municipality": "Νότιας Κέρκυρας",
-    "sector": "tech",
-    "funding": [
-     "not_stated"
-    ]
-   }
   }
  ]
 }

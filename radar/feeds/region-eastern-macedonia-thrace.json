@@ -28,6 +28,29 @@
      "regular_budget"
     ]
    }
+  },
+  {
+   "id": "kimdis:26AWRD020574299",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020574299",
+   "title": "€1.1m award: Έγκριση Πρακτικού του Διαγωνισμού: Προμήθεια Καυσίμων και ανάδειξη οριστικών αναδόχων",
+   "content_text": "Municipality of Nestos (Eastern Macedonia and Thrace), 2026-12-21. Value €1.1m excluding VAT. Contractor: GANDOIL ΛΙΠΑΝΤΙΚΑ ΜΟΝΟΠΡΟΣΩΠΗ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020574299 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-21T12:00:00Z",
+   "tags": [
+    "other",
+    "Eastern Macedonia and Thrace"
+   ],
+   "_radar": {
+    "value_eur": 1075408.0,
+    "kind": "award",
+    "buyer": "ΔΗΜΟΣ ΝΕΣΤΟΥ",
+    "region": "EL51",
+    "municipality": "Νέστου",
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
   }
  ]
 }

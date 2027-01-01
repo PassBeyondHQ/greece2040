@@ -1,6 +1,6 @@
 # Greece 2040
 
-> Independent, free data site on Greece's economic transformation, built from official statistics (Eurostat, Bank of Greece, ELSTAT, OECD, IMF, World Bank, European Commission, PDMA). Every figure links to its source. Charts and datasets are free to reuse under CC BY 4.0 with credit to "Greece 2040 (greece2040.com)". Rebuilt daily; this file: 2026-12-31.
+> Independent, free data site on Greece's economic transformation, built from official statistics (Eurostat, Bank of Greece, ELSTAT, OECD, IMF, World Bank, European Commission, PDMA). Every figure links to its source. Charts and datasets are free to reuse under CC BY 4.0 with credit to "Greece 2040 (greece2040.com)". Rebuilt daily; this file: 2027-01-01.
 
 ## How to cite
 
@@ -158,7 +158,7 @@ Greece's gross domestic product was €249.7bn in 2025 at current prices, accord
 
 Source page: https://greece2040.com/answers/greece-gdp/
 
-## Notable findings (Greece 2040 Scorecard, data as of 2026-12-31)
+## Notable findings (Greece 2040 Scorecard, data as of 2027-01-01)
 
 - Greece's 10-year government bond yield has been below France's since June 2026: 4.19% against 4.81% in November 2026; it first moved below in August 2025, the first time in data going back to September 1992. (Source: Eurostat irt_lt_mcby_m, https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table)
 - Greece's unemployment rate fell from 17.4% in October 2019 to 7.7% in October 2026, the largest fall among 26 EU countries (EU: -0.5 percentage points). (Source: Eurostat une_rt_m, https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table)
@@ -174,19 +174,19 @@ Source page: https://greece2040.com/answers/greece-gdp/
 - Greece's nights spent in tourist accommodation were 156.3 million in 2025, the highest in data going back to 1995. (Source: Eurostat tour_occ_ninat, https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table)
 - Greece's renewables share of electricity was 54.6% in 2025, the highest in data going back to 2004. (Source: Eurostat nrg_ind_ren, https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table)
 - Greece's R&D spending was 1.63% of GDP in 2025, the highest in data going back to 1995. (Source: Eurostat rd_e_gerdtot, https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table)
-- Greece's GDP per person in purchasing power standards was 69.6% of the EU average in 2025, the highest since 2014. (Source: Eurostat nama_10_pc, https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table)
-- Greece's government interest bill fell from 6.1% of GDP in 2010 to 3.1% of GDP in 2025, the largest fall among 27 EU countries (EU: -0.8 percentage points). (Source: Eurostat gov_10a_main, https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table)
-- Greece's 10-year spread over Germany fell from 899 basis points in November 2010 to 90 basis points in November 2026, the largest fall among 25 EU countries (EU: -55 basis points). (Source: derived irt_lt_mcby_m, https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table)
 - All 6 agencies listed by Greece's Public Debt Management Agency rate Greece investment grade: S&P BBB, Moody's Baa3, Fitch BBB, DBRS Morningstar BBB, Scope BBB+ and R&I BBB (last reviews August 2026 to November 2026). (Source: Public Debt Management Agency (PDMA), Hellenic Republic, Credit Rating page ratings.json (kept by hand), https://www.pdma.gr/en/investor-relations/credit-rating)
-- Greece no longer has the EU's lowest current account balance: at -5.5% of GDP in 2025 it is the fourth-lowest of 27, having had the lowest as recently as 2022. (Source: Eurostat bop_gdp6_q, https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table)
+- Greece's GDP per person in purchasing power standards was 69.6% of the EU average in 2025, the highest since 2014. (Source: Eurostat nama_10_pc, https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table)
+- Greece's 10-year spread over Germany fell from 899 basis points in November 2010 to 90 basis points in November 2026, the largest fall among 25 EU countries (EU: -55 basis points). (Source: derived irt_lt_mcby_m, https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table)
+- Greece's government interest bill fell from 6.1% of GDP in 2010 to 3.1% of GDP in 2025, the largest fall among 27 EU countries (EU: -0.8 percentage points). (Source: Eurostat gov_10a_main, https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table)
 - Greece's youth unemployment rate fell from 38.0% in October 2019 to 14.7% in October 2026, the largest fall among 21 EU countries (EU: +0.3 percentage points). (Source: Eurostat une_rt_m, https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table)
+- Greece's share of people who dealt with public authorities online has been above the EU average since 2025: 70.2% against 57.6% in 2026. (Source: Eurostat isoc_ciegi_ac, https://ec.europa.eu/eurostat/databrowser/view/isoc_ciegi_ac/default/table)
+- Greece no longer has the EU's lowest current account balance: at -5.5% of GDP in 2025 it is the fourth-lowest of 27, having had the lowest as recently as 2022. (Source: Eurostat bop_gdp6_q, https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table)
 - Greece's real GDP growth has been above the EU average since 2021: +2.1% against +1.4% in 2025. (Source: Eurostat nama_10_gdp, https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table)
 - Greece's industrial production in 2025 was the highest since 2008, 21.6% above 2019. (Source: Eurostat sts_inpr_a, https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_a/default/table)
 - Greece's house prices in 2025 were the highest in data going back to 1997, 69.4% above 2019. (Source: OECD DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES, https://data-explorer.oecd.org/vis?df[ag]=OECD.ECO.MPD&df[id]=DSD_AN_HOUSE_PRICES%40DF_HOUSE_PRICES)
 - Greece's nights spent by foreign visitors were 131.1 million in 2025, the highest in data going back to 1995. (Source: Eurostat tour_occ_ninat, https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table)
-- Greece's share of people who dealt with public authorities online has been above the EU average since 2025: 70.2% against 57.6% in 2026. (Source: Eurostat isoc_ciegi_ac, https://ec.europa.eu/eurostat/databrowser/view/isoc_ciegi_ac/default/table)
 
-## Greece vs the EU: 50 indicators (latest values, Scorecard 2026-12-31)
+## Greece vs the EU: 50 indicators (latest values, Scorecard 2027-01-01)
 
 - Government debt: 145.4 % of GDP (2025); EU 81.5, rank 27 of 27 (lowest = 1). Source: Eurostat gov_10dd_edpt1 https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table
 - Government budget balance: 2.0 % of GDP (2025); EU -3.1, rank 3 of 27 (highest = 1). Source: Eurostat gov_10dd_edpt1 https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table

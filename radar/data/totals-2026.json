@@ -1,77 +1,77 @@
 {
- "period": "1 January to 31 December 2026 (364 of 365 days read; the rest on the next runs)",
+ "period": "1 January to 1 January 2027 (365 of 366 days read; the rest on the next runs)",
  "totals": {
   "requested": {
-   "n": 27046,
-   "eur": 30352481384.87
+   "n": 27312,
+   "eur": 30582116676.36
   },
   "estimated": {
-   "n": 15818,
-   "eur": 40059288047.87
+   "n": 15916,
+   "eur": 40177589599.26
   },
   "awarded": {
-   "n": 10416,
-   "eur": 13668984631.6
+   "n": 10450,
+   "eur": 13692443177.12
   },
   "contracted": {
-   "n": 9450,
-   "eur": 12121493815.81
+   "n": 9503,
+   "eur": 12236554066.09
   },
   "paid": {
-   "n": 18360,
-   "eur": 11382030438.85
+   "n": 18425,
+   "eur": 11411998344.3
   }
  },
  "excluded": {
-  "flagged": 915,
-  "flagged_eur": 5930459967533.28,
-  "ted_twins": 2819,
+  "flagged": 922,
+  "flagged_eur": 5930471590454.93,
+  "ted_twins": 2832,
   "ted_notices": 10405,
-  "cancelled": 4818,
-  "amendments": 4831,
-  "amendments_eur": 17366353801.79,
-  "personal": 775,
+  "cancelled": 4820,
+  "amendments": 4863,
+  "amendments_eur": 17390477230.21,
+  "personal": 779,
   "frameworks": 285,
-  "withheld_winners": 16297,
-  "revised": 6269,
+  "withheld_winners": 16359,
+  "revised": 6424,
   "credit": 254,
-  "central_unplaced": 1174
+  "central_unplaced": 1177
  },
  "coverage": {
   "by_endpoint": {
    "request": {
-    "days_ok": 364,
-    "days_total": 365,
-    "acts_fetched": 60962
+    "days_ok": 365,
+    "days_total": 366,
+    "acts_fetched": 61583
    },
    "notice": {
-    "days_ok": 365,
-    "days_total": 365,
-    "acts_fetched": 18572
+    "days_ok": 366,
+    "days_total": 366,
+    "acts_fetched": 18676
    },
    "auction": {
-    "days_ok": 365,
-    "days_total": 365,
-    "acts_fetched": 11897
+    "days_ok": 366,
+    "days_total": 366,
+    "acts_fetched": 11933
    },
    "contract": {
-    "days_ok": 365,
-    "days_total": 365,
-    "acts_fetched": 19731
+    "days_ok": 366,
+    "days_total": 366,
+    "acts_fetched": 19830
    },
    "payment": {
-    "days_ok": 364,
-    "days_total": 365,
-    "acts_fetched": 20585
+    "days_ok": 365,
+    "days_total": 366,
+    "acts_fetched": 20677
    }
   },
-  "days_total": 365,
-  "days_min": 364,
+  "days_total": 366,
+  "days_min": 365,
   "complete": true,
   "share": 0.997,
-  "ted_months": 12,
+  "ted_months": 13,
   "first": "2026-01-01",
-  "last": "2026-12-31"
+  "last": "2027-01-01"
  },
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "source": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/help"

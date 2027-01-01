@@ -51,29 +51,6 @@
      "regular_budget"
     ]
    }
-  },
-  {
-   "id": "kimdis:26AWRD020551294",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020551294",
-   "title": "€1.5m award: ΑΠΟΦΑΣΗ ΚΑΤΑΚΥΡΩΣΗΣ ΠΡΟΜΗΘΕΙΑΣ 15 ΑΣΘΕΝΟΦΟΡΩΝ-ΟΧΗΜΑΤΩΝ ΠΕΡΙΦ. ΗΠΕΊΡΟΥ",
-   "content_text": "6th Health District of Peloponnese, Ionian Islands, Epirus & Western Greece (Epirus), 2026-12-17. Value €1.5m excluding VAT. Contractor: STAR AUTOMOTIVE ΕΛΛΑΣ ΜΟΝΟΠΡΟΣΩΠΗ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020551294 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "other",
-    "Epirus"
-   ],
-   "_radar": {
-    "value_eur": 1537500.0,
-    "kind": "award",
-    "buyer": "6Η ΔΥΠΕ ΠΕΛΛΟΠΟΝΗΣΟΥ ΙΟΝΙΩΝ, ΗΠΕΙΡΟΥ & ΔΥΤ.ΕΛΛΑΔΑΣ",
-    "region": "EL54",
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "not_stated"
-    ]
-   }
   }
  ]
 }

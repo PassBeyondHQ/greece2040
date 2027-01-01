@@ -7,6 +7,29 @@
  "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
  "items": [
   {
+   "id": "kimdis:26SYMV020575740",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020575740",
+   "title": "€2.3m contract: Agreement",
+   "content_text": "Municipal Water Supply and Sewerage Enterprise (D.E.Y.A.) of Paros (South Aegean), 2026-12-31. Value €2.3m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020575740 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2026-12-31T12:00:00Z",
+   "tags": [
+    "water_waste",
+    "South Aegean"
+   ],
+   "_radar": {
+    "value_eur": 2298000.0,
+    "kind": "contract",
+    "buyer": "ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ ΑΠΟΧΕΤΕΥΣΗΣ (Δ.Ε.Υ.Α.) ΠΑΡΟΥ",
+    "region": "EL42",
+    "municipality": null,
+    "sector": "water_waste",
+    "funding": [
+     "regular_budget"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26SYMV020547017",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020547017",

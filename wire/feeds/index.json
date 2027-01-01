@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:05:02+00:00",
+ "generated": "2027-01-01T04:05:27+00:00",
  "feeds": [
   {
    "facet": "all",
@@ -225,7 +225,7 @@
    "value": "all",
    "label": "Greece 2040: δελτίο στοιχείων",
    "lang": "el",
-   "items": 8,
+   "items": 9,
    "rss": "https://greece2040.com/wire/feeds/el/all.xml",
    "atom": "https://greece2040.com/wire/feeds/el/all.atom",
    "json": "https://greece2040.com/wire/feeds/el/all.json"
@@ -290,8 +290,8 @@
    "value": "economy",
    "label": "economy",
    "lang": "el",
-   "items": 3,
-   "latest": "2026-12-28",
+   "items": 4,
+   "latest": "2027-01-01",
    "rss": "https://greece2040.com/wire/feeds/el/topic/economy.xml",
    "atom": "https://greece2040.com/wire/feeds/el/topic/economy.atom",
    "json": "https://greece2040.com/wire/feeds/el/topic/economy.json"
@@ -323,8 +323,8 @@
    "value": "investment",
    "label": "investment",
    "lang": "el",
-   "items": 4,
-   "latest": "2026-12-29",
+   "items": 5,
+   "latest": "2027-01-01",
    "rss": "https://greece2040.com/wire/feeds/el/topic/investment.xml",
    "atom": "https://greece2040.com/wire/feeds/el/topic/investment.atom",
    "json": "https://greece2040.com/wire/feeds/el/topic/investment.json"

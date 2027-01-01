@@ -1,7 +1,7 @@
 {
  "licence": "Greece 2040 compilation, CC BY 4.0: free to use with credit to Greece 2040 (greece2040.com).",
  "source_terms": "The figures are official statistics re-used under their sources' own terms: Eurostat and the ECB allow re-use with the source acknowledged; OECD and World Bank data are published under CC BY 4.0.",
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "about": "Greece 2040 Scorecard findings. Ranked by newsworthiness score (type of milestone x indicator weight x data freshness, with a penalty for repeating an indicator). Every number comes from data/tidy.csv.",
  "findings": [
   {
@@ -9,7 +9,7 @@
    "group": "Public finances",
    "family": "yields",
    "type": "crossing_peer",
-   "score": 13.65,
+   "score": 13.0,
    "sentence": "Greece's 10-year government bond yield has been below France's since June 2026: 4.19% against 4.81% in November 2026; it first moved below in August 2025, the first time in data going back to September 1992.",
    "headline": "Greece's 10-year bond yield is now below France's",
    "numbers": {
@@ -35,7 +35,7 @@
     "note": "EMU convergence criterion bond yield, monthly average. Estonia has no benchmark bond and is not covered. No EU aggregate is published."
    },
    "period": "2026-11",
-   "rank_score": 13.65,
+   "rank_score": 13.0,
    "rank": 1,
    "id": "bond_yield:crossing_peer"
   },
@@ -44,7 +44,7 @@
    "group": "Labour",
    "family": "unemployment",
    "type": "improvement_top3_2019",
-   "score": 13.12,
+   "score": 12.5,
    "sentence": "Greece's unemployment rate fell from 17.4% in October 2019 to 7.7% in October 2026, the largest fall among 26 EU countries (EU: -0.5 percentage points).",
    "headline": "The EU's biggest fall in unemployment since October 2019",
    "numbers": {
@@ -72,7 +72,7 @@
     "note": "Monthly, seasonally adjusted, ages 15-74."
    },
    "period": "2026-10",
-   "rank_score": 13.12,
+   "rank_score": 12.5,
    "rank": 2,
    "id": "unemployment:improvement_top3_2019"
   },
@@ -81,7 +81,7 @@
    "group": "Banks",
    "family": "npl_ratio",
    "type": "improvement_top3_2019",
-   "score": 13.12,
+   "score": 12.5,
    "sentence": "Greece's non-performing loan ratio fell from 39.6% in Q2 2019 to 2.7% in Q2 2026, the largest fall among 27 EU countries.",
    "headline": "The EU's biggest fall in bad-loan ratio since Q2 2019",
    "numbers": {
@@ -109,7 +109,7 @@
     "note": "ECB consolidated banking data, gross NPL ratio (FINREP), domestic banks plus foreign subsidiaries and branches. Series starts 2014-15 (EBA definition). No EU aggregate in the series: the median of member states is shown instead."
    },
    "period": "2026-Q2",
-   "rank_score": 13.12,
+   "rank_score": 12.5,
    "rank": 3,
    "id": "npl_ratio:improvement_top3_2019"
   },
@@ -118,7 +118,7 @@
    "group": "Growth",
    "family": "gfcf_gdp",
    "type": "improvement_top3_2019",
-   "score": 12.5,
+   "score": 10.62,
    "sentence": "Greece's investment rose from 11.0% of GDP in 2019 to 18.0% of GDP in 2025, the largest rise among 27 EU countries (EU: -0.5 percentage points).",
    "headline": "Greece's investment rose more than any other EU country's since 2019",
    "numbers": {
@@ -146,7 +146,7 @@
     "note": "Gross fixed capital formation, current prices."
    },
    "period": "2025",
-   "rank_score": 12.5,
+   "rank_score": 10.62,
    "rank": 4,
    "id": "gfcf_gdp:improvement_top3_2019"
   },
@@ -155,7 +155,7 @@
    "group": "Labour",
    "family": "employment",
    "type": "improvement_top3_2019",
-   "score": 12.5,
+   "score": 10.62,
    "sentence": "Greece's employment rate (ages 20-64) rose from 60.8% in 2019 to 71.0% in 2025, the largest rise among 27 EU countries (EU: +3.4 percentage points).",
    "headline": "Greece's employment rate rose more than any other EU country's since 2019",
    "numbers": {
@@ -183,7 +183,7 @@
     "note": "Labour force survey, annual."
    },
    "period": "2025",
-   "rank_score": 12.5,
+   "rank_score": 10.62,
    "rank": 5,
    "id": "employment_rate:improvement_top3_2019"
   },
@@ -192,7 +192,7 @@
    "group": "Real estate",
    "family": "housing_overburden",
    "type": "improvement_top3_2019",
-   "score": 12.5,
+   "score": 10.62,
    "sentence": "Greece's share of people spending over 40% of disposable income on housing fell from 36.2% in 2019 to 26.4% in 2025, the largest fall among 27 EU countries (EU: -1.8 percentage points).",
    "headline": "The EU's biggest fall in housing cost overburden since 2019",
    "numbers": {
@@ -220,7 +220,7 @@
     "note": "EU-SILC: share of the population living in households where total housing costs are more than 40% of disposable income."
    },
    "period": "2025",
-   "rank_score": 12.5,
+   "rank_score": 10.62,
    "rank": 6,
    "id": "housing_overburden:improvement_top3_2019"
   },
@@ -229,7 +229,7 @@
    "group": "Public finances",
    "family": "gov_balance",
    "type": "record_best",
-   "score": 11.88,
+   "score": 10.09,
    "sentence": "Greece's government budget balance was +2.0% of GDP in 2025, the highest in data going back to 1995.",
    "headline": "Greece's budget balance at its highest on record",
    "numbers": {
@@ -252,7 +252,7 @@
     "note": "Net lending (+) / net borrowing (-) of general government."
    },
    "period": "2025",
-   "rank_score": 11.88,
+   "rank_score": 10.09,
    "rank": 7,
    "id": "gov_balance:record_best"
   },
@@ -261,7 +261,7 @@
    "group": "Public finances",
    "family": "gov_debt",
    "type": "gap_closing",
-   "score": 10.65,
+   "score": 9.06,
    "sentence": "The gap between Greece's government debt and Italy's, the next highest in the EU, narrowed from 54.7 percentage points in 2020 to 8.7 percentage points in 2025.",
    "headline": "Greece's government debt is closing in on Italy's",
    "numbers": {
@@ -287,7 +287,7 @@
     "note": "General government gross debt, Maastricht definition (EDP notification)."
    },
    "period": "2025",
-   "rank_score": 10.65,
+   "rank_score": 9.06,
    "rank": 8,
    "id": "gov_debt:gap_closing"
   },
@@ -296,7 +296,7 @@
    "group": "Growth",
    "family": "gdp",
    "type": "record_best",
-   "score": 10.62,
+   "score": 9.03,
    "sentence": "Greece's real GDP in 2025 was the highest since 2010, 10.8% above 2019.",
    "headline": "Greece's real GDP at its highest since 2010",
    "numbers": {
@@ -319,7 +319,7 @@
     "note": "Chain-linked volume index. 2007 is Greece's pre-crisis peak year."
    },
    "period": "2025",
-   "rank_score": 10.62,
+   "rank_score": 9.03,
    "rank": 9,
    "id": "real_gdp:record_best"
   },
@@ -328,7 +328,7 @@
    "group": "Real estate",
    "family": "building_permits",
    "type": "improvement_top3_2019",
-   "score": 10.0,
+   "score": 8.5,
    "sentence": "Greece's residential building permits (floor area) rose by 148.6% between 2019 and 2025, the largest rise among 27 EU countries (EU: -19.3%).",
    "headline": "Greece's building permits rose more than any other EU country's since 2019",
    "numbers": {
@@ -356,7 +356,7 @@
     "note": "Building permits for residential buildings, useful floor area (m2), index."
    },
    "period": "2025",
-   "rank_score": 10.0,
+   "rank_score": 8.5,
    "rank": 10,
    "id": "building_permits:improvement_top3_2019"
   },
@@ -365,7 +365,7 @@
    "group": "Growth",
    "family": "fdi_inflows",
    "type": "record_best",
-   "score": 9.5,
+   "score": 8.07,
    "sentence": "Greece's net FDI inflows were +5.3% of GDP in 2025, the highest in data going back to 1995.",
    "headline": "Greece's FDI inflows at their highest on record",
    "numbers": {
@@ -383,12 +383,12 @@
    "source": {
     "name": "World Bank",
     "dataset": "BX.KLT.DINV.WD.GD.ZS",
-    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2026",
+    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2027",
     "page_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
     "note": "World Bank WDI (from IMF balance of payments). Flows swing with one-off deals and holding-company structures (LU, NL, IE, CY, MT), so ranks are noisy."
    },
    "period": "2025",
-   "rank_score": 9.5,
+   "rank_score": 8.07,
    "rank": 11,
    "id": "fdi_inflows:record_best"
   },
@@ -397,7 +397,7 @@
    "group": "Tourism",
    "family": "tourism",
    "type": "record_best",
-   "score": 9.5,
+   "score": 8.07,
    "sentence": "Greece's nights spent in tourist accommodation were 156.3 million in 2025, the highest in data going back to 1995.",
    "headline": "Greece's tourist nights at their highest on record",
    "numbers": {
@@ -420,7 +420,7 @@
     "note": "Hotels, holiday accommodation and campsites (NACE I55.1-I55.3), residents and non-residents."
    },
    "period": "2025",
-   "rank_score": 9.5,
+   "rank_score": 8.07,
    "rank": 12,
    "id": "nights_total:record_best"
   },
@@ -429,7 +429,7 @@
    "group": "Energy",
    "family": "renewables",
    "type": "record_best",
-   "score": 9.5,
+   "score": 8.07,
    "sentence": "Greece's renewables share of electricity was 54.6% in 2025, the highest in data going back to 2004.",
    "headline": "Greece's renewable electricity share at its highest on record",
    "numbers": {
@@ -452,7 +452,7 @@
     "note": "Renewables share in gross electricity consumption (SHARES)."
    },
    "period": "2025",
-   "rank_score": 9.5,
+   "rank_score": 8.07,
    "rank": 13,
    "id": "renewables_electricity:record_best"
   },
@@ -461,7 +461,7 @@
    "group": "Digital and innovation",
    "family": "rd_intensity",
    "type": "record_best",
-   "score": 9.5,
+   "score": 8.07,
    "sentence": "Greece's R&D spending was 1.63% of GDP in 2025, the highest in data going back to 1995.",
    "headline": "Greece's R&D spending at its highest on record",
    "numbers": {
@@ -484,115 +484,9 @@
     "note": "Gross domestic expenditure on R&D, all sectors."
    },
    "period": "2025",
-   "rank_score": 9.5,
+   "rank_score": 8.07,
    "rank": 14,
    "id": "rd_intensity:record_best"
-  },
-  {
-   "indicator": "gdp_pc_pps",
-   "group": "Growth",
-   "family": "living",
-   "type": "record_best",
-   "score": 9.38,
-   "sentence": "Greece's GDP per person in purchasing power standards was 69.6% of the EU average in 2025, the highest since 2014.",
-   "headline": "Greece's GDP per person at its highest since 2014",
-   "numbers": {
-    "period": "2025",
-    "value": 69.6,
-    "since": "2014",
-    "first": "1995",
-    "years": 11,
-    "word": "highest"
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "nama_10_pc",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?format=JSON&lang=EN&na_item=B1GQ&unit=PC_EU27_2020_HAB_MPPS_CP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table",
-    "note": "GDP per capita in PPS, current prices, EU27 = 100."
-   },
-   "period": "2025",
-   "rank_score": 9.38,
-   "rank": 15,
-   "id": "gdp_pc_pps:record_best"
-  },
-  {
-   "indicator": "gov_interest",
-   "group": "Public finances",
-   "family": "gov_interest",
-   "type": "improvement_top3_2010",
-   "score": 9.0,
-   "sentence": "Greece's government interest bill fell from 6.1% of GDP in 2010 to 3.1% of GDP in 2025, the largest fall among 27 EU countries (EU: -0.8 percentage points).",
-   "headline": "The EU's biggest fall in interest bill since 2010",
-   "numbers": {
-    "from": "2010",
-    "to": "2025",
-    "v0": 6.1,
-    "v1": 3.1,
-    "change": -2.9999999999999996,
-    "rank": 1,
-    "n": 27,
-    "eu_change": -0.8000000000000003,
-    "period": "2025",
-    "base": "2010"
-   },
-   "chart": {
-    "kind": "bars_change",
-    "from": "2010",
-    "to": "2025"
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "gov_10a_main",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&na_item=D41PAY&sector=S13&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table",
-    "note": "Interest payable by general government (ESA 2010, D.41)."
-   },
-   "period": "2025",
-   "rank_score": 9.0,
-   "rank": 16,
-   "id": "gov_interest:improvement_top3_2010"
-  },
-  {
-   "indicator": "spread_de",
-   "group": "Public finances",
-   "family": "yields",
-   "type": "improvement_top3_2010",
-   "score": 11.81,
-   "sentence": "Greece's 10-year spread over Germany fell from 899 basis points in November 2010 to 90 basis points in November 2026, the largest fall among 25 EU countries (EU: -55 basis points).",
-   "headline": "The EU's biggest fall in spread over Germany since November 2010",
-   "numbers": {
-    "from": "2010-11",
-    "to": "2026-11",
-    "v0": 8.99,
-    "v1": 0.897,
-    "change": -8.093,
-    "rank": 1,
-    "n": 25,
-    "eu_change": -0.5520999999999999,
-    "period": "2026-11",
-    "base": "2010"
-   },
-   "chart": {
-    "kind": "bars_change",
-    "from": "2010-11",
-    "to": "2026-11"
-   },
-   "source": {
-    "name": "derived",
-    "dataset": "irt_lt_mcby_m",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_lt_mcby_m?format=JSON&lang=EN&int_rt=MCBY&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table",
-    "note": "Each country's 10-year yield minus Germany's, same month, from Eurostat irt_lt_mcby_m."
-   },
-   "period": "2026-11",
-   "rank_score": 8.27,
-   "rank": 17,
-   "id": "spread_de:improvement_top3_2010"
   },
   {
    "indicator": "credit_ratings",
@@ -667,49 +561,121 @@
    },
    "period": "2026-11-06",
    "rank_score": 8.0,
-   "rank": 18,
+   "rank": 15,
    "id": "credit_ratings:ratings_manual"
   },
   {
-   "indicator": "current_account",
-   "group": "External balance",
-   "family": "current_account",
-   "type": "no_longer_last",
-   "score": 7.5,
-   "sentence": "Greece no longer has the EU's lowest current account balance: at -5.5% of GDP in 2025 it is the fourth-lowest of 27, having had the lowest as recently as 2022.",
-   "headline": "Greece no longer has the EU's lowest current account",
+   "indicator": "gdp_pc_pps",
+   "group": "Growth",
+   "family": "living",
+   "type": "record_best",
+   "score": 7.97,
+   "sentence": "Greece's GDP per person in purchasing power standards was 69.6% of the EU average in 2025, the highest since 2014.",
+   "headline": "Greece's GDP per person at its highest since 2014",
    "numbers": {
     "period": "2025",
-    "value": -5.5,
-    "eu": 0.7,
-    "eu_kind": "EU median",
-    "rank": 24,
-    "n": 27,
-    "position": "fourth-lowest",
-    "last_worst": "2022"
+    "value": 69.6,
+    "since": "2014",
+    "first": "1995",
+    "years": 11,
+    "word": "highest"
    },
    "chart": {
-    "kind": "bars_level",
-    "period": "2025"
+    "kind": "lines",
+    "peers": []
    },
    "source": {
     "name": "Eurostat",
-    "dataset": "bop_gdp6_q",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_gdp6_q?format=JSON&lang=EN&bop_item=CA&freq=A&partner=WRL_REST&s_adj=NSA&stk_flow=BAL&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table",
-    "note": "Balance of payments, current account, annual."
+    "dataset": "nama_10_pc",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?format=JSON&lang=EN&na_item=B1GQ&unit=PC_EU27_2020_HAB_MPPS_CP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table",
+    "note": "GDP per capita in PPS, current prices, EU27 = 100."
    },
    "period": "2025",
-   "rank_score": 7.5,
-   "rank": 19,
-   "id": "current_account:no_longer_last"
+   "rank_score": 7.97,
+   "rank": 16,
+   "id": "gdp_pc_pps:record_best"
+  },
+  {
+   "indicator": "spread_de",
+   "group": "Public finances",
+   "family": "yields",
+   "type": "improvement_top3_2010",
+   "score": 11.25,
+   "sentence": "Greece's 10-year spread over Germany fell from 899 basis points in November 2010 to 90 basis points in November 2026, the largest fall among 25 EU countries (EU: -55 basis points).",
+   "headline": "The EU's biggest fall in spread over Germany since November 2010",
+   "numbers": {
+    "from": "2010-11",
+    "to": "2026-11",
+    "v0": 8.99,
+    "v1": 0.897,
+    "change": -8.093,
+    "rank": 1,
+    "n": 25,
+    "eu_change": -0.5520999999999999,
+    "period": "2026-11",
+    "base": "2010"
+   },
+   "chart": {
+    "kind": "bars_change",
+    "from": "2010-11",
+    "to": "2026-11"
+   },
+   "source": {
+    "name": "derived",
+    "dataset": "irt_lt_mcby_m",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_lt_mcby_m?format=JSON&lang=EN&int_rt=MCBY&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table",
+    "note": "Each country's 10-year yield minus Germany's, same month, from Eurostat irt_lt_mcby_m."
+   },
+   "period": "2026-11",
+   "rank_score": 7.87,
+   "rank": 17,
+   "id": "spread_de:improvement_top3_2010"
+  },
+  {
+   "indicator": "gov_interest",
+   "group": "Public finances",
+   "family": "gov_interest",
+   "type": "improvement_top3_2010",
+   "score": 7.65,
+   "sentence": "Greece's government interest bill fell from 6.1% of GDP in 2010 to 3.1% of GDP in 2025, the largest fall among 27 EU countries (EU: -0.8 percentage points).",
+   "headline": "The EU's biggest fall in interest bill since 2010",
+   "numbers": {
+    "from": "2010",
+    "to": "2025",
+    "v0": 6.1,
+    "v1": 3.1,
+    "change": -2.9999999999999996,
+    "rank": 1,
+    "n": 27,
+    "eu_change": -0.8000000000000003,
+    "period": "2025",
+    "base": "2010"
+   },
+   "chart": {
+    "kind": "bars_change",
+    "from": "2010",
+    "to": "2025"
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "gov_10a_main",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&na_item=D41PAY&sector=S13&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table",
+    "note": "Interest payable by general government (ESA 2010, D.41)."
+   },
+   "period": "2025",
+   "rank_score": 7.65,
+   "rank": 18,
+   "id": "gov_interest:improvement_top3_2010"
   },
   {
    "indicator": "youth_unemployment",
    "group": "Labour",
    "family": "unemployment",
    "type": "improvement_top3_2019",
-   "score": 10.5,
+   "score": 10.0,
    "sentence": "Greece's youth unemployment rate fell from 38.0% in October 2019 to 14.7% in October 2026, the largest fall among 21 EU countries (EU: +0.3 percentage points).",
    "headline": "The EU's biggest fall in youth unemployment since October 2019",
    "numbers": {
@@ -737,138 +703,9 @@
     "note": "Monthly, seasonally adjusted, under 25. Greek monthly youth figures move a lot from month to month."
    },
    "period": "2026-10",
-   "rank_score": 7.35,
-   "rank": 20,
-   "id": "youth_unemployment:improvement_top3_2019"
-  },
-  {
-   "indicator": "gdp_growth",
-   "group": "Growth",
-   "family": "gdp",
-   "type": "crossing_eu",
-   "score": 10.0,
-   "sentence": "Greece's real GDP growth has been above the EU average since 2021: +2.1% against +1.4% in 2025.",
-   "headline": "Greece's GDP growth is now above the EU average",
-   "numbers": {
-    "period": "2025",
-    "value": 2.1,
-    "other": "EU27_2020",
-    "other_value": 1.4,
-    "since": "2021",
-    "first_time": false,
-    "first_ever": null
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "nama_10_gdp",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=B1GQ&unit=CLV_PCH_PRE&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
-    "note": "Chain-linked volumes, % change on previous year."
-   },
-   "period": "2025",
    "rank_score": 7.0,
-   "rank": 21,
-   "id": "gdp_growth:crossing_eu"
-  },
-  {
-   "indicator": "industrial_production",
-   "group": "Growth",
-   "family": "industrial_production",
-   "type": "record_best",
-   "score": 6.8,
-   "sentence": "Greece's industrial production in 2025 was the highest since 2008, 21.6% above 2019.",
-   "headline": "Greece's industrial output at its highest since 2008",
-   "numbers": {
-    "period": "2025",
-    "value": 112.6,
-    "since": "2008",
-    "first": "2000",
-    "years": 17,
-    "word": "highest"
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "sts_inpr_a",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_a?format=JSON&lang=EN&nace_r2=B-D&s_adj=CA&unit=I21&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_a/default/table",
-    "note": "Mining, manufacturing and energy (NACE B-D), calendar adjusted."
-   },
-   "period": "2025",
-   "rank_score": 6.8,
-   "rank": 22,
-   "id": "industrial_production:record_best"
-  },
-  {
-   "indicator": "house_prices",
-   "group": "Real estate",
-   "family": "house_prices",
-   "type": "record_neutral",
-   "score": 6.65,
-   "sentence": "Greece's house prices in 2025 were the highest in data going back to 1997, 69.4% above 2019.",
-   "headline": "Greece's house prices at their highest on record",
-   "numbers": {
-    "period": "2025",
-    "value": 178.704750001472,
-    "since": null,
-    "first": "1997",
-    "years": 28,
-    "word": "highest"
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "OECD",
-    "dataset": "DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES",
-    "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MPD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES,1.0/BEL+BGR+CZE+DNK+DEU+EST+IRL+GRC+ESP+FRA+HRV+ITA+CYP+LVA+LTU+LUX+HUN+MLT+NLD+AUT+POL+PRT+ROU+SVN+SVK+FIN+SWE+EA.A+Q.HPI+HPI_YDH+RHP.?startPeriod=1990&format=csv",
-    "page_url": "https://data-explorer.oecd.org/vis?df[ag]=OECD.ECO.MPD&df[id]=DSD_AN_HOUSE_PRICES%40DF_HOUSE_PRICES",
-    "note": "OECD analytical house price database, nominal. Greek data from the Bank of Greece. No Cyprus or Malta; euro area aggregate instead of EU."
-   },
-   "period": "2025",
-   "rank_score": 6.65,
-   "rank": 23,
-   "id": "house_prices:record_neutral"
-  },
-  {
-   "indicator": "nights_foreign",
-   "group": "Tourism",
-   "family": "tourism",
-   "type": "record_best",
-   "score": 9.5,
-   "sentence": "Greece's nights spent by foreign visitors were 131.1 million in 2025, the highest in data going back to 1995.",
-   "headline": "Greece's foreign tourist nights at their highest on record",
-   "numbers": {
-    "period": "2025",
-    "value": 131051335.0,
-    "since": null,
-    "first": "1995",
-    "years": 30,
-    "word": "highest"
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "tour_occ_ninat",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_ninat?format=JSON&lang=EN&c_resid=FOR&nace_r2=I551-I553&unit=NR&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table",
-    "note": "Non-resident guests, NACE I55.1-I55.3."
-   },
-   "period": "2025",
-   "rank_score": 6.65,
-   "rank": 24,
-   "id": "nights_foreign:record_best"
+   "rank": 19,
+   "id": "youth_unemployment:improvement_top3_2019"
   },
   {
    "indicator": "egov_users",
@@ -900,55 +737,90 @@
    },
    "period": "2026",
    "rank_score": 6.4,
-   "rank": 25,
+   "rank": 20,
    "id": "egov_users:crossing_eu"
   },
   {
-   "indicator": "real_productivity",
-   "group": "Labour",
-   "family": "productivity",
-   "type": "record_best",
-   "score": 6.0,
-   "sentence": "Greece's real output per hour worked in 2025 was the highest since 2020, 1.8% above 2019.",
-   "headline": "Greece's real productivity at its highest since 2020",
+   "indicator": "current_account",
+   "group": "External balance",
+   "family": "current_account",
+   "type": "no_longer_last",
+   "score": 6.38,
+   "sentence": "Greece no longer has the EU's lowest current account balance: at -5.5% of GDP in 2025 it is the fourth-lowest of 27, having had the lowest as recently as 2022.",
+   "headline": "Greece no longer has the EU's lowest current account",
    "numbers": {
     "period": "2025",
-    "value": 98.949,
-    "since": "2020",
-    "first": "1995",
-    "years": 5,
-    "word": "highest"
+    "value": -5.5,
+    "eu": 0.7,
+    "eu_kind": "EU median",
+    "rank": 24,
+    "n": 27,
+    "position": "fourth-lowest",
+    "last_worst": "2022"
    },
    "chart": {
-    "kind": "lines",
-    "peers": []
+    "kind": "bars_level",
+    "period": "2025"
    },
    "source": {
     "name": "Eurostat",
-    "dataset": "nama_10_lp_ulc",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?format=JSON&lang=EN&na_item=RLPR_HW&unit=I15&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table",
-    "note": "Real labour productivity per hour worked, index."
+    "dataset": "bop_gdp6_q",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_gdp6_q?format=JSON&lang=EN&bop_item=CA&freq=A&partner=WRL_REST&s_adj=NSA&stk_flow=BAL&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table",
+    "note": "Balance of payments, current account, annual."
    },
    "period": "2025",
-   "rank_score": 6.0,
-   "rank": 26,
-   "id": "real_productivity:record_best"
+   "rank_score": 6.38,
+   "rank": 21,
+   "id": "current_account:no_longer_last"
   },
   {
-   "indicator": "construction_output",
-   "group": "Real estate",
-   "family": "construction_output",
-   "type": "record_best",
-   "score": 6.0,
-   "sentence": "Greece's construction output in 2025 was the highest since 2016, 46.6% above 2019.",
-   "headline": "Greece's construction output at its highest since 2016",
+   "indicator": "gdp_growth",
+   "group": "Growth",
+   "family": "gdp",
+   "type": "crossing_eu",
+   "score": 8.5,
+   "sentence": "Greece's real GDP growth has been above the EU average since 2021: +2.1% against +1.4% in 2025.",
+   "headline": "Greece's GDP growth is now above the EU average",
    "numbers": {
     "period": "2025",
-    "value": 151.7,
-    "since": "2016",
+    "value": 2.1,
+    "other": "EU27_2020",
+    "other_value": 1.4,
+    "since": "2021",
+    "first_time": false,
+    "first_ever": null
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "nama_10_gdp",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=B1GQ&unit=CLV_PCH_PRE&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+    "note": "Chain-linked volumes, % change on previous year."
+   },
+   "period": "2025",
+   "rank_score": 5.95,
+   "rank": 22,
+   "id": "gdp_growth:crossing_eu"
+  },
+  {
+   "indicator": "industrial_production",
+   "group": "Growth",
+   "family": "industrial_production",
+   "type": "record_best",
+   "score": 5.78,
+   "sentence": "Greece's industrial production in 2025 was the highest since 2008, 21.6% above 2019.",
+   "headline": "Greece's industrial output at its highest since 2008",
+   "numbers": {
+    "period": "2025",
+    "value": 112.6,
+    "since": "2008",
     "first": "2000",
-    "years": 9,
+    "years": 17,
     "word": "highest"
    },
    "chart": {
@@ -957,15 +829,79 @@
    },
    "source": {
     "name": "Eurostat",
-    "dataset": "sts_copr_a",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_copr_a?format=JSON&lang=EN&nace_r2=F&s_adj=CA&unit=I21&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/sts_copr_a/default/table",
-    "note": "Production in construction (NACE F), calendar adjusted, index."
+    "dataset": "sts_inpr_a",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_a?format=JSON&lang=EN&nace_r2=B-D&s_adj=CA&unit=I21&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_a/default/table",
+    "note": "Mining, manufacturing and energy (NACE B-D), calendar adjusted."
    },
    "period": "2025",
-   "rank_score": 6.0,
-   "rank": 27,
-   "id": "construction_output:record_best"
+   "rank_score": 5.78,
+   "rank": 23,
+   "id": "industrial_production:record_best"
+  },
+  {
+   "indicator": "house_prices",
+   "group": "Real estate",
+   "family": "house_prices",
+   "type": "record_neutral",
+   "score": 5.65,
+   "sentence": "Greece's house prices in 2025 were the highest in data going back to 1997, 69.4% above 2019.",
+   "headline": "Greece's house prices at their highest on record",
+   "numbers": {
+    "period": "2025",
+    "value": 178.704750001472,
+    "since": null,
+    "first": "1997",
+    "years": 28,
+    "word": "highest"
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "OECD",
+    "dataset": "DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES",
+    "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MPD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES,1.0/BEL+BGR+CZE+DNK+DEU+EST+IRL+GRC+ESP+FRA+HRV+ITA+CYP+LVA+LTU+LUX+HUN+MLT+NLD+AUT+POL+PRT+ROU+SVN+SVK+FIN+SWE+EA.A+Q.HPI+HPI_YDH+RHP.?startPeriod=1990&format=csv",
+    "page_url": "https://data-explorer.oecd.org/vis?df[ag]=OECD.ECO.MPD&df[id]=DSD_AN_HOUSE_PRICES%40DF_HOUSE_PRICES",
+    "note": "OECD analytical house price database, nominal. Greek data from the Bank of Greece. No Cyprus or Malta; euro area aggregate instead of EU."
+   },
+   "period": "2025",
+   "rank_score": 5.65,
+   "rank": 24,
+   "id": "house_prices:record_neutral"
+  },
+  {
+   "indicator": "nights_foreign",
+   "group": "Tourism",
+   "family": "tourism",
+   "type": "record_best",
+   "score": 8.07,
+   "sentence": "Greece's nights spent by foreign visitors were 131.1 million in 2025, the highest in data going back to 1995.",
+   "headline": "Greece's foreign tourist nights at their highest on record",
+   "numbers": {
+    "period": "2025",
+    "value": 131051335.0,
+    "since": null,
+    "first": "1995",
+    "years": 30,
+    "word": "highest"
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "tour_occ_ninat",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_ninat?format=JSON&lang=EN&c_resid=FOR&nace_r2=I551-I553&unit=NR&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table",
+    "note": "Non-resident guests, NACE I55.1-I55.3."
+   },
+   "period": "2025",
+   "rank_score": 5.65,
+   "rank": 25,
+   "id": "nights_foreign:record_best"
   },
   {
    "indicator": "digital_skills",
@@ -999,15 +935,79 @@
    },
    "period": "2026",
    "rank_score": 5.6,
-   "rank": 28,
+   "rank": 26,
    "id": "digital_skills:crossing_peer"
+  },
+  {
+   "indicator": "real_productivity",
+   "group": "Labour",
+   "family": "productivity",
+   "type": "record_best",
+   "score": 5.1,
+   "sentence": "Greece's real output per hour worked in 2025 was the highest since 2020, 1.8% above 2019.",
+   "headline": "Greece's real productivity at its highest since 2020",
+   "numbers": {
+    "period": "2025",
+    "value": 98.949,
+    "since": "2020",
+    "first": "1995",
+    "years": 5,
+    "word": "highest"
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "nama_10_lp_ulc",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?format=JSON&lang=EN&na_item=RLPR_HW&unit=I15&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table",
+    "note": "Real labour productivity per hour worked, index."
+   },
+   "period": "2025",
+   "rank_score": 5.1,
+   "rank": 27,
+   "id": "real_productivity:record_best"
+  },
+  {
+   "indicator": "construction_output",
+   "group": "Real estate",
+   "family": "construction_output",
+   "type": "record_best",
+   "score": 5.1,
+   "sentence": "Greece's construction output in 2025 was the highest since 2016, 46.6% above 2019.",
+   "headline": "Greece's construction output at its highest since 2016",
+   "numbers": {
+    "period": "2025",
+    "value": 151.7,
+    "since": "2016",
+    "first": "2000",
+    "years": 9,
+    "word": "highest"
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "sts_copr_a",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_copr_a?format=JSON&lang=EN&nace_r2=F&s_adj=CA&unit=I21&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/sts_copr_a/default/table",
+    "note": "Production in construction (NACE F), calendar adjusted, index."
+   },
+   "period": "2025",
+   "rank_score": 5.1,
+   "rank": 28,
+   "id": "construction_output:record_best"
   },
   {
    "indicator": "female_employment",
    "group": "Labour",
    "family": "employment",
    "type": "record_best",
-   "score": 7.6,
+   "score": 6.46,
    "sentence": "Greece's employment rate of women (ages 20-64) was 62.3% in 2025, the highest in data going back to 2009.",
    "headline": "Greece's employment rate of women at its highest on record",
    "numbers": {
@@ -1030,7 +1030,7 @@
     "note": "Labour force survey, annual."
    },
    "period": "2025",
-   "rank_score": 5.32,
+   "rank_score": 4.52,
    "rank": 29,
    "id": "female_employment:record_best"
   },
@@ -1039,7 +1039,7 @@
    "group": "Labour",
    "family": "pay",
    "type": "record_best",
-   "score": 5.1,
+   "score": 4.33,
    "sentence": "Greece's compensation per employee in purchasing power was 27,890 PPS in 2025, the highest since 2009.",
    "headline": "Greece's pay per employee at its highest since 2009",
    "numbers": {
@@ -1062,7 +1062,7 @@
     "note": "Compensation of employees (wages plus employer social contributions) per employee, in purchasing power standards."
    },
    "period": "2025",
-   "rank_score": 5.1,
+   "rank_score": 4.33,
    "rank": 30,
    "id": "comp_pps:record_best"
   },
@@ -1071,7 +1071,7 @@
    "group": "Labour",
    "family": "unemployment",
    "type": "improvement_top3_2019",
-   "score": 10.0,
+   "score": 8.5,
    "sentence": "Greece's long-term unemployment rate fell from 11.3% in 2019 to 5.0% in 2025, the largest fall among 27 EU countries (EU: -0.8 percentage points).",
    "headline": "The EU's biggest fall in long-term unemployment since 2019",
    "numbers": {
@@ -1099,7 +1099,7 @@
     "note": "Unemployed for 12 months or more, ages 15-74."
    },
    "period": "2025",
-   "rank_score": 5.0,
+   "rank_score": 4.25,
    "rank": 31,
    "id": "ltu_rate:improvement_top3_2019"
   },
@@ -1108,7 +1108,7 @@
    "group": "Growth",
    "family": "living",
    "type": "record_best",
-   "score": 6.38,
+   "score": 5.25,
    "sentence": "Greece's actual individual consumption per person was 81% of the EU average in 2024, the highest since 2011.",
    "headline": "Greece's consumption per person at its highest since 2011",
    "numbers": {
@@ -1131,7 +1131,7 @@
     "note": "Actual individual consumption per capita in PPS, EU27 = 100: a measure of material living standards."
    },
    "period": "2024",
-   "rank_score": 4.47,
+   "rank_score": 3.67,
    "rank": 32,
    "id": "aic_pc_pps:record_best"
   },
@@ -1140,7 +1140,7 @@
    "group": "Banks",
    "family": "npl_ratio",
    "type": "improvement_top3_crisis",
-   "score": 11.16,
+   "score": 10.62,
    "sentence": "Greece's non-performing loan ratio fell from 47.4% at its crisis peak in Q3 2016 to 2.7% in Q2 2026, the largest fall among 27 EU countries.",
    "headline": "The EU's biggest fall in bad-loan ratio since Q3 2016",
    "numbers": {
@@ -1168,7 +1168,7 @@
     "note": "ECB consolidated banking data, gross NPL ratio (FINREP), domestic banks plus foreign subsidiaries and branches. Series starts 2014-15 (EBA definition). No EU aggregate in the series: the median of member states is shown instead."
    },
    "period": "2026-Q2",
-   "rank_score": 3.52,
+   "rank_score": 3.35,
    "rank": 33,
    "id": "npl_ratio:improvement_top3_crisis"
   },
@@ -1177,7 +1177,7 @@
    "group": "Real estate",
    "family": "house_prices",
    "type": "improvement_top3_2019",
-   "score": 4.8,
+   "score": 4.08,
    "sentence": "Greece's real house prices rose by 45.1% between 2019 and 2025, the second-largest rise among 25 EU countries (euro area: +6.5%).",
    "headline": "Greece's real house prices: the EU's second-largest rise since 2019",
    "numbers": {
@@ -1205,7 +1205,7 @@
     "note": "OECD: nominal house prices deflated by the private consumption deflator."
    },
    "period": "2025",
-   "rank_score": 3.36,
+   "rank_score": 2.86,
    "rank": 34,
    "id": "real_house_prices:improvement_top3_2019"
   },
@@ -1214,7 +1214,7 @@
    "group": "Public finances",
    "family": "gov_debt",
    "type": "improvement_top3_crisis",
-   "score": 10.62,
+   "score": 9.03,
    "sentence": "Greece's government debt fell from 209.4% of GDP at its crisis peak in 2020 to 145.4% of GDP in 2025, the largest fall among 27 EU countries (EU: -7.9 percentage points).",
    "headline": "The EU's biggest fall in government debt since 2020",
    "numbers": {
@@ -1242,7 +1242,7 @@
     "note": "General government gross debt, Maastricht definition (EDP notification)."
    },
    "period": "2025",
-   "rank_score": 3.35,
+   "rank_score": 2.84,
    "rank": 35,
    "id": "gov_debt:improvement_top3_crisis"
   },
@@ -1251,7 +1251,7 @@
    "group": "Public finances",
    "family": "gov_balance",
    "type": "improvement_top3_crisis",
-   "score": 10.62,
+   "score": 9.03,
    "sentence": "Greece's government budget balance rose from -15.4% of GDP at its crisis low in 2009 to +2.0% of GDP in 2025, the largest rise among 27 EU countries (EU: +3.0 percentage points).",
    "headline": "Greece's budget balance rose more than any other EU country's since 2009",
    "numbers": {
@@ -1279,7 +1279,7 @@
     "note": "Net lending (+) / net borrowing (-) of general government."
    },
    "period": "2025",
-   "rank_score": 3.35,
+   "rank_score": 2.84,
    "rank": 36,
    "id": "gov_balance:improvement_top3_crisis"
   },
@@ -1288,7 +1288,7 @@
    "group": "Growth",
    "family": "gfcf_gdp",
    "type": "record_best",
-   "score": 10.62,
+   "score": 9.03,
    "sentence": "Greece's investment was 18.0% of GDP in 2025, the highest since 2009.",
    "headline": "Greece's investment at its highest since 2009",
    "numbers": {
@@ -1311,7 +1311,7 @@
     "note": "Gross fixed capital formation, current prices."
    },
    "period": "2025",
-   "rank_score": 3.35,
+   "rank_score": 2.84,
    "rank": 37,
    "id": "gfcf_gdp:record_best"
   },
@@ -1320,7 +1320,7 @@
    "group": "Real estate",
    "family": "housing_overburden",
    "type": "improvement_top3_crisis",
-   "score": 10.62,
+   "score": 9.03,
    "sentence": "Greece's share of people spending over 40% of disposable income on housing fell from 45.5% at its crisis peak in 2015 to 26.4% in 2025, the largest fall among 27 EU countries (EU: -3.6 percentage points).",
    "headline": "The EU's biggest fall in housing cost overburden since 2015",
    "numbers": {
@@ -1348,7 +1348,7 @@
     "note": "EU-SILC: share of the population living in households where total housing costs are more than 40% of disposable income."
    },
    "period": "2025",
-   "rank_score": 3.35,
+   "rank_score": 2.84,
    "rank": 38,
    "id": "housing_overburden:improvement_top3_crisis"
   },
@@ -1357,7 +1357,7 @@
    "group": "Tourism",
    "family": "tourism",
    "type": "record_best",
-   "score": 6.65,
+   "score": 5.65,
    "sentence": "Greece's travel receipts were €23.6 billion in 2025, the highest in data going back to 2010.",
    "headline": "Greece's travel receipts at their highest on record",
    "numbers": {
@@ -1380,7 +1380,7 @@
     "note": "Balance of payments, services: travel, credit (spending by non-residents)."
    },
    "period": "2025",
-   "rank_score": 3.33,
+   "rank_score": 2.83,
    "rank": 39,
    "id": "travel_receipts:record_best"
   },
@@ -1389,7 +1389,7 @@
    "group": "Labour",
    "family": "pay",
    "type": "record_best",
-   "score": 4.5,
+   "score": 3.82,
    "sentence": "Greece's average full-time adjusted salary was €18,772 in 2025, the highest since 2012.",
    "headline": "Greece's average salary at its highest since 2012",
    "numbers": {
@@ -1412,49 +1412,16 @@
     "note": "Average full-time adjusted salary per employee, nominal euros (national accounts). Non-euro countries move with exchange rates."
    },
    "period": "2025",
-   "rank_score": 3.15,
+   "rank_score": 2.67,
    "rank": 40,
    "id": "avg_salary:record_best"
-  },
-  {
-   "indicator": "renewables_electricity",
-   "group": "Energy",
-   "family": "renewables",
-   "type": "crossing_eu",
-   "score": 9.5,
-   "sentence": "Greece's renewables share of electricity has been above the EU average since 2022, for the first time in data going back to 2004: 54.6% against 49.9% in 2025.",
-   "headline": "Greece's renewable electricity share is now above the EU average for the first time",
-   "numbers": {
-    "period": "2025",
-    "value": 54.642,
-    "other": "EU27_2020",
-    "other_value": 49.933,
-    "since": "2022",
-    "first_time": true,
-    "first_ever": null
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "nrg_ind_ren",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ren?format=JSON&lang=EN&nrg_bal=REN_ELC&unit=PC&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=2004",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
-    "note": "Renewables share in gross electricity consumption (SHARES)."
-   },
-   "period": "2025",
-   "rank_score": 2.99,
-   "rank": 41,
-   "id": "renewables_electricity:crossing_eu"
   },
   {
    "indicator": "bond_yield",
    "group": "Public finances",
    "family": "yields",
    "type": "crossing_peer",
-   "score": 11.94,
+   "score": 11.38,
    "sentence": "Greece's 10-year government bond yield has been below Italy's since December 2022: 4.19% against 4.50% in November 2026.",
    "headline": "Greece's 10-year bond yield is now below Italy's",
    "numbers": {
@@ -1480,16 +1447,49 @@
     "note": "EMU convergence criterion bond yield, monthly average. Estonia has no benchmark bond and is not covered. No EU aggregate is published."
    },
    "period": "2026-11",
-   "rank_score": 2.69,
-   "rank": 42,
+   "rank_score": 2.56,
+   "rank": 41,
    "id": "bond_yield:crossing_peer"
+  },
+  {
+   "indicator": "renewables_electricity",
+   "group": "Energy",
+   "family": "renewables",
+   "type": "crossing_eu",
+   "score": 8.07,
+   "sentence": "Greece's renewables share of electricity has been above the EU average since 2022, for the first time in data going back to 2004: 54.6% against 49.9% in 2025.",
+   "headline": "Greece's renewable electricity share is now above the EU average for the first time",
+   "numbers": {
+    "period": "2025",
+    "value": 54.642,
+    "other": "EU27_2020",
+    "other_value": 49.933,
+    "since": "2022",
+    "first_time": true,
+    "first_ever": null
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "nrg_ind_ren",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ren?format=JSON&lang=EN&nrg_bal=REN_ELC&unit=PC&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=2004",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+    "note": "Renewables share in gross electricity consumption (SHARES)."
+   },
+   "period": "2025",
+   "rank_score": 2.54,
+   "rank": 42,
+   "id": "renewables_electricity:crossing_eu"
   },
   {
    "indicator": "gov_interest",
    "group": "Public finances",
    "family": "gov_interest",
    "type": "improvement_top3_crisis",
-   "score": 8.5,
+   "score": 7.22,
    "sentence": "Greece's government interest bill fell from 7.7% of GDP at its crisis peak in 2011 to 3.1% of GDP in 2025, the largest fall among 27 EU countries (EU: -1.0 percentage points).",
    "headline": "The EU's biggest fall in interest bill since 2011",
    "numbers": {
@@ -1517,7 +1517,7 @@
     "note": "Interest payable by general government (ESA 2010, D.41)."
    },
    "period": "2025",
-   "rank_score": 2.68,
+   "rank_score": 2.27,
    "rank": 43,
    "id": "gov_interest:improvement_top3_crisis"
   },
@@ -1526,7 +1526,7 @@
    "group": "Growth",
    "family": "fdi_inflows",
    "type": "rank_climb",
-   "score": 8.5,
+   "score": 7.22,
    "sentence": "Greece moved up from 18th to 4th place among 27 EU countries on net FDI inflows between 2019 and 2025 (1st = highest).",
    "headline": "Greece moved up 14 places in the EU on FDI inflows",
    "numbers": {
@@ -1543,12 +1543,12 @@
    "source": {
     "name": "World Bank",
     "dataset": "BX.KLT.DINV.WD.GD.ZS",
-    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2026",
+    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2027",
     "page_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
     "note": "World Bank WDI (from IMF balance of payments). Flows swing with one-off deals and holding-company structures (LU, NL, IE, CY, MT), so ranks are noisy."
    },
    "period": "2025",
-   "rank_score": 2.68,
+   "rank_score": 2.27,
    "rank": 44,
    "id": "fdi_inflows:rank_climb"
   },
@@ -1557,7 +1557,7 @@
    "group": "Real estate",
    "family": "building_permits",
    "type": "improvement_top3_crisis",
-   "score": 8.5,
+   "score": 7.22,
    "sentence": "Greece's residential building permits (floor area) rose by 411.2% between its crisis low in 2015 and 2025, the largest rise among 27 EU countries (EU: +4.8%).",
    "headline": "Greece's building permits rose more than any other EU country's since 2015",
    "numbers": {
@@ -1585,7 +1585,7 @@
     "note": "Building permits for residential buildings, useful floor area (m2), index."
    },
    "period": "2025",
-   "rank_score": 2.68,
+   "rank_score": 2.27,
    "rank": 45,
    "id": "building_permits:improvement_top3_crisis"
   },
@@ -1594,7 +1594,7 @@
    "group": "Digital and innovation",
    "family": "rd_intensity",
    "type": "crossing_peer",
-   "score": 8.5,
+   "score": 7.22,
    "sentence": "Greece's R&D spending has been above Italy's since 2021, for the first time in data going back to 1995: 1.63% of GDP against 1.37% of GDP in 2025.",
    "headline": "Greece's R&D spending is now above Italy's for the first time",
    "numbers": {
@@ -1620,7 +1620,7 @@
     "note": "Gross domestic expenditure on R&D, all sectors."
    },
    "period": "2025",
-   "rank_score": 2.68,
+   "rank_score": 2.27,
    "rank": 46,
    "id": "rd_intensity:crossing_peer"
   },
@@ -1629,7 +1629,7 @@
    "group": "Labour",
    "family": "employment",
    "type": "record_best",
-   "score": 11.88,
+   "score": 10.09,
    "sentence": "Greece's employment rate (ages 20-64) was 71.0% in 2025, the highest in data going back to 2009.",
    "headline": "Greece's employment rate at its highest on record",
    "numbers": {
@@ -1652,41 +1652,9 @@
     "note": "Labour force survey, annual."
    },
    "period": "2025",
-   "rank_score": 2.67,
+   "rank_score": 2.27,
    "rank": 47,
    "id": "employment_rate:record_best"
-  },
-  {
-   "indicator": "hh_income_pps",
-   "group": "Living standards",
-   "family": "living",
-   "type": "record_best",
-   "score": 4.5,
-   "sentence": "Greece's household disposable income per person was 21,524 PPS in 2025, the highest in data going back to 2014.",
-   "headline": "Greece's household income at its highest on record",
-   "numbers": {
-    "period": "2025",
-    "value": 21524.0,
-    "since": null,
-    "first": "2014",
-    "years": 11,
-    "word": "highest"
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "tec00113",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tec00113?format=JSON&lang=EN&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/tec00113/default/table",
-    "note": "Adjusted gross disposable income of households per capita, in purchasing power standards."
-   },
-   "period": "2025",
-   "rank_score": 2.25,
-   "rank": 48,
-   "id": "hh_income_pps:record_best"
   },
   {
    "indicator": "egov_users",
@@ -1720,15 +1688,47 @@
    },
    "period": "2026",
    "rank_score": 2.02,
-   "rank": 49,
+   "rank": 48,
    "id": "egov_users:crossing_peer"
+  },
+  {
+   "indicator": "hh_income_pps",
+   "group": "Living standards",
+   "family": "living",
+   "type": "record_best",
+   "score": 3.82,
+   "sentence": "Greece's household disposable income per person was 21,524 PPS in 2025, the highest in data going back to 2014.",
+   "headline": "Greece's household income at its highest on record",
+   "numbers": {
+    "period": "2025",
+    "value": 21524.0,
+    "since": null,
+    "first": "2014",
+    "years": 11,
+    "word": "highest"
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "tec00113",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tec00113?format=JSON&lang=EN&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/tec00113/default/table",
+    "note": "Adjusted gross disposable income of households per capita, in purchasing power standards."
+   },
+   "period": "2025",
+   "rank_score": 1.91,
+   "rank": 49,
+   "id": "hh_income_pps:record_best"
   },
   {
    "indicator": "min_wage",
    "group": "Labour",
    "family": "pay",
    "type": "record_best",
-   "score": 3.99,
+   "score": 3.8,
    "sentence": "Greece's monthly minimum wage was €1,073 in July 2026, the highest in data going back to January 1999.",
    "headline": "Greece's minimum wage at its highest on record",
    "numbers": {
@@ -1751,7 +1751,7 @@
     "note": "Gross monthly minimum wage in euros, January (S1) and July (S2). Five EU countries (DK, IT, AT, FI, SE) have no statutory minimum wage. Greece's figure counts 14 payments spread over 12 months."
    },
    "period": "2026-S2",
-   "rank_score": 2.0,
+   "rank_score": 1.9,
    "rank": 50,
    "id": "min_wage:record_best"
   },
@@ -1760,7 +1760,7 @@
    "group": "Growth",
    "family": "gdp",
    "type": "crossing_peer",
-   "score": 8.75,
+   "score": 7.44,
    "sentence": "Greece's real GDP growth has been above Italy's since 2022: +2.1% against +0.6% in 2025.",
    "headline": "Greece's GDP growth is now above Italy's",
    "numbers": {
@@ -1786,48 +1786,16 @@
     "note": "Chain-linked volumes, % change on previous year."
    },
    "period": "2025",
-   "rank_score": 1.97,
+   "rank_score": 1.67,
    "rank": 51,
    "id": "gdp_growth:crossing_peer"
-  },
-  {
-   "indicator": "current_account",
-   "group": "External balance",
-   "family": "current_account",
-   "type": "record_best",
-   "score": 6.0,
-   "sentence": "Greece's current account balance was -5.5% of GDP in 2025, the smallest deficit since 2019.",
-   "headline": "Greece's current account at its smallest deficit since 2019",
-   "numbers": {
-    "period": "2025",
-    "value": -5.5,
-    "since": "2019",
-    "first": "2002",
-    "years": 6,
-    "word": "smallest deficit"
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "bop_gdp6_q",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_gdp6_q?format=JSON&lang=EN&bop_item=CA&freq=A&partner=WRL_REST&s_adj=NSA&stk_flow=BAL&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table",
-    "note": "Balance of payments, current account, annual."
-   },
-   "period": "2025",
-   "rank_score": 1.89,
-   "rank": 52,
-   "id": "current_account:record_best"
   },
   {
    "indicator": "spread_de",
    "group": "Public finances",
    "family": "yields",
    "type": "improvement_top3_crisis",
-   "score": 11.16,
+   "score": 10.62,
    "sentence": "Greece's 10-year spread over Germany fell from 2739 basis points at its crisis peak in February 2012 to 90 basis points in November 2026, the largest fall among 25 EU countries (EU: -163 basis points).",
    "headline": "The EU's biggest fall in spread over Germany since February 2012",
    "numbers": {
@@ -1855,8 +1823,8 @@
     "note": "Each country's 10-year yield minus Germany's, same month, from Eurostat irt_lt_mcby_m."
    },
    "period": "2026-11",
-   "rank_score": 1.76,
-   "rank": 53,
+   "rank_score": 1.67,
+   "rank": 52,
    "id": "spread_de:improvement_top3_crisis"
   },
   {
@@ -1864,7 +1832,7 @@
    "group": "Labour",
    "family": "unemployment",
    "type": "improvement_top3_crisis",
-   "score": 11.16,
+   "score": 10.62,
    "sentence": "Greece's unemployment rate fell from 28.3% at its crisis peak in July 2013 to 7.7% in October 2026, the largest fall among 26 EU countries (EU: -5.4 percentage points).",
    "headline": "The EU's biggest fall in unemployment since July 2013",
    "numbers": {
@@ -1892,16 +1860,48 @@
     "note": "Monthly, seasonally adjusted, ages 15-74."
    },
    "period": "2026-10",
-   "rank_score": 1.76,
-   "rank": 54,
+   "rank_score": 1.67,
+   "rank": 53,
    "id": "unemployment:improvement_top3_crisis"
+  },
+  {
+   "indicator": "current_account",
+   "group": "External balance",
+   "family": "current_account",
+   "type": "record_best",
+   "score": 5.1,
+   "sentence": "Greece's current account balance was -5.5% of GDP in 2025, the smallest deficit since 2019.",
+   "headline": "Greece's current account at its smallest deficit since 2019",
+   "numbers": {
+    "period": "2025",
+    "value": -5.5,
+    "since": "2019",
+    "first": "2002",
+    "years": 6,
+    "word": "smallest deficit"
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "bop_gdp6_q",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_gdp6_q?format=JSON&lang=EN&bop_item=CA&freq=A&partner=WRL_REST&s_adj=NSA&stk_flow=BAL&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table",
+    "note": "Balance of payments, current account, annual."
+   },
+   "period": "2025",
+   "rank_score": 1.61,
+   "rank": 54,
+   "id": "current_account:record_best"
   },
   {
    "indicator": "youth_unemployment",
    "group": "Labour",
    "family": "unemployment",
    "type": "record_best",
-   "score": 9.97,
+   "score": 9.5,
    "sentence": "Greece's youth unemployment rate was 14.7% in October 2026, the lowest in data going back to April 1998.",
    "headline": "Greece's youth unemployment at its lowest on record",
    "numbers": {
@@ -1924,7 +1924,7 @@
     "note": "Monthly, seasonally adjusted, under 25. Greek monthly youth figures move a lot from month to month."
    },
    "period": "2026-10",
-   "rank_score": 1.57,
+   "rank_score": 1.5,
    "rank": 55,
    "id": "youth_unemployment:record_best"
   },
@@ -1933,7 +1933,7 @@
    "group": "Tourism",
    "family": "tourism",
    "type": "improvement_top3_2010",
-   "score": 4.32,
+   "score": 3.67,
    "sentence": "Greece's travel receipts rose from 4.3% of GDP in 2010 to 9.5% of GDP in 2025, the second-largest rise among 22 EU countries (EU: +0.5 percentage points).",
    "headline": "Greece's travel receipts: the EU's second-largest rise since 2010",
    "numbers": {
@@ -1961,7 +1961,7 @@
     "note": "Our calculation: travel credits (bop_its6_det) divided by GDP at current prices (nama_10_gdp). Shows how much an economy relies on visitors."
    },
    "period": "2025",
-   "rank_score": 1.51,
+   "rank_score": 1.28,
    "rank": 56,
    "id": "travel_receipts_gdp:improvement_top3_2010"
   },
@@ -1970,7 +1970,7 @@
    "group": "Labour",
    "family": "unemployment",
    "type": "improvement_top3_crisis",
-   "score": 8.5,
+   "score": 7.22,
    "sentence": "Greece's long-term unemployment rate fell from 17.5% at its crisis peak in 2014 to 5.0% in 2025, the largest fall among 27 EU countries (EU: -3.5 percentage points).",
    "headline": "The EU's biggest fall in long-term unemployment since 2014",
    "numbers": {
@@ -1998,16 +1998,50 @@
     "note": "Unemployed for 12 months or more, ages 15-74."
    },
    "period": "2025",
-   "rank_score": 1.34,
+   "rank_score": 1.14,
    "rank": 57,
    "id": "ltu_rate:improvement_top3_crisis"
+  },
+  {
+   "indicator": "npl_ratio",
+   "group": "Banks",
+   "family": "npl_ratio",
+   "type": "no_longer_last",
+   "score": 9.38,
+   "sentence": "Greece no longer has the EU's highest non-performing loan ratio: at 2.7% in Q2 2026 it is the third-highest of 27, having had the highest as recently as Q2 2024.",
+   "headline": "Greece no longer has the EU's highest bad-loan ratio",
+   "numbers": {
+    "period": "2026-Q2",
+    "value": 2.691596899813665,
+    "eu": 1.8625358402064431,
+    "eu_kind": "EU median",
+    "rank": 25,
+    "n": 27,
+    "position": "third-highest",
+    "last_worst": "2024-Q2"
+   },
+   "chart": {
+    "kind": "bars_level",
+    "period": "2026-Q2"
+   },
+   "source": {
+    "name": "ECB",
+    "dataset": "CBD2",
+    "api_url": "https://data-api.ecb.europa.eu/service/data/CBD2/Q.BE+BG+CZ+DK+DE+EE+IE+GR+ES+FR+HR+IT+CY+LV+LT+LU+HU+MT+NL+AT+PL+PT+RO+SI+SK+FI+SE.W0.67._Z._Z.A.F.I3632._Z._Z._Z._Z._Z._Z.PC?format=csvdata&startPeriod=2008-Q1",
+    "page_url": "https://data.ecb.europa.eu/data/datasets/CBD2",
+    "note": "ECB consolidated banking data, gross NPL ratio (FINREP), domestic banks plus foreign subsidiaries and branches. Series starts 2014-15 (EBA definition). No EU aggregate in the series: the median of member states is shown instead."
+   },
+   "period": "2026-Q2",
+   "rank_score": 0.95,
+   "rank": 58,
+   "id": "npl_ratio:no_longer_last"
   },
   {
    "indicator": "gov_debt",
    "group": "Public finances",
    "family": "gov_debt",
    "type": "record_best",
-   "score": 10.62,
+   "score": 9.03,
    "sentence": "Greece's government debt was 145.4% of GDP in 2025, the lowest since 2009.",
    "headline": "Greece's government debt at its lowest since 2009",
    "numbers": {
@@ -2030,8 +2064,8 @@
     "note": "General government gross debt, Maastricht definition (EDP notification)."
    },
    "period": "2025",
-   "rank_score": 1.08,
-   "rank": 58,
+   "rank_score": 0.91,
+   "rank": 59,
    "id": "gov_debt:record_best"
   },
   {
@@ -2039,7 +2073,7 @@
    "group": "Real estate",
    "family": "house_prices",
    "type": "record_neutral",
-   "score": 4.76,
+   "score": 4.05,
    "sentence": "Greece's real house prices in 2025 were the highest since 2009, 45.1% above 2019.",
    "headline": "Greece's real house prices at their highest since 2009",
    "numbers": {
@@ -2062,8 +2096,8 @@
     "note": "OECD: nominal house prices deflated by the private consumption deflator."
    },
    "period": "2025",
-   "rank_score": 1.07,
-   "rank": 59,
+   "rank_score": 0.91,
+   "rank": 60,
    "id": "real_house_prices:record_neutral"
   },
   {
@@ -2071,7 +2105,7 @@
    "group": "Tourism",
    "family": "tourism",
    "type": "crossing_peer",
-   "score": 6.5,
+   "score": 5.52,
    "sentence": "Greece's nights spent by foreign visitors have been above Germany's since 2021: 131.1 million against 83.1 million in 2025.",
    "headline": "Greece's foreign tourist nights are now above Germany's",
    "numbers": {
@@ -2097,8 +2131,8 @@
     "note": "Non-resident guests, NACE I55.1-I55.3."
    },
    "period": "2025",
-   "rank_score": 1.02,
-   "rank": 60,
+   "rank_score": 0.87,
+   "rank": 61,
    "id": "nights_foreign:crossing_peer"
   },
   {
@@ -2106,7 +2140,7 @@
    "group": "Public finances",
    "family": "gov_balance",
    "type": "crossing_eu",
-   "score": 10.0,
+   "score": 8.5,
    "sentence": "Greece's government budget balance has been above the EU average since 2022: +2.0% of GDP against -3.1% of GDP in 2025.",
    "headline": "Greece's budget balance is now above the EU average",
    "numbers": {
@@ -2130,8 +2164,8 @@
     "note": "Net lending (+) / net borrowing (-) of general government."
    },
    "period": "2025",
-   "rank_score": 1.01,
-   "rank": 61,
+   "rank_score": 0.86,
+   "rank": 62,
    "id": "gov_balance:crossing_eu"
   },
   {
@@ -2139,7 +2173,7 @@
    "group": "Labour",
    "family": "employment",
    "type": "improvement_top3_2019",
-   "score": 6.4,
+   "score": 5.44,
    "sentence": "Greece's employment rate of women (ages 20-64) rose from 50.5% in 2019 to 62.3% in 2025, the second-largest rise among 27 EU countries (EU: +4.2 percentage points).",
    "headline": "Greece's employment rate of women: the EU's second-largest rise since 2019",
    "numbers": {
@@ -2167,50 +2201,16 @@
     "note": "Labour force survey, annual."
    },
    "period": "2025",
-   "rank_score": 1.01,
-   "rank": 62,
-   "id": "female_employment:improvement_top3_2019"
-  },
-  {
-   "indicator": "npl_ratio",
-   "group": "Banks",
-   "family": "npl_ratio",
-   "type": "no_longer_last",
-   "score": 9.84,
-   "sentence": "Greece no longer has the EU's highest non-performing loan ratio: at 2.7% in Q2 2026 it is the third-highest of 27, having had the highest as recently as Q2 2024.",
-   "headline": "Greece no longer has the EU's highest bad-loan ratio",
-   "numbers": {
-    "period": "2026-Q2",
-    "value": 2.691596899813665,
-    "eu": 1.8625358402064431,
-    "eu_kind": "EU median",
-    "rank": 25,
-    "n": 27,
-    "position": "third-highest",
-    "last_worst": "2024-Q2"
-   },
-   "chart": {
-    "kind": "bars_level",
-    "period": "2026-Q2"
-   },
-   "source": {
-    "name": "ECB",
-    "dataset": "CBD2",
-    "api_url": "https://data-api.ecb.europa.eu/service/data/CBD2/Q.BE+BG+CZ+DK+DE+EE+IE+GR+ES+FR+HR+IT+CY+LV+LT+LU+HU+MT+NL+AT+PL+PT+RO+SI+SK+FI+SE.W0.67._Z._Z.A.F.I3632._Z._Z._Z._Z._Z._Z.PC?format=csvdata&startPeriod=2008-Q1",
-    "page_url": "https://data.ecb.europa.eu/data/datasets/CBD2",
-    "note": "ECB consolidated banking data, gross NPL ratio (FINREP), domestic banks plus foreign subsidiaries and branches. Series starts 2014-15 (EBA definition). No EU aggregate in the series: the median of member states is shown instead."
-   },
-   "period": "2026-Q2",
-   "rank_score": 1.0,
+   "rank_score": 0.86,
    "rank": 63,
-   "id": "npl_ratio:no_longer_last"
+   "id": "female_employment:improvement_top3_2019"
   },
   {
    "indicator": "housing_overburden",
    "group": "Real estate",
    "family": "housing_overburden",
    "type": "gap_closing",
-   "score": 9.77,
+   "score": 8.3,
    "sentence": "The gap between Greece's share of people spending over 40% of disposable income on housing and Denmark's, the next highest in the EU, narrowed from 29.6 percentage points in 2015 to 11.7 percentage points in 2025.",
    "headline": "Greece's housing cost overburden is closing in on Denmark's",
    "numbers": {
@@ -2236,7 +2236,7 @@
     "note": "EU-SILC: share of the population living in households where total housing costs are more than 40% of disposable income."
    },
    "period": "2025",
-   "rank_score": 0.99,
+   "rank_score": 0.84,
    "rank": 64,
    "id": "housing_overburden:gap_closing"
   },
@@ -2245,7 +2245,7 @@
    "group": "Growth",
    "family": "gfcf_gdp",
    "type": "no_longer_last",
-   "score": 9.38,
+   "score": 7.97,
    "sentence": "Greece no longer has the EU's lowest investment: at 18.0% of GDP in 2025 it is the third-lowest of 27, having had the lowest as recently as 2022.",
    "headline": "Greece no longer has the EU's lowest investment",
    "numbers": {
@@ -2270,51 +2270,16 @@
     "note": "Gross fixed capital formation, current prices."
    },
    "period": "2025",
-   "rank_score": 0.95,
+   "rank_score": 0.81,
    "rank": 65,
    "id": "gfcf_gdp:no_longer_last"
-  },
-  {
-   "indicator": "renewables_electricity",
-   "group": "Energy",
-   "family": "renewables",
-   "type": "crossing_peer",
-   "score": 8.5,
-   "sentence": "Greece's renewables share of electricity has been above Italy's since 2022, for the first time in data going back to 2004: 54.6% against 43.7% in 2025.",
-   "headline": "Greece's renewable electricity share is now above Italy's for the first time",
-   "numbers": {
-    "period": "2025",
-    "value": 54.642,
-    "other": "IT",
-    "other_value": 43.741,
-    "since": "2022",
-    "first_time": true,
-    "first_ever": null
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": [
-     "IT"
-    ]
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "nrg_ind_ren",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ren?format=JSON&lang=EN&nrg_bal=REN_ELC&unit=PC&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=2004",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
-    "note": "Renewables share in gross electricity consumption (SHARES)."
-   },
-   "period": "2025",
-   "rank_score": 0.86,
-   "rank": 66,
-   "id": "renewables_electricity:crossing_peer"
   },
   {
    "indicator": "bond_yield",
    "group": "Public finances",
    "family": "yields",
    "type": "improvement_top3_2010",
-   "score": 11.81,
+   "score": 11.25,
    "sentence": "Greece's 10-year government bond yield fell from 11.52% in November 2010 to 4.19% in November 2026, the largest fall among 26 EU countries (EU: +0.21 percentage points).",
    "headline": "The EU's biggest fall in 10-year bond yield since November 2010",
    "numbers": {
@@ -2342,49 +2307,16 @@
     "note": "EMU convergence criterion bond yield, monthly average. Estonia has no benchmark bond and is not covered. No EU aggregate is published."
    },
    "period": "2026-11",
-   "rank_score": 0.84,
-   "rank": 67,
+   "rank_score": 0.8,
+   "rank": 66,
    "id": "bond_yield:improvement_top3_2010"
-  },
-  {
-   "indicator": "fdi_inflows",
-   "group": "Growth",
-   "family": "fdi_inflows",
-   "type": "crossing_eu",
-   "score": 8.0,
-   "sentence": "Greece's net FDI inflows have been above the EU average since 2022: +5.3% of GDP against +1.4% of GDP in 2025.",
-   "headline": "Greece's FDI inflows are now above the EU average",
-   "numbers": {
-    "period": "2025",
-    "value": 5.27775144128862,
-    "other": "EU27_2020",
-    "other_value": 1.40218162483615,
-    "since": "2022",
-    "first_time": false,
-    "first_ever": null
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "World Bank",
-    "dataset": "BX.KLT.DINV.WD.GD.ZS",
-    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2026",
-    "page_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
-    "note": "World Bank WDI (from IMF balance of payments). Flows swing with one-off deals and holding-company structures (LU, NL, IE, CY, MT), so ranks are noisy."
-   },
-   "period": "2025",
-   "rank_score": 0.81,
-   "rank": 68,
-   "id": "fdi_inflows:crossing_eu"
   },
   {
    "indicator": "unemployment",
    "group": "Labour",
    "family": "unemployment",
    "type": "record_best",
-   "score": 11.16,
+   "score": 10.62,
    "sentence": "Greece's unemployment rate was 7.7% in October 2026, the lowest since November 2008.",
    "headline": "Greece's unemployment at its lowest since 2008",
    "numbers": {
@@ -2407,53 +2339,51 @@
     "note": "Monthly, seasonally adjusted, ages 15-74."
    },
    "period": "2026-10",
-   "rank_score": 0.79,
-   "rank": 69,
+   "rank_score": 0.75,
+   "rank": 67,
    "id": "unemployment:record_best"
   },
   {
-   "indicator": "employment_rate",
-   "group": "Labour",
-   "family": "employment",
-   "type": "improvement_top3_crisis",
-   "score": 10.62,
-   "sentence": "Greece's employment rate (ages 20-64) rose from 52.5% at its crisis low in 2013 to 71.0% in 2025, the largest rise among 27 EU countries (EU: +9.4 percentage points).",
-   "headline": "Greece's employment rate rose more than any other EU country's since 2013",
+   "indicator": "renewables_electricity",
+   "group": "Energy",
+   "family": "renewables",
+   "type": "crossing_peer",
+   "score": 7.22,
+   "sentence": "Greece's renewables share of electricity has been above Italy's since 2022, for the first time in data going back to 2004: 54.6% against 43.7% in 2025.",
+   "headline": "Greece's renewable electricity share is now above Italy's for the first time",
    "numbers": {
-    "from": "2013",
-    "to": "2025",
-    "v0": 52.5,
-    "v1": 71.0,
-    "change": 18.5,
-    "rank": 1,
-    "n": 27,
-    "eu_change": 9.399999999999991,
     "period": "2025",
-    "base": "crisis"
+    "value": 54.642,
+    "other": "IT",
+    "other_value": 43.741,
+    "since": "2022",
+    "first_time": true,
+    "first_ever": null
    },
    "chart": {
-    "kind": "bars_change",
-    "from": "2013",
-    "to": "2025"
+    "kind": "lines",
+    "peers": [
+     "IT"
+    ]
    },
    "source": {
     "name": "Eurostat",
-    "dataset": "lfsi_emp_a",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?format=JSON&lang=EN&age=Y20-64&indic_em=EMP_LFS&sex=T&unit=PC_POP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table",
-    "note": "Labour force survey, annual."
+    "dataset": "nrg_ind_ren",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ren?format=JSON&lang=EN&nrg_bal=REN_ELC&unit=PC&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=2004",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+    "note": "Renewables share in gross electricity consumption (SHARES)."
    },
    "period": "2025",
-   "rank_score": 0.75,
-   "rank": 70,
-   "id": "employment_rate:improvement_top3_crisis"
+   "rank_score": 0.73,
+   "rank": 68,
+   "id": "renewables_electricity:crossing_peer"
   },
   {
    "indicator": "spread_de",
    "group": "Public finances",
    "family": "yields",
    "type": "improvement_top3_2019",
-   "score": 10.5,
+   "score": 10.0,
    "sentence": "Greece's 10-year spread over Germany fell from 171 basis points in November 2019 to 90 basis points in November 2026, the second-largest fall among 25 EU countries (EU: +10 basis points).",
    "headline": "Greece's spread over Germany: the EU's second-largest fall since November 2019",
    "numbers": {
@@ -2481,53 +2411,86 @@
     "note": "Each country's 10-year yield minus Germany's, same month, from Eurostat irt_lt_mcby_m."
    },
    "period": "2026-11",
-   "rank_score": 0.74,
-   "rank": 71,
+   "rank_score": 0.71,
+   "rank": 69,
    "id": "spread_de:improvement_top3_2019"
   },
   {
-   "indicator": "rd_intensity",
-   "group": "Digital and innovation",
-   "family": "rd_intensity",
-   "type": "improvement_top3_2010",
-   "score": 7.2,
-   "sentence": "Greece's R&D spending rose from 0.60% of GDP in 2010 to 1.63% of GDP in 2025, the second-largest rise among 27 EU countries (EU: +0.27 percentage points).",
-   "headline": "Greece's R&D spending: the EU's second-largest rise since 2010",
+   "indicator": "fdi_inflows",
+   "group": "Growth",
+   "family": "fdi_inflows",
+   "type": "crossing_eu",
+   "score": 6.8,
+   "sentence": "Greece's net FDI inflows have been above the EU average since 2022: +5.3% of GDP against +1.4% of GDP in 2025.",
+   "headline": "Greece's FDI inflows are now above the EU average",
    "numbers": {
-    "from": "2010",
-    "to": "2025",
-    "v0": 0.6,
-    "v1": 1.63,
-    "change": 1.0299999999999998,
-    "rank": 2,
-    "n": 27,
-    "eu_change": 0.27,
     "period": "2025",
-    "base": "2010"
+    "value": 5.27775144128862,
+    "other": "EU27_2020",
+    "other_value": 1.40218162483615,
+    "since": "2022",
+    "first_time": false,
+    "first_ever": null
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "World Bank",
+    "dataset": "BX.KLT.DINV.WD.GD.ZS",
+    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2027",
+    "page_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
+    "note": "World Bank WDI (from IMF balance of payments). Flows swing with one-off deals and holding-company structures (LU, NL, IE, CY, MT), so ranks are noisy."
+   },
+   "period": "2025",
+   "rank_score": 0.69,
+   "rank": 70,
+   "id": "fdi_inflows:crossing_eu"
+  },
+  {
+   "indicator": "employment_rate",
+   "group": "Labour",
+   "family": "employment",
+   "type": "improvement_top3_crisis",
+   "score": 9.03,
+   "sentence": "Greece's employment rate (ages 20-64) rose from 52.5% at its crisis low in 2013 to 71.0% in 2025, the largest rise among 27 EU countries (EU: +9.4 percentage points).",
+   "headline": "Greece's employment rate rose more than any other EU country's since 2013",
+   "numbers": {
+    "from": "2013",
+    "to": "2025",
+    "v0": 52.5,
+    "v1": 71.0,
+    "change": 18.5,
+    "rank": 1,
+    "n": 27,
+    "eu_change": 9.399999999999991,
+    "period": "2025",
+    "base": "crisis"
    },
    "chart": {
     "kind": "bars_change",
-    "from": "2010",
+    "from": "2013",
     "to": "2025"
    },
    "source": {
     "name": "Eurostat",
-    "dataset": "rd_e_gerdtot",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rd_e_gerdtot?format=JSON&lang=EN&sectperf=TOTAL&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table",
-    "note": "Gross domestic expenditure on R&D, all sectors."
+    "dataset": "lfsi_emp_a",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?format=JSON&lang=EN&age=Y20-64&indic_em=EMP_LFS&sex=T&unit=PC_POP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table",
+    "note": "Labour force survey, annual."
    },
    "period": "2025",
-   "rank_score": 0.73,
-   "rank": 72,
-   "id": "rd_intensity:improvement_top3_2010"
+   "rank_score": 0.64,
+   "rank": 71,
+   "id": "employment_rate:improvement_top3_crisis"
   },
   {
    "indicator": "youth_unemployment",
    "group": "Labour",
    "family": "unemployment",
    "type": "improvement_top3_2010",
-   "score": 9.45,
+   "score": 9.0,
    "sentence": "Greece's youth unemployment rate fell from 37.3% in October 2010 to 14.7% in October 2026, the largest fall among 21 EU countries (EU: -6.2 percentage points).",
    "headline": "The EU's biggest fall in youth unemployment since October 2010",
    "numbers": {
@@ -2555,16 +2518,53 @@
     "note": "Monthly, seasonally adjusted, under 25. Greek monthly youth figures move a lot from month to month."
    },
    "period": "2026-10",
-   "rank_score": 0.67,
-   "rank": 73,
+   "rank_score": 0.64,
+   "rank": 72,
    "id": "youth_unemployment:improvement_top3_2010"
+  },
+  {
+   "indicator": "rd_intensity",
+   "group": "Digital and innovation",
+   "family": "rd_intensity",
+   "type": "improvement_top3_2010",
+   "score": 6.12,
+   "sentence": "Greece's R&D spending rose from 0.60% of GDP in 2010 to 1.63% of GDP in 2025, the second-largest rise among 27 EU countries (EU: +0.27 percentage points).",
+   "headline": "Greece's R&D spending: the EU's second-largest rise since 2010",
+   "numbers": {
+    "from": "2010",
+    "to": "2025",
+    "v0": 0.6,
+    "v1": 1.63,
+    "change": 1.0299999999999998,
+    "rank": 2,
+    "n": 27,
+    "eu_change": 0.27,
+    "period": "2025",
+    "base": "2010"
+   },
+   "chart": {
+    "kind": "bars_change",
+    "from": "2010",
+    "to": "2025"
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "rd_e_gerdtot",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rd_e_gerdtot?format=JSON&lang=EN&sectperf=TOTAL&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table",
+    "note": "Gross domestic expenditure on R&D, all sectors."
+   },
+   "period": "2025",
+   "rank_score": 0.62,
+   "rank": 73,
+   "id": "rd_intensity:improvement_top3_2010"
   },
   {
    "indicator": "ltu_rate",
    "group": "Labour",
    "family": "unemployment",
    "type": "record_best",
-   "score": 8.5,
+   "score": 7.22,
    "sentence": "Greece's long-term unemployment rate was 5.0% in 2025, the lowest since 2009.",
    "headline": "Greece's long-term unemployment at its lowest since 2009",
    "numbers": {
@@ -2587,7 +2587,7 @@
     "note": "Unemployed for 12 months or more, ages 15-74."
    },
    "period": "2025",
-   "rank_score": 0.6,
+   "rank_score": 0.51,
    "rank": 74,
    "id": "ltu_rate:record_best"
   },
@@ -2596,7 +2596,7 @@
    "group": "Growth",
    "family": "gdp",
    "type": "crossing_peer",
-   "score": 8.12,
+   "score": 6.91,
    "sentence": "Greece's real GDP growth has been above France's since 2021: +2.1% against +0.8% in 2025.",
    "headline": "Greece's GDP growth is now above France's",
    "numbers": {
@@ -2622,41 +2622,9 @@
     "note": "Chain-linked volumes, % change on previous year."
    },
    "period": "2025",
-   "rank_score": 0.58,
+   "rank_score": 0.49,
    "rank": 75,
    "id": "gdp_growth:crossing_peer"
-  },
-  {
-   "indicator": "travel_receipts_gdp",
-   "group": "Tourism",
-   "family": "tourism",
-   "type": "record_neutral",
-   "score": 3.36,
-   "sentence": "Greece's travel receipts were 9.5% of GDP in 2025, the highest since 2019.",
-   "headline": "Greece's travel receipts at their highest since 2019",
-   "numbers": {
-    "period": "2025",
-    "value": 9.4611,
-    "since": "2019",
-    "first": "2010",
-    "years": 6,
-    "word": "highest"
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "derived",
-    "dataset": "bop_its6_det / nama_10_gdp",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_its6_det?format=JSON&lang=EN&bop_item=SD&currency=MIO_EUR&partner=WRL_REST&stk_flow=CRE&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=2010 | https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=B1GQ&unit=CP_MEUR&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table | https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
-    "note": "Our calculation: travel credits (bop_its6_det) divided by GDP at current prices (nama_10_gdp). Shows how much an economy relies on visitors."
-   },
-   "period": "2025",
-   "rank_score": 0.53,
-   "rank": 76,
-   "id": "travel_receipts_gdp:record_neutral"
   },
   {
    "indicator": "egov_users",
@@ -2690,15 +2658,47 @@
    },
    "period": "2026",
    "rank_score": 0.49,
-   "rank": 77,
+   "rank": 76,
    "id": "egov_users:crossing_peer"
+  },
+  {
+   "indicator": "travel_receipts_gdp",
+   "group": "Tourism",
+   "family": "tourism",
+   "type": "record_neutral",
+   "score": 2.86,
+   "sentence": "Greece's travel receipts were 9.5% of GDP in 2025, the highest since 2019.",
+   "headline": "Greece's travel receipts at their highest since 2019",
+   "numbers": {
+    "period": "2025",
+    "value": 9.4611,
+    "since": "2019",
+    "first": "2010",
+    "years": 6,
+    "word": "highest"
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "derived",
+    "dataset": "bop_its6_det / nama_10_gdp",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_its6_det?format=JSON&lang=EN&bop_item=SD&currency=MIO_EUR&partner=WRL_REST&stk_flow=CRE&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=2010 | https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=B1GQ&unit=CP_MEUR&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table | https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+    "note": "Our calculation: travel credits (bop_its6_det) divided by GDP at current prices (nama_10_gdp). Shows how much an economy relies on visitors."
+   },
+   "period": "2025",
+   "rank_score": 0.45,
+   "rank": 77,
+   "id": "travel_receipts_gdp:record_neutral"
   },
   {
    "indicator": "female_employment",
    "group": "Labour",
    "family": "employment",
    "type": "no_longer_last",
-   "score": 6.0,
+   "score": 5.1,
    "sentence": "Greece no longer has the EU's lowest employment rate of women (ages 20-64): at 62.3% in 2025 it is the third-lowest of 27, having had the lowest as recently as 2021.",
    "headline": "Greece no longer has the EU's lowest employment rate of women",
    "numbers": {
@@ -2723,7 +2723,7 @@
     "note": "Labour force survey, annual."
    },
    "period": "2025",
-   "rank_score": 0.43,
+   "rank_score": 0.36,
    "rank": 78,
    "id": "female_employment:no_longer_last"
   },
@@ -2732,7 +2732,7 @@
    "group": "Public finances",
    "family": "yields",
    "type": "improvement_top3_crisis",
-   "score": 11.16,
+   "score": 10.62,
    "sentence": "Greece's 10-year government bond yield fell from 29.24% at its crisis peak in February 2012 to 4.19% in November 2026, the largest fall among 26 EU countries (EU: -0.19 percentage points).",
    "headline": "The EU's biggest fall in 10-year bond yield since February 2012",
    "numbers": {
@@ -2760,16 +2760,50 @@
     "note": "EMU convergence criterion bond yield, monthly average. Estonia has no benchmark bond and is not covered. No EU aggregate is published."
    },
    "period": "2026-11",
-   "rank_score": 0.36,
+   "rank_score": 0.34,
    "rank": 79,
    "id": "bond_yield:improvement_top3_crisis"
+  },
+  {
+   "indicator": "unemployment",
+   "group": "Labour",
+   "family": "unemployment",
+   "type": "no_longer_last",
+   "score": 9.38,
+   "sentence": "Greece no longer has the EU's highest unemployment rate: at 7.7% in October 2026 it is the sixth-highest of 26, having had the highest as recently as July 2022.",
+   "headline": "Greece no longer has the EU's highest unemployment",
+   "numbers": {
+    "period": "2026-10",
+    "value": 7.7,
+    "eu": 6.2,
+    "eu_kind": "EU",
+    "rank": 21,
+    "n": 26,
+    "position": "sixth-highest",
+    "last_worst": "2022-07"
+   },
+   "chart": {
+    "kind": "bars_level",
+    "period": "2026-10"
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "une_rt_m",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&age=TOTAL&s_adj=SA&sex=T&unit=PC_ACT&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+    "note": "Monthly, seasonally adjusted, ages 15-74."
+   },
+   "period": "2026-10",
+   "rank_score": 0.3,
+   "rank": 80,
+   "id": "unemployment:no_longer_last"
   },
   {
    "indicator": "gov_debt",
    "group": "Public finances",
    "family": "gov_debt",
    "type": "improvement_top3_2019",
-   "score": 10.0,
+   "score": 8.5,
    "sentence": "Greece's government debt fell from 183.2% of GDP in 2019 to 145.4% of GDP in 2025, the second-largest fall among 27 EU countries (EU: +4.1 percentage points).",
    "headline": "Greece's government debt: the EU's second-largest fall since 2019",
    "numbers": {
@@ -2797,8 +2831,8 @@
     "note": "General government gross debt, Maastricht definition (EDP notification)."
    },
    "period": "2025",
-   "rank_score": 0.32,
-   "rank": 80,
+   "rank_score": 0.27,
+   "rank": 81,
    "id": "gov_debt:improvement_top3_2019"
   },
   {
@@ -2806,7 +2840,7 @@
    "group": "Public finances",
    "family": "gov_balance",
    "type": "crossing_peer",
-   "score": 10.0,
+   "score": 8.5,
    "sentence": "Greece's government budget balance has been above Germany's since 2023, for the first time in data going back to 1995: +2.0% of GDP against -2.9% of GDP in 2025.",
    "headline": "Greece's budget balance is now above Germany's for the first time",
    "numbers": {
@@ -2832,116 +2866,16 @@
     "note": "Net lending (+) / net borrowing (-) of general government."
    },
    "period": "2025",
-   "rank_score": 0.32,
-   "rank": 81,
-   "id": "gov_balance:crossing_peer"
-  },
-  {
-   "indicator": "unemployment",
-   "group": "Labour",
-   "family": "unemployment",
-   "type": "no_longer_last",
-   "score": 9.84,
-   "sentence": "Greece no longer has the EU's highest unemployment rate: at 7.7% in October 2026 it is the sixth-highest of 26, having had the highest as recently as July 2022.",
-   "headline": "Greece no longer has the EU's highest unemployment",
-   "numbers": {
-    "period": "2026-10",
-    "value": 7.7,
-    "eu": 6.2,
-    "eu_kind": "EU",
-    "rank": 21,
-    "n": 26,
-    "position": "sixth-highest",
-    "last_worst": "2022-07"
-   },
-   "chart": {
-    "kind": "bars_level",
-    "period": "2026-10"
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "une_rt_m",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&age=TOTAL&s_adj=SA&sex=T&unit=PC_ACT&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
-    "note": "Monthly, seasonally adjusted, ages 15-74."
-   },
-   "period": "2026-10",
-   "rank_score": 0.31,
+   "rank_score": 0.27,
    "rank": 82,
-   "id": "unemployment:no_longer_last"
-  },
-  {
-   "indicator": "employment_rate",
-   "group": "Labour",
-   "family": "employment",
-   "type": "no_longer_last",
-   "score": 9.38,
-   "sentence": "Greece no longer has the EU's lowest employment rate (ages 20-64): at 71.0% in 2025 it is the third-lowest of 27, having had the lowest as recently as 2021.",
-   "headline": "Greece no longer has the EU's lowest employment rate",
-   "numbers": {
-    "period": "2025",
-    "value": 71.0,
-    "eu": 76.1,
-    "eu_kind": "EU",
-    "rank": 25,
-    "n": 27,
-    "position": "third-lowest",
-    "last_worst": "2021"
-   },
-   "chart": {
-    "kind": "bars_level",
-    "period": "2025"
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "lfsi_emp_a",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?format=JSON&lang=EN&age=Y20-64&indic_em=EMP_LFS&sex=T&unit=PC_POP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table",
-    "note": "Labour force survey, annual."
-   },
-   "period": "2025",
-   "rank_score": 0.3,
-   "rank": 83,
-   "id": "employment_rate:no_longer_last"
-  },
-  {
-   "indicator": "housing_overburden",
-   "group": "Real estate",
-   "family": "housing_overburden",
-   "type": "record_best",
-   "score": 9.38,
-   "sentence": "Greece's share of people spending over 40% of disposable income on housing was 26.4% in 2025, the lowest since 2011.",
-   "headline": "Greece's housing cost overburden at its lowest since 2011",
-   "numbers": {
-    "period": "2025",
-    "value": 26.4,
-    "since": "2011",
-    "first": "2004",
-    "years": 14,
-    "word": "lowest"
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "ilc_lvho07a",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho07a?format=JSON&lang=EN&age=TOTAL&rskpovth=TOTAL&sex=T&unit=PC&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=2003",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table",
-    "note": "EU-SILC: share of the population living in households where total housing costs are more than 40% of disposable income."
-   },
-   "period": "2025",
-   "rank_score": 0.3,
-   "rank": 84,
-   "id": "housing_overburden:record_best"
+   "id": "gov_balance:crossing_peer"
   },
   {
    "indicator": "youth_unemployment",
    "group": "Labour",
    "family": "unemployment",
    "type": "improvement_top3_crisis",
-   "score": 8.93,
+   "score": 8.5,
    "sentence": "Greece's youth unemployment rate fell from 61.4% at its crisis peak in June 2013 to 14.7% in October 2026, the largest fall among 21 EU countries (EU: -9.2 percentage points).",
    "headline": "The EU's biggest fall in youth unemployment since June 2013",
    "numbers": {
@@ -2969,16 +2903,82 @@
     "note": "Monthly, seasonally adjusted, under 25. Greek monthly youth figures move a lot from month to month."
    },
    "period": "2026-10",
-   "rank_score": 0.28,
-   "rank": 85,
+   "rank_score": 0.27,
+   "rank": 83,
    "id": "youth_unemployment:improvement_top3_crisis"
+  },
+  {
+   "indicator": "employment_rate",
+   "group": "Labour",
+   "family": "employment",
+   "type": "no_longer_last",
+   "score": 7.97,
+   "sentence": "Greece no longer has the EU's lowest employment rate (ages 20-64): at 71.0% in 2025 it is the third-lowest of 27, having had the lowest as recently as 2021.",
+   "headline": "Greece no longer has the EU's lowest employment rate",
+   "numbers": {
+    "period": "2025",
+    "value": 71.0,
+    "eu": 76.1,
+    "eu_kind": "EU",
+    "rank": 25,
+    "n": 27,
+    "position": "third-lowest",
+    "last_worst": "2021"
+   },
+   "chart": {
+    "kind": "bars_level",
+    "period": "2025"
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "lfsi_emp_a",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?format=JSON&lang=EN&age=Y20-64&indic_em=EMP_LFS&sex=T&unit=PC_POP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table",
+    "note": "Labour force survey, annual."
+   },
+   "period": "2025",
+   "rank_score": 0.25,
+   "rank": 84,
+   "id": "employment_rate:no_longer_last"
+  },
+  {
+   "indicator": "housing_overburden",
+   "group": "Real estate",
+   "family": "housing_overburden",
+   "type": "record_best",
+   "score": 7.97,
+   "sentence": "Greece's share of people spending over 40% of disposable income on housing was 26.4% in 2025, the lowest since 2011.",
+   "headline": "Greece's housing cost overburden at its lowest since 2011",
+   "numbers": {
+    "period": "2025",
+    "value": 26.4,
+    "since": "2011",
+    "first": "2004",
+    "years": 14,
+    "word": "lowest"
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "ilc_lvho07a",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho07a?format=JSON&lang=EN&age=TOTAL&rskpovth=TOTAL&sex=T&unit=PC&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=2003",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table",
+    "note": "EU-SILC: share of the population living in households where total housing costs are more than 40% of disposable income."
+   },
+   "period": "2025",
+   "rank_score": 0.25,
+   "rank": 85,
+   "id": "housing_overburden:record_best"
   },
   {
    "indicator": "gdp_growth",
    "group": "Growth",
    "family": "gdp",
    "type": "crossing_peer",
-   "score": 8.12,
+   "score": 6.91,
    "sentence": "Greece's real GDP growth has been above Germany's since 2021: +2.1% against +0.2% in 2025.",
    "headline": "Greece's GDP growth is now above Germany's",
    "numbers": {
@@ -3004,7 +3004,7 @@
     "note": "Chain-linked volumes, % change on previous year."
    },
    "period": "2025",
-   "rank_score": 0.26,
+   "rank_score": 0.22,
    "rank": 86,
    "id": "gdp_growth:crossing_peer"
   },
@@ -3013,7 +3013,7 @@
    "group": "Labour",
    "family": "unemployment",
    "type": "gap_closing",
-   "score": 7.96,
+   "score": 6.76,
    "sentence": "The gap between Greece's long-term unemployment rate and Spain's, the next highest in the EU, narrowed from 4.6 percentage points in 2014 to 1.6 percentage points in 2025.",
    "headline": "Greece's long-term unemployment is closing in on Spain's",
    "numbers": {
@@ -3039,7 +3039,7 @@
     "note": "Unemployed for 12 months or more, ages 15-74."
    },
    "period": "2025",
-   "rank_score": 0.25,
+   "rank_score": 0.22,
    "rank": 87,
    "id": "ltu_rate:gap_closing"
   },
@@ -3048,7 +3048,7 @@
    "group": "Growth",
    "family": "fdi_inflows",
    "type": "improvement_top3_2010",
-   "score": 7.2,
+   "score": 6.12,
    "sentence": "Greece's net FDI inflows rose from +0.2% of GDP in 2010 to +5.3% of GDP in 2025, the second-largest rise among 27 EU countries (EU: -1.9 percentage points).",
    "headline": "Greece's FDI inflows: the EU's second-largest rise since 2010",
    "numbers": {
@@ -3071,12 +3071,12 @@
    "source": {
     "name": "World Bank",
     "dataset": "BX.KLT.DINV.WD.GD.ZS",
-    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2026",
+    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2027",
     "page_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
     "note": "World Bank WDI (from IMF balance of payments). Flows swing with one-off deals and holding-company structures (LU, NL, IE, CY, MT), so ranks are noisy."
    },
    "period": "2025",
-   "rank_score": 0.23,
+   "rank_score": 0.2,
    "rank": 88,
    "id": "fdi_inflows:improvement_top3_2010"
   },
@@ -3085,7 +3085,7 @@
    "group": "Energy",
    "family": "renewables",
    "type": "improvement_top3_2019",
-   "score": 7.0,
+   "score": 5.95,
    "sentence": "Greece's renewables share of electricity rose from 31.3% in 2019 to 54.6% in 2025, the third-largest rise among 27 EU countries (EU: +15.8 percentage points).",
    "headline": "Greece's renewable electricity share: the EU's third-largest rise since 2019",
    "numbers": {
@@ -3113,7 +3113,7 @@
     "note": "Renewables share in gross electricity consumption (SHARES)."
    },
    "period": "2025",
-   "rank_score": 0.22,
+   "rank_score": 0.19,
    "rank": 89,
    "id": "renewables_electricity:improvement_top3_2019"
   },
@@ -3122,7 +3122,7 @@
    "group": "Digital and innovation",
    "family": "rd_intensity",
    "type": "crossing_peer",
-   "score": 6.0,
+   "score": 5.1,
    "sentence": "Greece's R&D spending has been above Spain's since 2024: 1.63% of GDP against 1.50% of GDP in 2025.",
    "headline": "Greece's R&D spending is now above Spain's",
    "numbers": {
@@ -3148,44 +3148,9 @@
     "note": "Gross domestic expenditure on R&D, all sectors."
    },
    "period": "2025",
-   "rank_score": 0.19,
+   "rank_score": 0.16,
    "rank": 90,
    "id": "rd_intensity:crossing_peer"
-  },
-  {
-   "indicator": "female_employment",
-   "group": "Labour",
-   "family": "employment",
-   "type": "crossing_peer",
-   "score": 5.6,
-   "sentence": "Greece's employment rate of women (ages 20-64) has been above Italy's since 2022: 62.3% against 58.0% in 2025.",
-   "headline": "Greece's employment rate of women is now above Italy's",
-   "numbers": {
-    "period": "2025",
-    "value": 62.3,
-    "other": "IT",
-    "other_value": 58.0,
-    "since": "2022",
-    "first_time": false,
-    "first_ever": null
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": [
-     "IT"
-    ]
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "lfsi_emp_a",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?format=JSON&lang=EN&age=Y20-64&indic_em=EMP_LFS&sex=F&unit=PC_POP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table",
-    "note": "Labour force survey, annual."
-   },
-   "period": "2025",
-   "rank_score": 0.18,
-   "rank": 91,
-   "id": "female_employment:crossing_peer"
   },
   {
    "indicator": "egov_users",
@@ -3219,15 +3184,50 @@
    },
    "period": "2026",
    "rank_score": 0.15,
-   "rank": 92,
+   "rank": 91,
    "id": "egov_users:crossing_peer"
+  },
+  {
+   "indicator": "female_employment",
+   "group": "Labour",
+   "family": "employment",
+   "type": "crossing_peer",
+   "score": 4.76,
+   "sentence": "Greece's employment rate of women (ages 20-64) has been above Italy's since 2022: 62.3% against 58.0% in 2025.",
+   "headline": "Greece's employment rate of women is now above Italy's",
+   "numbers": {
+    "period": "2025",
+    "value": 62.3,
+    "other": "IT",
+    "other_value": 58.0,
+    "since": "2022",
+    "first_time": false,
+    "first_ever": null
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": [
+     "IT"
+    ]
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "lfsi_emp_a",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?format=JSON&lang=EN&age=Y20-64&indic_em=EMP_LFS&sex=F&unit=PC_POP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table",
+    "note": "Labour force survey, annual."
+   },
+   "period": "2025",
+   "rank_score": 0.15,
+   "rank": 92,
+   "id": "female_employment:crossing_peer"
   },
   {
    "indicator": "bond_yield",
    "group": "Public finances",
    "family": "yields",
    "type": "crossing_eu",
-   "score": 10.5,
+   "score": 10.0,
    "sentence": "Greece's 10-year government bond yield has been below the EU average since August 2026: 4.19% against 4.20% in November 2026.",
    "headline": "Greece's 10-year bond yield is now below the EU average",
    "numbers": {
@@ -3251,16 +3251,82 @@
     "note": "EMU convergence criterion bond yield, monthly average. Estonia has no benchmark bond and is not covered. No EU aggregate is published."
    },
    "period": "2026-11",
-   "rank_score": 0.15,
+   "rank_score": 0.14,
    "rank": 93,
    "id": "bond_yield:crossing_eu"
+  },
+  {
+   "indicator": "unemployment",
+   "group": "Labour",
+   "family": "unemployment",
+   "type": "crossing_peer",
+   "score": 8.12,
+   "sentence": "Greece's unemployment rate has been below France's since May 2026: 7.7% against 8.3% in October 2026.",
+   "headline": "Greece's unemployment is now below France's",
+   "numbers": {
+    "period": "2026-10",
+    "value": 7.7,
+    "other": "FR",
+    "other_value": 8.3,
+    "since": "2026-05",
+    "first_time": false,
+    "first_ever": null
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": [
+     "FR"
+    ]
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "une_rt_m",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&age=TOTAL&s_adj=SA&sex=T&unit=PC_ACT&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+    "note": "Monthly, seasonally adjusted, ages 15-74."
+   },
+   "period": "2026-10",
+   "rank_score": 0.12,
+   "rank": 94,
+   "id": "unemployment:crossing_peer"
+  },
+  {
+   "indicator": "youth_unemployment",
+   "group": "Labour",
+   "family": "unemployment",
+   "type": "rank_climb",
+   "score": 7.75,
+   "sentence": "Greece moved up from 21st to 10th place among 21 EU countries on youth unemployment rate between October 2019 and October 2026 (1st = lowest).",
+   "headline": "Greece moved up 11 places in the EU on youth unemployment",
+   "numbers": {
+    "period": "2026-10",
+    "rank_then": 21,
+    "rank": 10,
+    "n": 21,
+    "from": "2019-10"
+   },
+   "chart": {
+    "kind": "bars_level",
+    "period": "2026-10"
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "une_rt_m",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&age=Y_LT25&s_adj=SA&sex=T&unit=PC_ACT&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+    "note": "Monthly, seasonally adjusted, under 25. Greek monthly youth figures move a lot from month to month."
+   },
+   "period": "2026-10",
+   "rank_score": 0.11,
+   "rank": 95,
+   "id": "youth_unemployment:rank_climb"
   },
   {
    "indicator": "gov_balance",
    "group": "Public finances",
    "family": "gov_balance",
    "type": "improvement_top3_2010",
-   "score": 9.0,
+   "score": 7.65,
    "sentence": "Greece's government budget balance rose from -11.4% of GDP in 2010 to +2.0% of GDP in 2025, the second-largest rise among 27 EU countries (EU: +2.9 percentage points).",
    "headline": "Greece's budget balance: the EU's second-largest rise since 2010",
    "numbers": {
@@ -3288,8 +3354,8 @@
     "note": "Net lending (+) / net borrowing (-) of general government."
    },
    "period": "2025",
-   "rank_score": 0.13,
-   "rank": 94,
+   "rank_score": 0.11,
+   "rank": 96,
    "id": "gov_balance:improvement_top3_2010"
   },
   {
@@ -3297,7 +3363,7 @@
    "group": "Labour",
    "family": "employment",
    "type": "crossing_peer",
-   "score": 8.75,
+   "score": 7.44,
    "sentence": "Greece's employment rate (ages 20-64) has been above Italy's since 2022: 71.0% against 67.6% in 2025.",
    "headline": "Greece's employment rate is now above Italy's",
    "numbers": {
@@ -3323,82 +3389,16 @@
     "note": "Labour force survey, annual."
    },
    "period": "2025",
-   "rank_score": 0.13,
-   "rank": 95,
-   "id": "employment_rate:crossing_peer"
-  },
-  {
-   "indicator": "unemployment",
-   "group": "Labour",
-   "family": "unemployment",
-   "type": "crossing_peer",
-   "score": 8.53,
-   "sentence": "Greece's unemployment rate has been below France's since May 2026: 7.7% against 8.3% in October 2026.",
-   "headline": "Greece's unemployment is now below France's",
-   "numbers": {
-    "period": "2026-10",
-    "value": 7.7,
-    "other": "FR",
-    "other_value": 8.3,
-    "since": "2026-05",
-    "first_time": false,
-    "first_ever": null
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": [
-     "FR"
-    ]
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "une_rt_m",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&age=TOTAL&s_adj=SA&sex=T&unit=PC_ACT&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
-    "note": "Monthly, seasonally adjusted, ages 15-74."
-   },
-   "period": "2026-10",
-   "rank_score": 0.12,
-   "rank": 96,
-   "id": "unemployment:crossing_peer"
-  },
-  {
-   "indicator": "youth_unemployment",
-   "group": "Labour",
-   "family": "unemployment",
-   "type": "rank_climb",
-   "score": 8.14,
-   "sentence": "Greece moved up from 21st to 10th place among 21 EU countries on youth unemployment rate between October 2019 and October 2026 (1st = lowest).",
-   "headline": "Greece moved up 11 places in the EU on youth unemployment",
-   "numbers": {
-    "period": "2026-10",
-    "rank_then": 21,
-    "rank": 10,
-    "n": 21,
-    "from": "2019-10"
-   },
-   "chart": {
-    "kind": "bars_level",
-    "period": "2026-10"
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "une_rt_m",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&age=Y_LT25&s_adj=SA&sex=T&unit=PC_ACT&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
-    "note": "Monthly, seasonally adjusted, under 25. Greek monthly youth figures move a lot from month to month."
-   },
-   "period": "2026-10",
-   "rank_score": 0.12,
+   "rank_score": 0.11,
    "rank": 97,
-   "id": "youth_unemployment:rank_climb"
+   "id": "employment_rate:crossing_peer"
   },
   {
    "indicator": "gdp_growth",
    "group": "Growth",
    "family": "gdp",
    "type": "rank_climb",
-   "score": 7.81,
+   "score": 6.64,
    "sentence": "Greece moved up from 17th to 12th place among 27 EU countries on real GDP growth between 2019 and 2025 (1st = highest).",
    "headline": "Greece moved up 5 places in the EU on GDP growth",
    "numbers": {
@@ -3420,7 +3420,7 @@
     "note": "Chain-linked volumes, % change on previous year."
    },
    "period": "2025",
-   "rank_score": 0.11,
+   "rank_score": 0.1,
    "rank": 98,
    "id": "gdp_growth:rank_climb"
   },
@@ -3429,7 +3429,7 @@
    "group": "Growth",
    "family": "fdi_inflows",
    "type": "crossing_peer",
-   "score": 6.5,
+   "score": 5.52,
    "sentence": "Greece's net FDI inflows have been above France's since 2023: +5.3% of GDP against +1.8% of GDP in 2025.",
    "headline": "Greece's FDI inflows are now above France's",
    "numbers": {
@@ -3450,12 +3450,12 @@
    "source": {
     "name": "World Bank",
     "dataset": "BX.KLT.DINV.WD.GD.ZS",
-    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2026",
+    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2027",
     "page_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
     "note": "World Bank WDI (from IMF balance of payments). Flows swing with one-off deals and holding-company structures (LU, NL, IE, CY, MT), so ranks are noisy."
    },
    "period": "2025",
-   "rank_score": 0.09,
+   "rank_score": 0.08,
    "rank": 99,
    "id": "fdi_inflows:crossing_peer"
   },
@@ -3464,7 +3464,7 @@
    "group": "Labour",
    "family": "employment",
    "type": "improvement_top3_crisis",
-   "score": 5.44,
+   "score": 4.62,
    "sentence": "Greece's employment rate of women (ages 20-64) rose from 42.9% at its crisis low in 2013 to 62.3% in 2025, the second-largest rise among 27 EU countries (EU: +10.2 percentage points).",
    "headline": "Greece's employment rate of women: the EU's second-largest rise since 2013",
    "numbers": {
@@ -3492,16 +3492,112 @@
     "note": "Labour force survey, annual."
    },
    "period": "2025",
-   "rank_score": 0.08,
+   "rank_score": 0.07,
    "rank": 100,
    "id": "female_employment:improvement_top3_crisis"
+  },
+  {
+   "indicator": "bond_yield",
+   "group": "Public finances",
+   "family": "yields",
+   "type": "rank_climb",
+   "score": 7.81,
+   "sentence": "Greece moved up from 22nd to 17th place among 26 EU countries on 10-year government bond yield between November 2019 and November 2026 (1st = lowest).",
+   "headline": "Greece moved up 5 places in the EU on 10-year bond yield",
+   "numbers": {
+    "period": "2026-11",
+    "rank_then": 22,
+    "rank": 17,
+    "n": 26,
+    "from": "2019-11"
+   },
+   "chart": {
+    "kind": "bars_level",
+    "period": "2026-11"
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "irt_lt_mcby_m",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_lt_mcby_m?format=JSON&lang=EN&int_rt=MCBY&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table",
+    "note": "EMU convergence criterion bond yield, monthly average. Estonia has no benchmark bond and is not covered. No EU aggregate is published."
+   },
+   "period": "2026-11",
+   "rank_score": 0.05,
+   "rank": 101,
+   "id": "bond_yield:rank_climb"
+  },
+  {
+   "indicator": "unemployment",
+   "group": "Labour",
+   "family": "unemployment",
+   "type": "rank_climb",
+   "score": 7.81,
+   "sentence": "Greece moved up from 26th to 21st place among 26 EU countries on unemployment rate between October 2019 and October 2026 (1st = lowest).",
+   "headline": "Greece moved up 5 places in the EU on unemployment",
+   "numbers": {
+    "period": "2026-10",
+    "rank_then": 26,
+    "rank": 21,
+    "n": 26,
+    "from": "2019-10"
+   },
+   "chart": {
+    "kind": "bars_level",
+    "period": "2026-10"
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "une_rt_m",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&age=TOTAL&s_adj=SA&sex=T&unit=PC_ACT&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+    "note": "Monthly, seasonally adjusted, ages 15-74."
+   },
+   "period": "2026-10",
+   "rank_score": 0.05,
+   "rank": 102,
+   "id": "unemployment:rank_climb"
+  },
+  {
+   "indicator": "youth_unemployment",
+   "group": "Labour",
+   "family": "unemployment",
+   "type": "no_longer_last",
+   "score": 7.5,
+   "sentence": "Greece no longer has the EU's highest youth unemployment rate: at 14.7% in October 2026 it is the tenth-lowest of 21, having had the highest as recently as February 2024.",
+   "headline": "Greece no longer has the EU's highest youth unemployment",
+   "numbers": {
+    "period": "2026-10",
+    "value": 14.7,
+    "eu": 15.9,
+    "eu_kind": "EU",
+    "rank": 10,
+    "n": 21,
+    "position": "tenth-lowest",
+    "last_worst": "2024-02"
+   },
+   "chart": {
+    "kind": "bars_level",
+    "period": "2026-10"
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "une_rt_m",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&age=Y_LT25&s_adj=SA&sex=T&unit=PC_ACT&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+    "note": "Monthly, seasonally adjusted, under 25. Greek monthly youth figures move a lot from month to month."
+   },
+   "period": "2026-10",
+   "rank_score": 0.05,
+   "rank": 103,
+   "id": "youth_unemployment:no_longer_last"
   },
   {
    "indicator": "gov_balance",
    "group": "Public finances",
    "family": "gov_balance",
    "type": "improvement_top3_2019",
-   "score": 8.75,
+   "score": 7.44,
    "sentence": "Greece's government budget balance rose from +0.8% of GDP in 2019 to +2.0% of GDP in 2025, the third-largest rise among 27 EU countries (EU: -2.6 percentage points).",
    "headline": "Greece's budget balance: the EU's third-largest rise since 2019",
    "numbers": {
@@ -3529,112 +3625,16 @@
     "note": "Net lending (+) / net borrowing (-) of general government."
    },
    "period": "2025",
-   "rank_score": 0.06,
-   "rank": 101,
-   "id": "gov_balance:improvement_top3_2019"
-  },
-  {
-   "indicator": "bond_yield",
-   "group": "Public finances",
-   "family": "yields",
-   "type": "rank_climb",
-   "score": 8.2,
-   "sentence": "Greece moved up from 22nd to 17th place among 26 EU countries on 10-year government bond yield between November 2019 and November 2026 (1st = lowest).",
-   "headline": "Greece moved up 5 places in the EU on 10-year bond yield",
-   "numbers": {
-    "period": "2026-11",
-    "rank_then": 22,
-    "rank": 17,
-    "n": 26,
-    "from": "2019-11"
-   },
-   "chart": {
-    "kind": "bars_level",
-    "period": "2026-11"
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "irt_lt_mcby_m",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_lt_mcby_m?format=JSON&lang=EN&int_rt=MCBY&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table",
-    "note": "EMU convergence criterion bond yield, monthly average. Estonia has no benchmark bond and is not covered. No EU aggregate is published."
-   },
-   "period": "2026-11",
-   "rank_score": 0.05,
-   "rank": 102,
-   "id": "bond_yield:rank_climb"
-  },
-  {
-   "indicator": "unemployment",
-   "group": "Labour",
-   "family": "unemployment",
-   "type": "rank_climb",
-   "score": 8.2,
-   "sentence": "Greece moved up from 26th to 21st place among 26 EU countries on unemployment rate between October 2019 and October 2026 (1st = lowest).",
-   "headline": "Greece moved up 5 places in the EU on unemployment",
-   "numbers": {
-    "period": "2026-10",
-    "rank_then": 26,
-    "rank": 21,
-    "n": 26,
-    "from": "2019-10"
-   },
-   "chart": {
-    "kind": "bars_level",
-    "period": "2026-10"
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "une_rt_m",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&age=TOTAL&s_adj=SA&sex=T&unit=PC_ACT&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
-    "note": "Monthly, seasonally adjusted, ages 15-74."
-   },
-   "period": "2026-10",
-   "rank_score": 0.05,
-   "rank": 103,
-   "id": "unemployment:rank_climb"
-  },
-  {
-   "indicator": "youth_unemployment",
-   "group": "Labour",
-   "family": "unemployment",
-   "type": "no_longer_last",
-   "score": 7.88,
-   "sentence": "Greece no longer has the EU's highest youth unemployment rate: at 14.7% in October 2026 it is the tenth-lowest of 21, having had the highest as recently as February 2024.",
-   "headline": "Greece no longer has the EU's highest youth unemployment",
-   "numbers": {
-    "period": "2026-10",
-    "value": 14.7,
-    "eu": 15.9,
-    "eu_kind": "EU",
-    "rank": 10,
-    "n": 21,
-    "position": "tenth-lowest",
-    "last_worst": "2024-02"
-   },
-   "chart": {
-    "kind": "bars_level",
-    "period": "2026-10"
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "une_rt_m",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&age=Y_LT25&s_adj=SA&sex=T&unit=PC_ACT&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1990-01",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
-    "note": "Monthly, seasonally adjusted, under 25. Greek monthly youth figures move a lot from month to month."
-   },
-   "period": "2026-10",
    "rank_score": 0.05,
    "rank": 104,
-   "id": "youth_unemployment:no_longer_last"
+   "id": "gov_balance:improvement_top3_2019"
   },
   {
    "indicator": "gdp_growth",
    "group": "Growth",
    "family": "gdp",
    "type": "crossing_peer",
-   "score": 7.5,
+   "score": 6.38,
    "sentence": "Greece's real GDP growth has been above Portugal's since 2025: +2.1% against +1.9% in 2025.",
    "headline": "Greece's GDP growth is now above Portugal's",
    "numbers": {
@@ -3660,7 +3660,7 @@
     "note": "Chain-linked volumes, % change on previous year."
    },
    "period": "2025",
-   "rank_score": 0.05,
+   "rank_score": 0.04,
    "rank": 105,
    "id": "gdp_growth:crossing_peer"
   },
@@ -3669,7 +3669,7 @@
    "group": "Growth",
    "family": "fdi_inflows",
    "type": "crossing_peer",
-   "score": 6.5,
+   "score": 5.52,
    "sentence": "Greece's net FDI inflows have been above Germany's since 2024: +5.3% of GDP against +1.9% of GDP in 2025.",
    "headline": "Greece's FDI inflows are now above Germany's",
    "numbers": {
@@ -3690,7 +3690,7 @@
    "source": {
     "name": "World Bank",
     "dataset": "BX.KLT.DINV.WD.GD.ZS",
-    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2026",
+    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2027",
     "page_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
     "note": "World Bank WDI (from IMF balance of payments). Flows swing with one-off deals and holding-company structures (LU, NL, IE, CY, MT), so ranks are noisy."
    },
@@ -3704,7 +3704,7 @@
    "group": "Public finances",
    "family": "gov_balance",
    "type": "crossing_peer",
-   "score": 8.75,
+   "score": 7.44,
    "sentence": "Greece's government budget balance has been above Italy's since 2021: +2.0% of GDP against -3.1% of GDP in 2025.",
    "headline": "Greece's budget balance is now above Italy's",
    "numbers": {
@@ -3730,7 +3730,7 @@
     "note": "Net lending (+) / net borrowing (-) of general government."
    },
    "period": "2025",
-   "rank_score": 0.03,
+   "rank_score": 0.02,
    "rank": 107,
    "id": "gov_balance:crossing_peer"
   },
@@ -3739,7 +3739,7 @@
    "group": "Labour",
    "family": "unemployment",
    "type": "crossing_peer",
-   "score": 7.35,
+   "score": 7.0,
    "sentence": "Greece's youth unemployment rate has been below Italy's since April 2026: 14.7% against 21.8% in October 2026.",
    "headline": "Greece's youth unemployment is now below Italy's",
    "numbers": {
@@ -3774,7 +3774,7 @@
    "group": "Growth",
    "family": "fdi_inflows",
    "type": "crossing_peer",
-   "score": 6.0,
+   "score": 5.1,
    "sentence": "Greece's net FDI inflows have been above Spain's since 2024: +5.3% of GDP against +1.6% of GDP in 2025.",
    "headline": "Greece's FDI inflows are now above Spain's",
    "numbers": {
@@ -3795,12 +3795,12 @@
    "source": {
     "name": "World Bank",
     "dataset": "BX.KLT.DINV.WD.GD.ZS",
-    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2026",
+    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2027",
     "page_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
     "note": "World Bank WDI (from IMF balance of payments). Flows swing with one-off deals and holding-company structures (LU, NL, IE, CY, MT), so ranks are noisy."
    },
    "period": "2025",
-   "rank_score": 0.02,
+   "rank_score": 0.01,
    "rank": 109,
    "id": "fdi_inflows:crossing_peer"
   },
@@ -3809,7 +3809,7 @@
    "group": "Public finances",
    "family": "gov_balance",
    "type": "level_top3",
-   "score": 8.12,
+   "score": 6.91,
    "sentence": "Greece's government budget balance was +2.0% of GDP in 2025, the third-highest of 27 EU countries (EU: -3.1% of GDP).",
    "headline": "Greece has the EU's third-highest budget balance",
    "numbers": {
@@ -3842,7 +3842,7 @@
    "group": "Labour",
    "family": "unemployment",
    "type": "crossing_peer",
-   "score": 6.83,
+   "score": 6.5,
    "sentence": "Greece's youth unemployment rate has been below France's since April 2026: 14.7% against 21.5% in October 2026.",
    "headline": "Greece's youth unemployment is now below France's",
    "numbers": {
@@ -3877,7 +3877,7 @@
    "group": "Growth",
    "family": "fdi_inflows",
    "type": "crossing_peer",
-   "score": 6.0,
+   "score": 5.1,
    "sentence": "Greece's net FDI inflows have been above Portugal's since 2025: +5.3% of GDP against +3.4% of GDP in 2025.",
    "headline": "Greece's FDI inflows are now above Portugal's",
    "numbers": {
@@ -3898,7 +3898,7 @@
    "source": {
     "name": "World Bank",
     "dataset": "BX.KLT.DINV.WD.GD.ZS",
-    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2026",
+    "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2027",
     "page_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
     "note": "World Bank WDI (from IMF balance of payments). Flows swing with one-off deals and holding-company structures (LU, NL, IE, CY, MT), so ranks are noisy."
    },
@@ -3912,7 +3912,7 @@
    "group": "Public finances",
    "family": "gov_balance",
    "type": "crossing_peer",
-   "score": 8.12,
+   "score": 6.91,
    "sentence": "Greece's government budget balance has been above France's since 2022: +2.0% of GDP against -5.1% of GDP in 2025.",
    "headline": "Greece's budget balance is now above France's",
    "numbers": {
@@ -3947,7 +3947,7 @@
    "group": "Labour",
    "family": "unemployment",
    "type": "crossing_peer",
-   "score": 6.3,
+   "score": 6.0,
    "sentence": "Greece's youth unemployment rate has been below Portugal's since May 2026: 14.7% against 19.3% in October 2026.",
    "headline": "Greece's youth unemployment is now below Portugal's",
    "numbers": {
@@ -3982,7 +3982,7 @@
    "group": "Public finances",
    "family": "gov_balance",
    "type": "crossing_peer",
-   "score": 7.5,
+   "score": 6.38,
    "sentence": "Greece's government budget balance has been above Spain's since 2022: +2.0% of GDP against -2.4% of GDP in 2025.",
    "headline": "Greece's budget balance is now above Spain's",
    "numbers": {
@@ -4017,7 +4017,7 @@
    "group": "Public finances",
    "family": "gov_balance",
    "type": "crossing_peer",
-   "score": 7.5,
+   "score": 6.38,
    "sentence": "Greece's government budget balance has been above Portugal's since 2024: +2.0% of GDP against +0.7% of GDP in 2025.",
    "headline": "Greece's budget balance is now above Portugal's",
    "numbers": {
@@ -4054,7 +4054,7 @@
    "group": "Labour",
    "family": "pay",
    "type": "improvement_bottom3_2010",
-   "score": 12.79,
+   "score": 10.87,
    "sentence": "Greece's real pay per employee fell by 27.7% between 2010 and 2025, the largest fall among 27 EU countries (EU: +4.9%).",
    "headline": "Greece's real pay: the EU's largest fall since 2010",
    "numbers": {
@@ -4082,7 +4082,7 @@
     "note": "Compensation per employee in national currency (nama_10_lp_ulc, D1_SAL_PER, NAC) divided by the HICP annual average index (prc_hicp_ainr, 2025 = 100). Our calculation from the two Eurostat series."
    },
    "period": "2025",
-   "rank_score": 12.79,
+   "rank_score": 10.87,
    "rank": 1,
    "id": "real_comp:improvement_bottom3_2010"
   },
@@ -4091,7 +4091,7 @@
    "group": "Labour",
    "family": "productivity",
    "type": "improvement_bottom3_2010",
-   "score": 11.35,
+   "score": 9.64,
    "sentence": "Greece's output per hour worked fell from 71.9% of the EU average in 2010 to 54.1% of the EU average in 2025, the largest fall among 27 EU countries.",
    "headline": "Greece's productivity: the EU's largest fall since 2010",
    "numbers": {
@@ -4119,7 +4119,7 @@
     "note": "Nominal labour productivity per hour worked in PPS, EU27 = 100."
    },
    "period": "2025",
-   "rank_score": 11.35,
+   "rank_score": 9.64,
    "rank": 2,
    "id": "productivity_pps:improvement_bottom3_2010"
   },
@@ -4128,7 +4128,7 @@
    "group": "Public finances",
    "family": "gov_debt",
    "type": "level_bottom3",
-   "score": 11.25,
+   "score": 9.56,
    "sentence": "Greece's government debt was 145.4% of GDP in 2025, the highest of 27 EU countries (EU: 81.5% of GDP).",
    "headline": "Greece has the EU's highest government debt",
    "numbers": {
@@ -4152,7 +4152,7 @@
     "note": "General government gross debt, Maastricht definition (EDP notification)."
    },
    "period": "2025",
-   "rank_score": 11.25,
+   "rank_score": 9.56,
    "rank": 3,
    "id": "gov_debt:level_bottom3"
   },
@@ -4161,7 +4161,7 @@
    "group": "Real estate",
    "family": "housing_overburden",
    "type": "level_bottom3",
-   "score": 11.25,
+   "score": 9.56,
    "sentence": "Greece's share of people spending over 40% of disposable income on housing was 26.4% in 2025, the highest of 27 EU countries (EU: 7.6%).",
    "headline": "Greece has the EU's highest housing cost overburden",
    "numbers": {
@@ -4185,7 +4185,7 @@
     "note": "EU-SILC: share of the population living in households where total housing costs are more than 40% of disposable income."
    },
    "period": "2025",
-   "rank_score": 11.25,
+   "rank_score": 9.56,
    "rank": 4,
    "id": "housing_overburden:level_bottom3"
   },
@@ -4194,7 +4194,7 @@
    "group": "Growth",
    "family": "gdp",
    "type": "improvement_bottom3_2007",
-   "score": 10.77,
+   "score": 9.15,
    "sentence": "Greece's real GDP fell by 13.8% between 2007 and 2025, the largest fall among 27 EU countries (EU: +21.6%).",
    "headline": "Greece's real GDP: the EU's largest fall since 2007",
    "numbers": {
@@ -4222,7 +4222,7 @@
     "note": "Chain-linked volume index. 2007 is Greece's pre-crisis peak year."
    },
    "period": "2025",
-   "rank_score": 10.77,
+   "rank_score": 9.15,
    "rank": 5,
    "id": "real_gdp:improvement_bottom3_2007"
   },
@@ -4231,7 +4231,7 @@
    "group": "Real estate",
    "family": "construction_output",
    "type": "improvement_bottom3_2010",
-   "score": 10.5,
+   "score": 8.93,
    "sentence": "Greece's construction output fell by 56.2% between 2010 and 2025, the largest fall among 26 EU countries (EU: +7.9%).",
    "headline": "Greece's construction output: the EU's largest fall since 2010",
    "numbers": {
@@ -4259,7 +4259,7 @@
     "note": "Production in construction (NACE F), calendar adjusted, index."
    },
    "period": "2025",
-   "rank_score": 10.5,
+   "rank_score": 8.93,
    "rank": 6,
    "id": "construction_output:improvement_bottom3_2010"
   },
@@ -4268,7 +4268,7 @@
    "group": "External balance",
    "family": "niip",
    "type": "improvement_bottom3_2010",
-   "score": 10.5,
+   "score": 8.93,
    "sentence": "Greece's net international investment position fell from -100.0% of GDP in 2010 to -138.4% of GDP in 2025, the largest fall among 27 EU countries.",
    "headline": "Greece's net external position: the EU's largest fall since 2010",
    "numbers": {
@@ -4296,16 +4296,49 @@
     "note": "Net external assets (+) or liabilities (-) of the whole economy. Greece's figure includes the large official-sector loans."
    },
    "period": "2025",
-   "rank_score": 10.5,
+   "rank_score": 8.93,
    "rank": 7,
    "id": "niip:improvement_bottom3_2010"
+  },
+  {
+   "indicator": "npl_ratio",
+   "group": "Banks",
+   "family": "npl_ratio",
+   "type": "level_bottom3",
+   "score": 8.75,
+   "sentence": "Greece's non-performing loan ratio was 2.7% in Q2 2026, the third-highest of 27 EU countries (EU median: 1.9%).",
+   "headline": "Greece has the EU's third-highest bad-loan ratio",
+   "numbers": {
+    "period": "2026-Q2",
+    "value": 2.691596899813665,
+    "eu": 1.8625358402064431,
+    "eu_kind": "EU median",
+    "rank": 25,
+    "n": 27,
+    "position": "third-highest"
+   },
+   "chart": {
+    "kind": "bars_level",
+    "period": "2026-Q2"
+   },
+   "source": {
+    "name": "ECB",
+    "dataset": "CBD2",
+    "api_url": "https://data-api.ecb.europa.eu/service/data/CBD2/Q.BE+BG+CZ+DK+DE+EE+IE+GR+ES+FR+HR+IT+CY+LV+LT+LU+HU+MT+NL+AT+PL+PT+RO+SI+SK+FI+SE.W0.67._Z._Z.A.F.I3632._Z._Z._Z._Z._Z._Z.PC?format=csvdata&startPeriod=2008-Q1",
+    "page_url": "https://data.ecb.europa.eu/data/datasets/CBD2",
+    "note": "ECB consolidated banking data, gross NPL ratio (FINREP), domestic banks plus foreign subsidiaries and branches. Series starts 2014-15 (EBA definition). No EU aggregate in the series: the median of member states is shown instead."
+   },
+   "period": "2026-Q2",
+   "rank_score": 8.75,
+   "rank": 8,
+   "id": "npl_ratio:level_bottom3"
   },
   {
    "indicator": "gdp_pc_pps",
    "group": "Growth",
    "family": "living",
    "type": "below_2010",
-   "score": 10.08,
+   "score": 8.56,
    "sentence": "Greece's GDP per person in purchasing power standards fell from 84.0% of the EU average in 2010 to 69.6% of the EU average in 2025.",
    "headline": "Greece's GDP per person is still below its 2010 level",
    "numbers": {
@@ -4332,8 +4365,8 @@
     "note": "GDP per capita in PPS, current prices, EU27 = 100."
    },
    "period": "2025",
-   "rank_score": 10.08,
-   "rank": 8,
+   "rank_score": 8.56,
+   "rank": 9,
    "id": "gdp_pc_pps:below_2010"
   },
   {
@@ -4341,7 +4374,7 @@
    "group": "Real estate",
    "family": "building_permits",
    "type": "below_2010",
-   "score": 9.69,
+   "score": 8.24,
    "sentence": "Greece's residential building permits (floor area) in 2025 were 29.5% below their 2010 level.",
    "headline": "Greece's building permits is still below its 2010 level",
    "numbers": {
@@ -4368,49 +4401,16 @@
     "note": "Building permits for residential buildings, useful floor area (m2), index."
    },
    "period": "2025",
-   "rank_score": 9.69,
-   "rank": 9,
-   "id": "building_permits:below_2010"
-  },
-  {
-   "indicator": "npl_ratio",
-   "group": "Banks",
-   "family": "npl_ratio",
-   "type": "level_bottom3",
-   "score": 9.19,
-   "sentence": "Greece's non-performing loan ratio was 2.7% in Q2 2026, the third-highest of 27 EU countries (EU median: 1.9%).",
-   "headline": "Greece has the EU's third-highest bad-loan ratio",
-   "numbers": {
-    "period": "2026-Q2",
-    "value": 2.691596899813665,
-    "eu": 1.8625358402064431,
-    "eu_kind": "EU median",
-    "rank": 25,
-    "n": 27,
-    "position": "third-highest"
-   },
-   "chart": {
-    "kind": "bars_level",
-    "period": "2026-Q2"
-   },
-   "source": {
-    "name": "ECB",
-    "dataset": "CBD2",
-    "api_url": "https://data-api.ecb.europa.eu/service/data/CBD2/Q.BE+BG+CZ+DK+DE+EE+IE+GR+ES+FR+HR+IT+CY+LV+LT+LU+HU+MT+NL+AT+PL+PT+RO+SI+SK+FI+SE.W0.67._Z._Z.A.F.I3632._Z._Z._Z._Z._Z._Z.PC?format=csvdata&startPeriod=2008-Q1",
-    "page_url": "https://data.ecb.europa.eu/data/datasets/CBD2",
-    "note": "ECB consolidated banking data, gross NPL ratio (FINREP), domestic banks plus foreign subsidiaries and branches. Series starts 2014-15 (EBA definition). No EU aggregate in the series: the median of member states is shown instead."
-   },
-   "period": "2026-Q2",
-   "rank_score": 9.19,
+   "rank_score": 8.24,
    "rank": 10,
-   "id": "npl_ratio:level_bottom3"
+   "id": "building_permits:below_2010"
   },
   {
    "indicator": "ltu_rate",
    "group": "Labour",
    "family": "unemployment",
    "type": "level_bottom3",
-   "score": 9.0,
+   "score": 7.65,
    "sentence": "Greece's long-term unemployment rate was 5.0% in 2025, the highest of 27 EU countries (EU: 1.9%).",
    "headline": "Greece has the EU's highest long-term unemployment",
    "numbers": {
@@ -4434,7 +4434,7 @@
     "note": "Unemployed for 12 months or more, ages 15-74."
    },
    "period": "2025",
-   "rank_score": 9.0,
+   "rank_score": 7.65,
    "rank": 11,
    "id": "ltu_rate:level_bottom3"
   },
@@ -4443,7 +4443,7 @@
    "group": "Growth",
    "family": "gfcf_gdp",
    "type": "level_bottom3",
-   "score": 8.75,
+   "score": 7.44,
    "sentence": "Greece's investment was 18.0% of GDP in 2025, the third-lowest of 27 EU countries (EU: 21.5% of GDP).",
    "headline": "Greece has the EU's third-lowest investment",
    "numbers": {
@@ -4467,7 +4467,7 @@
     "note": "Gross fixed capital formation, current prices."
    },
    "period": "2025",
-   "rank_score": 8.75,
+   "rank_score": 7.44,
    "rank": 12,
    "id": "gfcf_gdp:level_bottom3"
   },
@@ -4476,7 +4476,7 @@
    "group": "Labour",
    "family": "employment",
    "type": "level_bottom3",
-   "score": 8.75,
+   "score": 7.44,
    "sentence": "Greece's employment rate (ages 20-64) was 71.0% in 2025, the third-lowest of 27 EU countries (EU: 76.1%).",
    "headline": "Greece has the EU's third-lowest employment rate",
    "numbers": {
@@ -4500,7 +4500,7 @@
     "note": "Labour force survey, annual."
    },
    "period": "2025",
-   "rank_score": 8.75,
+   "rank_score": 7.44,
    "rank": 13,
    "id": "employment_rate:level_bottom3"
   },
@@ -4509,7 +4509,7 @@
    "group": "Real estate",
    "family": "house_prices",
    "type": "improvement_bottom3_2019",
-   "score": 8.31,
+   "score": 7.07,
    "sentence": "Greece's house price-to-income ratio rose by 23.1% between 2019 and 2025, the second-largest rise among 25 EU countries (euro area: +1.4%).",
    "headline": "Greece's price-to-income ratio: the EU's second-largest rise since 2019",
    "numbers": {
@@ -4537,7 +4537,7 @@
     "note": "OECD: nominal house prices divided by nominal disposable income per head. A rise means housing became less affordable."
    },
    "period": "2025",
-   "rank_score": 8.31,
+   "rank_score": 7.07,
    "rank": 14,
    "id": "price_to_income:improvement_bottom3_2019"
   },
@@ -4546,7 +4546,7 @@
    "group": "Living standards",
    "family": "poverty",
    "type": "level_bottom3",
-   "score": 8.0,
+   "score": 6.8,
    "sentence": "Greece's share of people at risk of poverty or social exclusion was 27.5% in 2025, the second-highest of 27 EU countries (EU: 20.9%).",
    "headline": "Greece has the EU's second-highest poverty risk",
    "numbers": {
@@ -4570,7 +4570,7 @@
     "note": "EU-SILC, Europe 2030 definition; series starts 2015."
    },
    "period": "2025",
-   "rank_score": 8.0,
+   "rank_score": 6.8,
    "rank": 15,
    "id": "arope:level_bottom3"
   },
@@ -4579,7 +4579,7 @@
    "group": "Public finances",
    "family": "gov_interest",
    "type": "level_bottom3",
-   "score": 7.0,
+   "score": 5.95,
    "sentence": "Greece's government interest bill was 3.1% of GDP in 2025, the third-highest of 27 EU countries (EU: 1.9% of GDP).",
    "headline": "Greece has the EU's third-highest interest bill",
    "numbers": {
@@ -4603,7 +4603,7 @@
     "note": "Interest payable by general government (ESA 2010, D.41)."
    },
    "period": "2025",
-   "rank_score": 7.0,
+   "rank_score": 5.95,
    "rank": 16,
    "id": "gov_interest:level_bottom3"
   },
@@ -4612,7 +4612,7 @@
    "group": "Labour",
    "family": "pay",
    "type": "level_bottom3",
-   "score": 9.0,
+   "score": 7.65,
    "sentence": "Greece's compensation per employee in purchasing power was 27,890 PPS in 2025, the lowest of 27 EU countries (EU: 47,679 PPS).",
    "headline": "Greece has the EU's lowest pay per employee",
    "numbers": {
@@ -4636,7 +4636,7 @@
     "note": "Compensation of employees (wages plus employer social contributions) per employee, in purchasing power standards."
    },
    "period": "2025",
-   "rank_score": 6.3,
+   "rank_score": 5.35,
    "rank": 17,
    "id": "comp_pps:level_bottom3"
   },
@@ -4645,7 +4645,7 @@
    "group": "Energy",
    "family": "renewables",
    "type": "fell_behind_eu",
-   "score": 6.0,
+   "score": 5.1,
    "sentence": "Greece's renewables share of gross final energy consumption has been below the EU average since 2025: 23.7% against 26.6% in 2025.",
    "headline": "Greece's renewables share is now below the EU average",
    "numbers": {
@@ -4667,7 +4667,7 @@
     "note": "Renewable Energy Directive methodology (SHARES)."
    },
    "period": "2025",
-   "rank_score": 6.0,
+   "rank_score": 5.1,
    "rank": 18,
    "id": "renewables_share:fell_behind_eu"
   },
@@ -4676,7 +4676,7 @@
    "group": "Labour",
    "family": "productivity",
    "type": "improvement_bottom3_2010",
-   "score": 8.48,
+   "score": 7.21,
    "sentence": "Greece's real output per hour worked fell by 12.7% between 2010 and 2025, the largest fall among 27 EU countries (EU: +13.5%).",
    "headline": "Greece's real productivity: the EU's largest fall since 2010",
    "numbers": {
@@ -4704,74 +4704,9 @@
     "note": "Real labour productivity per hour worked, index."
    },
    "period": "2025",
-   "rank_score": 5.94,
+   "rank_score": 5.05,
    "rank": 19,
    "id": "real_productivity:improvement_bottom3_2010"
-  },
-  {
-   "indicator": "hh_income_pps",
-   "group": "Living standards",
-   "family": "living",
-   "type": "level_bottom3",
-   "score": 8.0,
-   "sentence": "Greece's household disposable income per person was 21,524 PPS in 2025, the second-lowest of 26 EU countries (EU: 31,029 PPS).",
-   "headline": "Greece has the EU's second-lowest household income",
-   "numbers": {
-    "period": "2025",
-    "value": 21524.0,
-    "eu": 31029.0,
-    "eu_kind": "EU",
-    "rank": 25,
-    "n": 26,
-    "position": "second-lowest"
-   },
-   "chart": {
-    "kind": "bars_level",
-    "period": "2025"
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "tec00113",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tec00113?format=JSON&lang=EN&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/tec00113/default/table",
-    "note": "Adjusted gross disposable income of households per capita, in purchasing power standards."
-   },
-   "period": "2025",
-   "rank_score": 5.6,
-   "rank": 20,
-   "id": "hh_income_pps:level_bottom3"
-  },
-  {
-   "indicator": "exports_gdp",
-   "group": "Growth",
-   "family": "exports_gdp",
-   "type": "record_worst",
-   "score": 5.4,
-   "sentence": "Greece's exports were 39.3% of GDP in 2025, the lowest since 2020.",
-   "headline": "Greece's exports at their lowest since 2020",
-   "numbers": {
-    "period": "2025",
-    "value": 39.3,
-    "since": "2020",
-    "first": "1995",
-    "years": 5,
-    "word": "lowest"
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "nama_10_gdp",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=P6&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
-    "note": "Exports of goods and services, current prices. Small hub economies (LU, IE, MT) rank high on this ratio."
-   },
-   "period": "2025",
-   "rank_score": 5.4,
-   "rank": 21,
-   "id": "exports_gdp:record_worst"
   },
   {
    "indicator": "digital_skills",
@@ -4807,25 +4742,25 @@
    },
    "period": "2026",
    "rank_score": 4.8,
-   "rank": 22,
+   "rank": 20,
    "id": "digital_skills:improvement_bottom3_2021"
   },
   {
-   "indicator": "current_account",
-   "group": "External balance",
-   "family": "current_account",
-   "type": "level_bottom6",
-   "score": 4.5,
-   "sentence": "Greece's current account balance was -5.5% of GDP in 2025, the fourth-lowest of 27 EU countries (EU median: +0.7% of GDP).",
-   "headline": "Greece has the EU's fourth-lowest current account",
+   "indicator": "hh_income_pps",
+   "group": "Living standards",
+   "family": "living",
+   "type": "level_bottom3",
+   "score": 6.8,
+   "sentence": "Greece's household disposable income per person was 21,524 PPS in 2025, the second-lowest of 26 EU countries (EU: 31,029 PPS).",
+   "headline": "Greece has the EU's second-lowest household income",
    "numbers": {
     "period": "2025",
-    "value": -5.5,
-    "eu": 0.7,
-    "eu_kind": "EU median",
-    "rank": 24,
-    "n": 27,
-    "position": "fourth-lowest"
+    "value": 21524.0,
+    "eu": 31029.0,
+    "eu_kind": "EU",
+    "rank": 25,
+    "n": 26,
+    "position": "second-lowest"
    },
    "chart": {
     "kind": "bars_level",
@@ -4833,22 +4768,54 @@
    },
    "source": {
     "name": "Eurostat",
-    "dataset": "bop_gdp6_q",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_gdp6_q?format=JSON&lang=EN&bop_item=CA&freq=A&partner=WRL_REST&s_adj=NSA&stk_flow=BAL&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table",
-    "note": "Balance of payments, current account, annual."
+    "dataset": "tec00113",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tec00113?format=JSON&lang=EN&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/tec00113/default/table",
+    "note": "Adjusted gross disposable income of households per capita, in purchasing power standards."
    },
    "period": "2025",
-   "rank_score": 4.5,
-   "rank": 23,
-   "id": "current_account:level_bottom6"
+   "rank_score": 4.76,
+   "rank": 21,
+   "id": "hh_income_pps:level_bottom3"
+  },
+  {
+   "indicator": "exports_gdp",
+   "group": "Growth",
+   "family": "exports_gdp",
+   "type": "record_worst",
+   "score": 4.59,
+   "sentence": "Greece's exports were 39.3% of GDP in 2025, the lowest since 2020.",
+   "headline": "Greece's exports at their lowest since 2020",
+   "numbers": {
+    "period": "2025",
+    "value": 39.3,
+    "since": "2020",
+    "first": "1995",
+    "years": 5,
+    "word": "lowest"
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "nama_10_gdp",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=P6&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+    "note": "Exports of goods and services, current prices. Small hub economies (LU, IE, MT) rank high on this ratio."
+   },
+   "period": "2025",
+   "rank_score": 4.59,
+   "rank": 22,
+   "id": "exports_gdp:record_worst"
   },
   {
    "indicator": "unemployment",
    "group": "Labour",
    "family": "unemployment",
    "type": "level_bottom6",
-   "score": 5.91,
+   "score": 5.62,
    "sentence": "Greece's unemployment rate was 7.7% in October 2026, the sixth-highest of 26 EU countries (EU: 6.2%).",
    "headline": "Greece has the EU's sixth-highest unemployment",
    "numbers": {
@@ -4872,16 +4839,49 @@
     "note": "Monthly, seasonally adjusted, ages 15-74."
    },
    "period": "2026-10",
-   "rank_score": 4.14,
-   "rank": 24,
+   "rank_score": 3.93,
+   "rank": 23,
    "id": "unemployment:level_bottom6"
+  },
+  {
+   "indicator": "current_account",
+   "group": "External balance",
+   "family": "current_account",
+   "type": "level_bottom6",
+   "score": 3.82,
+   "sentence": "Greece's current account balance was -5.5% of GDP in 2025, the fourth-lowest of 27 EU countries (EU median: +0.7% of GDP).",
+   "headline": "Greece has the EU's fourth-lowest current account",
+   "numbers": {
+    "period": "2025",
+    "value": -5.5,
+    "eu": 0.7,
+    "eu_kind": "EU median",
+    "rank": 24,
+    "n": 27,
+    "position": "fourth-lowest"
+   },
+   "chart": {
+    "kind": "bars_level",
+    "period": "2025"
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "bop_gdp6_q",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_gdp6_q?format=JSON&lang=EN&bop_item=CA&freq=A&partner=WRL_REST&s_adj=NSA&stk_flow=BAL&unit=PC_GDP&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table",
+    "note": "Balance of payments, current account, annual."
+   },
+   "period": "2025",
+   "rank_score": 3.82,
+   "rank": 24,
+   "id": "current_account:level_bottom6"
   },
   {
    "indicator": "avg_salary",
    "group": "Labour",
    "family": "pay",
    "type": "improvement_bottom3_2010",
-   "score": 8.1,
+   "score": 6.88,
    "sentence": "Greece's average full-time adjusted salary fell by 9.4% between 2010 and 2025, the largest fall among 26 EU countries (EU: +51.8%).",
    "headline": "Greece's average salary: the EU's largest fall since 2010",
    "numbers": {
@@ -4909,7 +4909,7 @@
     "note": "Average full-time adjusted salary per employee, nominal euros (national accounts). Non-euro countries move with exchange rates."
    },
    "period": "2025",
-   "rank_score": 4.05,
+   "rank_score": 3.44,
    "rank": 25,
    "id": "avg_salary:improvement_bottom3_2010"
   },
@@ -4918,7 +4918,7 @@
    "group": "Labour",
    "family": "employment",
    "type": "level_bottom3",
-   "score": 5.6,
+   "score": 4.76,
    "sentence": "Greece's employment rate of women (ages 20-64) was 62.3% in 2025, the third-lowest of 27 EU countries (EU: 71.3%).",
    "headline": "Greece has the EU's third-lowest employment rate of women",
    "numbers": {
@@ -4942,7 +4942,7 @@
     "note": "Labour force survey, annual."
    },
    "period": "2025",
-   "rank_score": 3.92,
+   "rank_score": 3.33,
    "rank": 26,
    "id": "female_employment:level_bottom3"
   },
@@ -4951,7 +4951,7 @@
    "group": "Living standards",
    "family": "poverty",
    "type": "level_bottom3",
-   "score": 5.6,
+   "score": 4.76,
    "sentence": "Greece's severe material and social deprivation rate was 14.9% in 2025, the third-highest of 27 EU countries (EU: 6.3%).",
    "headline": "Greece has the EU's third-highest severe deprivation",
    "numbers": {
@@ -4975,7 +4975,7 @@
     "note": "EU-SILC: people who cannot afford at least 7 of 13 deprivation items; series starts 2015."
    },
    "period": "2025",
-   "rank_score": 3.92,
+   "rank_score": 3.33,
    "rank": 27,
    "id": "deprivation:level_bottom3"
   },
@@ -4984,7 +4984,7 @@
    "group": "Energy",
    "family": "energy_import_dependency",
    "type": "level_bottom6",
-   "score": 3.6,
+   "score": 3.06,
    "sentence": "Greece's energy import dependency was 76.9% in 2025, the sixth-highest of 27 EU countries (EU: 56.7%).",
    "headline": "Greece has the EU's sixth-highest energy import dependency",
    "numbers": {
@@ -5008,7 +5008,7 @@
     "note": "Net imports divided by gross available energy, all products."
    },
    "period": "2025",
-   "rank_score": 3.6,
+   "rank_score": 3.06,
    "rank": 28,
    "id": "energy_import_dependency:level_bottom6"
   },
@@ -5017,7 +5017,7 @@
    "group": "Real estate",
    "family": "housing_overburden",
    "type": "improvement_bottom3_2010",
-   "score": 9.96,
+   "score": 8.47,
    "sentence": "Greece's share of people spending over 40% of disposable income on housing rose from 18.1% in 2010 to 26.4% in 2025, the largest rise among 27 EU countries (EU: -2.4 percentage points).",
    "headline": "Greece's housing cost overburden: the EU's largest rise since 2010",
    "numbers": {
@@ -5045,53 +5045,16 @@
     "note": "EU-SILC: share of the population living in households where total housing costs are more than 40% of disposable income."
    },
    "period": "2025",
-   "rank_score": 3.14,
+   "rank_score": 2.67,
    "rank": 29,
    "id": "housing_overburden:improvement_bottom3_2010"
-  },
-  {
-   "indicator": "aic_pc_pps",
-   "group": "Growth",
-   "family": "living",
-   "type": "improvement_bottom3_2010",
-   "score": 6.12,
-   "sentence": "Greece's actual individual consumption per person fell from 93% of the EU average in 2010 to 81% of the EU average in 2024, the second-largest fall among 27 EU countries.",
-   "headline": "Greece's consumption per person: the EU's second-largest fall since 2010",
-   "numbers": {
-    "from": "2010",
-    "to": "2024",
-    "v0": 93.0,
-    "v1": 81.0,
-    "change": -12.0,
-    "rank": 25,
-    "n": 27,
-    "eu_change": 0.0,
-    "period": "2024",
-    "base": "2010"
-   },
-   "chart": {
-    "kind": "bars_change",
-    "from": "2010",
-    "to": "2024"
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "prc_ppp_ind",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind?format=JSON&lang=EN&na_item=VI_PPS_EU27_2020_HAB&ppp_cat=A01&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table",
-    "note": "Actual individual consumption per capita in PPS, EU27 = 100: a measure of material living standards."
-   },
-   "period": "2024",
-   "rank_score": 3.06,
-   "rank": 30,
-   "id": "aic_pc_pps:improvement_bottom3_2010"
   },
   {
    "indicator": "real_gdp",
    "group": "Growth",
    "family": "gdp",
    "type": "improvement_bottom3_2010",
-   "score": 9.44,
+   "score": 8.03,
    "sentence": "Greece's real GDP fell by 4.8% between 2010 and 2025, the largest fall among 27 EU countries (EU: +23.6%).",
    "headline": "Greece's real GDP: the EU's largest fall since 2010",
    "numbers": {
@@ -5119,16 +5082,53 @@
     "note": "Chain-linked volume index. 2007 is Greece's pre-crisis peak year."
    },
    "period": "2025",
-   "rank_score": 2.97,
-   "rank": 31,
+   "rank_score": 2.53,
+   "rank": 30,
    "id": "real_gdp:improvement_bottom3_2010"
+  },
+  {
+   "indicator": "aic_pc_pps",
+   "group": "Growth",
+   "family": "living",
+   "type": "improvement_bottom3_2010",
+   "score": 5.04,
+   "sentence": "Greece's actual individual consumption per person fell from 93% of the EU average in 2010 to 81% of the EU average in 2024, the second-largest fall among 27 EU countries.",
+   "headline": "Greece's consumption per person: the EU's second-largest fall since 2010",
+   "numbers": {
+    "from": "2010",
+    "to": "2024",
+    "v0": 93.0,
+    "v1": 81.0,
+    "change": -12.0,
+    "rank": 25,
+    "n": 27,
+    "eu_change": 0.0,
+    "period": "2024",
+    "base": "2010"
+   },
+   "chart": {
+    "kind": "bars_change",
+    "from": "2010",
+    "to": "2024"
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "prc_ppp_ind",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind?format=JSON&lang=EN&na_item=VI_PPS_EU27_2020_HAB&ppp_cat=A01&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table",
+    "note": "Actual individual consumption per capita in PPS, EU27 = 100: a measure of material living standards."
+   },
+   "period": "2024",
+   "rank_score": 2.52,
+   "rank": 31,
+   "id": "aic_pc_pps:improvement_bottom3_2010"
   },
   {
    "indicator": "niip",
    "group": "External balance",
    "family": "niip",
    "type": "level_bottom3",
-   "score": 9.0,
+   "score": 7.65,
    "sentence": "Greece's net international investment position was -138.4% of GDP in 2025, the lowest of 27 EU countries (EU median: -4.0% of GDP).",
    "headline": "Greece has the EU's lowest net external position",
    "numbers": {
@@ -5152,7 +5152,7 @@
     "note": "Net external assets (+) or liabilities (-) of the whole economy. Greece's figure includes the large official-sector loans."
    },
    "period": "2025",
-   "rank_score": 2.83,
+   "rank_score": 2.41,
    "rank": 32,
    "id": "niip:level_bottom3"
   },
@@ -5161,7 +5161,7 @@
    "group": "Labour",
    "family": "productivity",
    "type": "level_bottom3",
-   "score": 11.25,
+   "score": 9.56,
    "sentence": "Greece's output per hour worked was 54.1% of the EU average in 2025, the lowest of 27 EU countries.",
    "headline": "Greece has the EU's lowest productivity",
    "numbers": {
@@ -5185,48 +5185,16 @@
     "note": "Nominal labour productivity per hour worked in PPS, EU27 = 100."
    },
    "period": "2025",
-   "rank_score": 2.53,
+   "rank_score": 2.15,
    "rank": 33,
    "id": "productivity_pps:level_bottom3"
-  },
-  {
-   "indicator": "price_to_income",
-   "group": "Real estate",
-   "family": "house_prices",
-   "type": "record_worst",
-   "score": 6.75,
-   "sentence": "Greece's house price-to-income ratio in 2025 was the highest since 2012, 23.1% above 2019.",
-   "headline": "Greece's price-to-income ratio at its highest since 2012",
-   "numbers": {
-    "period": "2025",
-    "value": 117.906108915965,
-    "since": "2012",
-    "first": "1997",
-    "years": 13,
-    "word": "highest"
-   },
-   "chart": {
-    "kind": "lines",
-    "peers": []
-   },
-   "source": {
-    "name": "OECD",
-    "dataset": "DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES",
-    "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MPD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES,1.0/BEL+BGR+CZE+DNK+DEU+EST+IRL+GRC+ESP+FRA+HRV+ITA+CYP+LVA+LTU+LUX+HUN+MLT+NLD+AUT+POL+PRT+ROU+SVN+SVK+FIN+SWE+EA.A+Q.HPI+HPI_YDH+RHP.?startPeriod=1990&format=csv",
-    "page_url": "https://data-explorer.oecd.org/vis?df[ag]=OECD.ECO.MPD&df[id]=DSD_AN_HOUSE_PRICES%40DF_HOUSE_PRICES",
-    "note": "OECD: nominal house prices divided by nominal disposable income per head. A rise means housing became less affordable."
-   },
-   "period": "2025",
-   "rank_score": 2.13,
-   "rank": 34,
-   "id": "price_to_income:record_worst"
   },
   {
    "indicator": "min_wage",
    "group": "Labour",
    "family": "pay",
    "type": "improvement_bottom3_2010",
-   "score": 5.88,
+   "score": 5.6,
    "sentence": "Greece's monthly minimum wage rose by 24.3% between July 2010 and July 2026, the smallest rise among 20 EU countries.",
    "headline": "Greece's minimum wage: the EU's smallest rise since July 2010",
    "numbers": {
@@ -5254,16 +5222,48 @@
     "note": "Gross monthly minimum wage in euros, January (S1) and July (S2). Five EU countries (DK, IT, AT, FI, SE) have no statutory minimum wage. Greece's figure counts 14 payments spread over 12 months."
    },
    "period": "2026-S2",
-   "rank_score": 2.06,
-   "rank": 35,
+   "rank_score": 1.96,
+   "rank": 34,
    "id": "min_wage:improvement_bottom3_2010"
+  },
+  {
+   "indicator": "price_to_income",
+   "group": "Real estate",
+   "family": "house_prices",
+   "type": "record_worst",
+   "score": 5.74,
+   "sentence": "Greece's house price-to-income ratio in 2025 was the highest since 2012, 23.1% above 2019.",
+   "headline": "Greece's price-to-income ratio at its highest since 2012",
+   "numbers": {
+    "period": "2025",
+    "value": 117.906108915965,
+    "since": "2012",
+    "first": "1997",
+    "years": 13,
+    "word": "highest"
+   },
+   "chart": {
+    "kind": "lines",
+    "peers": []
+   },
+   "source": {
+    "name": "OECD",
+    "dataset": "DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES",
+    "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MPD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES,1.0/BEL+BGR+CZE+DNK+DEU+EST+IRL+GRC+ESP+FRA+HRV+ITA+CYP+LVA+LTU+LUX+HUN+MLT+NLD+AUT+POL+PRT+ROU+SVN+SVK+FIN+SWE+EA.A+Q.HPI+HPI_YDH+RHP.?startPeriod=1990&format=csv",
+    "page_url": "https://data-explorer.oecd.org/vis?df[ag]=OECD.ECO.MPD&df[id]=DSD_AN_HOUSE_PRICES%40DF_HOUSE_PRICES",
+    "note": "OECD: nominal house prices divided by nominal disposable income per head. A rise means housing became less affordable."
+   },
+   "period": "2025",
+   "rank_score": 1.81,
+   "rank": 35,
+   "id": "price_to_income:record_worst"
   },
   {
    "indicator": "gdp_pc_pps",
    "group": "Growth",
    "family": "living",
    "type": "level_bottom3",
-   "score": 10.0,
+   "score": 8.5,
    "sentence": "Greece's GDP per person in purchasing power standards was 69.6% of the EU average in 2025, the second-lowest of 27 EU countries.",
    "headline": "Greece has the EU's second-lowest GDP per person",
    "numbers": {
@@ -5287,7 +5287,7 @@
     "note": "GDP per capita in PPS, current prices, EU27 = 100."
    },
    "period": "2025",
-   "rank_score": 1.57,
+   "rank_score": 1.34,
    "rank": 36,
    "id": "gdp_pc_pps:level_bottom3"
   },
@@ -5296,7 +5296,7 @@
    "group": "Growth",
    "family": "exports_gdp",
    "type": "level_bottom6",
-   "score": 4.5,
+   "score": 3.82,
    "sentence": "Greece's exports were 39.3% of GDP in 2025, the fifth-lowest of 27 EU countries (EU: 49.6% of GDP).",
    "headline": "Greece has the EU's fifth-lowest exports",
    "numbers": {
@@ -5320,42 +5320,9 @@
     "note": "Exports of goods and services, current prices. Small hub economies (LU, IE, MT) rank high on this ratio."
    },
    "period": "2025",
-   "rank_score": 1.42,
+   "rank_score": 1.2,
    "rank": 37,
    "id": "exports_gdp:level_bottom6"
-  },
-  {
-   "indicator": "avg_salary",
-   "group": "Labour",
-   "family": "pay",
-   "type": "level_bottom3",
-   "score": 8.0,
-   "sentence": "Greece's average full-time adjusted salary was €18,772 in 2025, the second-lowest of 26 EU countries (EU: €41,464).",
-   "headline": "Greece has the EU's second-lowest average salary",
-   "numbers": {
-    "period": "2025",
-    "value": 18772.0,
-    "eu": 41464.0,
-    "eu_kind": "EU",
-    "rank": 25,
-    "n": 26,
-    "position": "second-lowest"
-   },
-   "chart": {
-    "kind": "bars_level",
-    "period": "2025"
-   },
-   "source": {
-    "name": "Eurostat",
-    "dataset": "nama_10_fte",
-    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_fte?format=JSON&lang=EN&unit=EUR&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
-    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table",
-    "note": "Average full-time adjusted salary per employee, nominal euros (national accounts). Non-euro countries move with exchange rates."
-   },
-   "period": "2025",
-   "rank_score": 1.26,
-   "rank": 38,
-   "id": "avg_salary:level_bottom3"
   },
   {
    "indicator": "digital_skills",
@@ -5387,15 +5354,48 @@
    },
    "period": "2026",
    "rank_score": 1.13,
-   "rank": 39,
+   "rank": 38,
    "id": "digital_skills:level_bottom6"
+  },
+  {
+   "indicator": "avg_salary",
+   "group": "Labour",
+   "family": "pay",
+   "type": "level_bottom3",
+   "score": 6.8,
+   "sentence": "Greece's average full-time adjusted salary was €18,772 in 2025, the second-lowest of 26 EU countries (EU: €41,464).",
+   "headline": "Greece has the EU's second-lowest average salary",
+   "numbers": {
+    "period": "2025",
+    "value": 18772.0,
+    "eu": 41464.0,
+    "eu_kind": "EU",
+    "rank": 25,
+    "n": 26,
+    "position": "second-lowest"
+   },
+   "chart": {
+    "kind": "bars_level",
+    "period": "2025"
+   },
+   "source": {
+    "name": "Eurostat",
+    "dataset": "nama_10_fte",
+    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_fte?format=JSON&lang=EN&unit=EUR&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&sinceTimePeriod=1995",
+    "page_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table",
+    "note": "Average full-time adjusted salary per employee, nominal euros (national accounts). Non-euro countries move with exchange rates."
+   },
+   "period": "2025",
+   "rank_score": 1.07,
+   "rank": 39,
+   "id": "avg_salary:level_bottom3"
   },
   {
    "indicator": "comp_pps",
    "group": "Labour",
    "family": "pay",
    "type": "improvement_bottom3_2019",
-   "score": 7.0,
+   "score": 5.95,
    "sentence": "Greece's compensation per employee in purchasing power rose by 18.3% between 2019 and 2025, the smallest rise among 27 EU countries (EU: +27.1%).",
    "headline": "Greece's pay per employee: the EU's smallest rise since 2019",
    "numbers": {
@@ -5423,7 +5423,7 @@
     "note": "Compensation of employees (wages plus employer social contributions) per employee, in purchasing power standards."
    },
    "period": "2025",
-   "rank_score": 1.1,
+   "rank_score": 0.94,
    "rank": 40,
    "id": "comp_pps:improvement_bottom3_2019"
   },
@@ -5432,7 +5432,7 @@
    "group": "Labour",
    "family": "pay",
    "type": "improvement_bottom3_2019",
-   "score": 6.43,
+   "score": 5.47,
    "sentence": "Greece's real pay per employee fell by 1.7% between 2019 and 2025, the third-largest fall among 27 EU countries (EU: +0.5%).",
    "headline": "Greece's real pay: the EU's third-largest fall since 2019",
    "numbers": {
@@ -5460,7 +5460,7 @@
     "note": "Compensation per employee in national currency (nama_10_lp_ulc, D1_SAL_PER, NAC) divided by the HICP annual average index (prc_hicp_ainr, 2025 = 100). Our calculation from the two Eurostat series."
    },
    "period": "2025",
-   "rank_score": 1.01,
+   "rank_score": 0.86,
    "rank": 41,
    "id": "real_comp:improvement_bottom3_2019"
   },
@@ -5469,7 +5469,7 @@
    "group": "Living standards",
    "family": "poverty",
    "type": "record_worst",
-   "score": 4.32,
+   "score": 3.67,
    "sentence": "Greece's severe material and social deprivation rate was 14.9% in 2025, the highest since 2020.",
    "headline": "Greece's severe deprivation at its highest since 2020",
    "numbers": {
@@ -5492,7 +5492,7 @@
     "note": "EU-SILC: people who cannot afford at least 7 of 13 deprivation items; series starts 2015."
    },
    "period": "2025",
-   "rank_score": 0.97,
+   "rank_score": 0.83,
    "rank": 42,
    "id": "deprivation:record_worst"
   },
@@ -5501,7 +5501,7 @@
    "group": "Labour",
    "family": "pay",
    "type": "improvement_bottom3_2010",
-   "score": 7.0,
+   "score": 5.95,
    "sentence": "Greece's compensation per employee in purchasing power rose by 3.0% between 2010 and 2025, the smallest rise among 27 EU countries (EU: +49.8%).",
    "headline": "Greece's pay per employee: the EU's smallest rise since 2010",
    "numbers": {
@@ -5529,7 +5529,7 @@
     "note": "Compensation of employees (wages plus employer social contributions) per employee, in purchasing power standards."
    },
    "period": "2025",
-   "rank_score": 0.5,
+   "rank_score": 0.42,
    "rank": 43,
    "id": "comp_pps:improvement_bottom3_2010"
   },
@@ -5538,7 +5538,7 @@
    "group": "Labour",
    "family": "productivity",
    "type": "improvement_bottom3_2019",
-   "score": 6.42,
+   "score": 5.45,
    "sentence": "Greece's output per hour worked fell from 55.7% of the EU average in 2019 to 54.1% of the EU average in 2025, the third-largest fall among 27 EU countries.",
    "headline": "Greece's productivity: the EU's third-largest fall since 2019",
    "numbers": {
@@ -5566,7 +5566,7 @@
     "note": "Nominal labour productivity per hour worked in PPS, EU27 = 100."
    },
    "period": "2025",
-   "rank_score": 0.46,
+   "rank_score": 0.39,
    "rank": 44,
    "id": "productivity_pps:improvement_bottom3_2019"
   }
@@ -6782,7 +6782,7 @@
    "n": 27,
    "source": "World Bank",
    "dataset": "BX.KLT.DINV.WD.GD.ZS",
-   "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2026",
+   "api_url": "https://api.worldbank.org/v2/country/BEL;BGR;CZE;DNK;DEU;EST;IRL;GRC;ESP;FRA;HRV;ITA;CYP;LVA;LTU;LUX;HUN;MLT;NLD;AUT;POL;PRT;ROU;SVN;SVK;FIN;SWE;EUU/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=20000&date=1995:2027",
    "page_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
    "changes": [
     {

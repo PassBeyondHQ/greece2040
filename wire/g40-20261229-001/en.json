@@ -1,13 +1,13 @@
 {
  "asset_id": "g40-20261229-001",
- "revision": 2,
+ "revision": 3,
  "status": "live",
  "kind": "weekly_digest",
  "headline": "Who Bought Greece: Week to 3 January 2027",
- "intro": "0 deals, 2 private investment projects and approvals, 4 public contracts, PPPs and concessions; 6 state a value: announced or approved private investment budgets €766.6m (2); public tenders: estimated values €991.1m (2); awarded or signed public contracts and concessions €151.7m (2) (each type summed on its own, never added together).",
+ "intro": "0 deals, 2 private investment projects and approvals, 5 public contracts, PPPs and concessions; 7 state a value: announced or approved private investment budgets €766.6m (2); public tenders: estimated values €1.10bn (3); awarded or signed public contracts and concessions €151.7m (2) (each type summed on its own, never added together).",
  "findings": [
   {
-   "text": "This week: 0 deals, 2 private investment projects and approvals, 4 public contracts, PPPs and concessions; 6 state a value: announced or approved private investment budgets €766.6m (2); public tenders: estimated values €991.1m (2); awarded or signed public contracts and concessions €151.7m (2) (each type summed on its own, never added together).",
+   "text": "This week: 0 deals, 2 private investment projects and approvals, 5 public contracts, PPPs and concessions; 7 state a value: announced or approved private investment budgets €766.6m (2); public tenders: estimated values €1.10bn (3); awarded or signed public contracts and concessions €151.7m (2) (each type summed on its own, never added together).",
    "source": {
     "name": "Greece 2040 Investment Pipeline: Who Bought Greece weekly",
     "url": "https://greece2040.com/pipeline/"
@@ -34,7 +34,7 @@
    "verified": true
   },
   {
-   "text": "Study, supply and construction of two converter stations and two substations for Corinth–Kos DC link (2 x 500 MW): €809.1m.",
+   "text": "Design, supply and construction of two converter stations and two substations for Corinth–Kos DC link (2 x 500 MW): €809.1m.",
    "source": {
     "name": "TED notice 909355-2026, Independent Power Transmission Opera",
     "url": "https://ted.europa.eu/en/notice/-/detail/909355-2026"
@@ -43,7 +43,7 @@
    "verified": true
   },
   {
-   "text": "Study, supply and installation of 400 kV XLPE underground cables: Section A Rouf–Acharnes, Section B Rouf–Koumoundouros: €182m.",
+   "text": "Design, supply and installation of 400 kV XLPE underground cables: Rouf–Acharnes and Rouf–Koumoundourou: €182m.",
    "source": {
     "name": "TED notice 907827-2026, Independent Power Transmission Opera",
     "url": "https://ted.europa.eu/en/notice/-/detail/907827-2026"
@@ -69,7 +69,7 @@
  "canonical": "https://greece2040.com/pipeline/weekly/2027-01-03.html",
  "pack_url": "https://greece2040.com/wire/g40-20261229-001/",
  "published": "2026-12-29",
- "updated": "2026-12-30T05:35:27+00:00",
+ "updated": "2026-12-31T05:35:27+00:00",
  "licence": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -100,6 +100,14 @@
    "kind": "update",
    "note": "records to 2026-12-30",
    "hash": "26b12b98bf0f43cb"
+  },
+  {
+   "asset_id": "g40-20261229-001",
+   "rev": 3,
+   "ts": "2026-12-31T05:35:27+00:00",
+   "kind": "update",
+   "note": "records to 2026-12-31",
+   "hash": "7017bc8f9ad32634"
   }
  ],
  "lang": "en",
