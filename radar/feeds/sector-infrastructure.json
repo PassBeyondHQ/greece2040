@@ -327,29 +327,6 @@
      "regular_budget"
     ]
    }
-  },
-  {
-   "id": "kimdis:26SYMV020493216",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020493216",
-   "title": "€1.8m contract: 1ο ΥΠΟΕΡΓΟ: ΑΝΑΚΑΤΑΣΚΕΥΗ-ΕΚΣΥΓΧΡΟΝΙΣΜΟΣ ΕΠΑΡΧΙΑΚΗΣ ΟΔΟΥ 38 ΣΤΗΝ ΠΕΡΙΟΧΗ ΕΙΣΟΔΟΥ ΠΟΛΥΤΕΧΝΕΙΟΥ ΚΡΗΤΗΣ",
-   "content_text": "Region of Crete (Crete), 2026-12-18. Value €1.8m excluding VAT. Contractor: ΔΡΑΚΑΚΗΣ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020493216 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "infrastructure",
-    "Crete"
-   ],
-   "_radar": {
-    "value_eur": 1839661.3,
-    "kind": "contract",
-    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΚΡΗΤΗΣ",
-    "region": "EL43",
-    "municipality": null,
-    "sector": "infrastructure",
-    "funding": [
-     "espa"
-    ]
-   }
   }
  ]
 }

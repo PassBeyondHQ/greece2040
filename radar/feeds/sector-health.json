@@ -97,29 +97,6 @@
      "regular_budget"
     ]
    }
-  },
-  {
-   "id": "kimdis:26SYMV020486789",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020486789",
-   "title": "€1.2m contract: Σύμβαση για την Παροχή Υπηρεσιών ιατρικού προσωπικού για την παροχή πρώτων βοηθειών και μίσθωσης ασθενοφόρου για διακομιδή επειγόντων περιστ",
-   "content_text": "ΟΡΓΑΝΙΣΜΟΣ ΔΙΑΧΕΙΡΙΣΗΣ ΚΑΙ ΑΝΑΠΤΥΞΗΣ ΠΟΛΙΤΙΣΤΙΚΩΝ ΠΟΡΩΝ (Several regions), 2026-12-18. Value €1.2m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020486789 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "health",
-    "Several regions"
-   ],
-   "_radar": {
-    "value_eur": 1237240.0,
-    "kind": "contract",
-    "buyer": "ΟΡΓΑΝΙΣΜΟΣ ΔΙΑΧΕΙΡΙΣΗΣ ΚΑΙ ΑΝΑΠΤΥΞΗΣ ΠΟΛΙΤΙΣΤΙΚΩΝ ΠΟΡΩΝ",
-    "region": "multi",
-    "municipality": null,
-    "sector": "health",
-    "funding": [
-     "regular_budget"
-    ]
-   }
   }
  ]
 }

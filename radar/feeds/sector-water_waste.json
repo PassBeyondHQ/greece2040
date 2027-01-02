@@ -189,29 +189,6 @@
      "regular_budget"
     ]
    }
-  },
-  {
-   "id": "kimdis:26AWRD020501921",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020501921",
-   "title": "€3.6m award: Καθαρισμός ρεμάτων Περιφερειακής Ενότητας Ανατολικής Αττικής 2026-2028",
-   "content_text": "Region of Attica (Attica), 2026-12-18. Value €3.6m excluding VAT. Contractor: ΦΡΑΤΕΚ ΑΕ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020501921 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "water_waste",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 3629032.26,
-    "kind": "award",
-    "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
-    "region": "EL30",
-    "municipality": null,
-    "sector": "water_waste",
-    "funding": [
-     "not_stated"
-    ]
-   }
   }
  ]
 }

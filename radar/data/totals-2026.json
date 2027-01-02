@@ -1,13 +1,13 @@
 {
- "period": "1 January to 1 January 2027 (365 of 366 days read; the rest on the next runs)",
+ "period": "1 January to 2 January 2027 (365 of 367 days read; the rest on the next runs)",
  "totals": {
   "requested": {
-   "n": 27312,
-   "eur": 30582116676.36
+   "n": 27526,
+   "eur": 30634693518.31
   },
   "estimated": {
-   "n": 15916,
-   "eur": 40177589599.26
+   "n": 15918,
+   "eur": 40178979193.46
   },
   "awarded": {
    "n": 10450,
@@ -25,15 +25,15 @@
  "excluded": {
   "flagged": 922,
   "flagged_eur": 5930471590454.93,
-  "ted_twins": 2832,
+  "ted_twins": 2833,
   "ted_notices": 10405,
   "cancelled": 4820,
   "amendments": 4863,
   "amendments_eur": 17390477230.21,
   "personal": 779,
   "frameworks": 285,
-  "withheld_winners": 16359,
-  "revised": 6434,
+  "withheld_winners": 16360,
+  "revised": 6445,
   "credit": 254,
   "central_unplaced": 1177
  },
@@ -41,37 +41,37 @@
   "by_endpoint": {
    "request": {
     "days_ok": 365,
-    "days_total": 366,
-    "acts_fetched": 61583
+    "days_total": 367,
+    "acts_fetched": 61452
    },
    "notice": {
     "days_ok": 366,
-    "days_total": 366,
-    "acts_fetched": 18676
+    "days_total": 367,
+    "acts_fetched": 18531
    },
    "auction": {
-    "days_ok": 366,
-    "days_total": 366,
-    "acts_fetched": 11933
+    "days_ok": 367,
+    "days_total": 367,
+    "acts_fetched": 11934
    },
    "contract": {
-    "days_ok": 366,
-    "days_total": 366,
-    "acts_fetched": 19830
+    "days_ok": 367,
+    "days_total": 367,
+    "acts_fetched": 19831
    },
    "payment": {
-    "days_ok": 366,
-    "days_total": 366,
+    "days_ok": 367,
+    "days_total": 367,
     "acts_fetched": 20801
    }
   },
-  "days_total": 366,
+  "days_total": 367,
   "days_min": 365,
   "complete": true,
-  "share": 0.997,
+  "share": 0.995,
   "ted_months": 13,
   "first": "2026-01-01",
-  "last": "2027-01-01"
+  "last": "2027-01-02"
  },
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "source": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/help"

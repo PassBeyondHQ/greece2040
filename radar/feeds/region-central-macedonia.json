@@ -189,29 +189,6 @@
      "regular_budget"
     ]
    }
-  },
-  {
-   "id": "kimdis:26SYMV020483593",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020483593",
-   "title": "€1.2m contract: Προμήθεια υγρών καυσίμων (πετρέλαιο κίνησης-πετρέλαιο θέρμανσης-βενζίνης) & λιπαντικών για τις ανάγκες του Δήμου Κιλκίς ετών 2026-2027 Ομάδα",
-   "content_text": "Municipality of Kilkis (Central Macedonia), 2026-12-18. Value €1.2m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020483593 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "other",
-    "Central Macedonia"
-   ],
-   "_radar": {
-    "value_eur": 1155650.0,
-    "kind": "contract",
-    "buyer": "ΔΗΜΟΣ ΚΙΛΚΙΣ",
-    "region": "EL52",
-    "municipality": "Κιλκίς",
-    "sector": "other",
-    "funding": [
-     "regular_budget"
-    ]
-   }
   }
  ]
 }

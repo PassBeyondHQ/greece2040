@@ -57,7 +57,7 @@
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020553050",
    "title": "€82.2m contract: Contract 120/2026 for renewal and upgrade of private cloud database services and continuous database backup infrastructure",
-   "content_text": "Ministry of Digital Governance (Attica), 2026-12-24. Value €82.2m excluding VAT. Contractor: ΟΡΓΑΝΙΣΜΟΣ ΤΗΛΕΠΙΚΟΙΝΩΝΙΩΝ ΤΗΣ ΕΛΛΑΔΟΣ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020553050 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "content_text": "Ministry of Digital Governance (Attica), 2026-12-24. Value €82.2m excluding VAT. Contractor: Uni Systems συστήματα πληροφορικής μονοπρόσωπη ανώνυμη εμπορική εταιρεία. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020553050 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
    "date_published": "2026-12-24T12:00:00Z",
    "tags": [
     "tech",
@@ -118,75 +118,6 @@
     "sector": "tech",
     "funding": [
      "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020492831",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020492831",
-   "title": "€1.4m contract: ΣΥΜΒΑΣΗ 95393-ΠΡΟΜΗΘΕΙΑ ΚΑΙ ΕΚΔΟΣΗ ΗΛΕΚΤΡΟΝΙΚΩΝ ΔΙΑΤΑΚΤΙΚΩΝ ΓΙΑ ΤΟΥΣ ΕΡΓΑΖΟΜΕΝΟΥΣ ΤΗΣ ΟΣΥ ΜΑΕ",
-   "content_text": "O.SY. S.A. - Road Transport S.A. (National / not stated), 2026-12-18. Value €1.4m excluding VAT. Contractor: ΕΛΛΗΝΙΚΕΣ ΥΠΕΡΑΓΟΡΕΣ ΣΚΛΑΒΕΝΙΤΗΣ ΑΝΩΝΥΜΗ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020492831 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "tech",
-    "National / not stated"
-   ],
-   "_radar": {
-    "value_eur": 1400000.0,
-    "kind": "contract",
-    "buyer": "Ο.ΣΥ. Α.Ε. - ΟΔΙΚΕΣ ΣΥΓΚΟΙΝΩΝΙΕΣ Α.Ε.",
-    "region": null,
-    "municipality": null,
-    "sector": "tech",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020530958",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020530958",
-   "title": "€1.2m award: ΔΕΑ-526078_ΣΧΕΔΙΑΣΜΟΣ, ΥΛΟΠΟΙΗΣΗ, ΨΗΦΙΑΚΗ ΛΕΙΤΟΥΡΓΙΑ & ΕΠΙΧΕΙΡΗΣΙΑΚΗ ΥΠΟΣΤΗΡΙΞΗ ΤΩΝ ΠΑΓΙΩΝ ΤΟΥ ΑΔΜΗΕ",
-   "content_text": "ADMIE S.A. (Independent Power Transmission Operator) (National / not stated), 2026-12-18. Value €1.2m excluding VAT. Contractor: ΑΪΝΟΟΥΧΑΟΥ ΑNΩΝΥΜΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020530958 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "tech",
-    "National / not stated"
-   ],
-   "_radar": {
-    "value_eur": 1231000.0,
-    "kind": "award",
-    "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ ΑΔΜΗΕ ΑΕ",
-    "region": null,
-    "municipality": null,
-    "sector": "tech",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020489703",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020489703",
-   "title": "€1.1m contract: ΣΥΜΒΑΣΗ-Μίσθωση πολυμηχ/των για εκτυπωτικές ανάγκες Υπηρεσιών και Σχολικών Δ/νσεων Δήμου Παλλήνης",
-   "content_text": "Municipality of Pallini (Attica), 2026-12-18. Value €1.1m excluding VAT. Contractor: ΑΚΤΙΒ ΚΟΜΠΙΟΥΤΕΡ ΣΥΣΤΕΜΣ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020489703 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "tech",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 1139112.0,
-    "kind": "contract",
-    "buyer": "ΔΗΜΟΣ ΠΑΛΛΗΝΗΣ",
-    "region": "EL30",
-    "municipality": "Παλλήνης",
-    "sector": "tech",
-    "funding": [
-     "regular_budget"
     ]
    }
   }

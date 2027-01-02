@@ -7,6 +7,29 @@
  "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
  "items": [
   {
+   "id": "kimdis:27AWRD020581526",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/27AWRD020581526",
+   "title": "€7.0m award: Contracts - Tenders [Invitation to submit a sworn statement of supervening changes for the 9th Executive Contract under Framework Agreement ",
+   "content_text": "Ministry of National Defence (National / not stated), 2027-10-29. Value €7.0m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/27AWRD020581526 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2027-10-29T12:00:00Z",
+   "tags": [
+    "other",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 7000000.0,
+    "kind": "award",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
+    "region": null,
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26SYMV020574584",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020574584",
@@ -486,121 +509,6 @@
     "sector": "other",
     "funding": [
      "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020490926",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020490926",
-   "title": "€4.3m contract: Υποστήριξη διοικητικών και οργανωτικών μεταβολών στη διοίκηση του δημόσιου συστήματος ψυχικής υγείας» (CPV 75120000-3 και CPV 85312300-2)",
-   "content_text": "National Central Authority for Health Procurement (EKAPY) (Attica), 2026-12-18. Value €4.3m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020490926 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "other",
-    "Attica"
-   ],
-   "_radar": {
-    "value_eur": 4340000.0,
-    "kind": "contract",
-    "buyer": "ΕΘΝΙΚΗ ΚΕΝΤΡΙΚΗ ΑΡΧΗ ΠΡΟΜΗΘΕΙΩΝ ΥΓΕΙΑΣ",
-    "region": "EL30",
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "pde_national"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020579503",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020579503",
-   "title": "€1.5m contract: ΣΥΜΒΑΣΗ ΑΝΑΘΕΣΗΣ ΔΗΜΟΣΙΑΣ ΥΠΗΡΕΣΙΑΣ ΓΙΑ ΤΗΝ ΕΞΥΠΗΡΕΤΗΣΗ ΤΗΣ ΔΡΟΜΟΛΟΓΙΑΚΗΣ ΓΡΑΜΜΗΣ α) ΚΑΛΥΜΝΟΣ – ΑΣΤΥΠΑΛΑΙΑ και επιστροφή, β) ΚΑΛΥΜΝΟΣ – ΚΩΣ ",
-   "content_text": "Ministry of Maritime Affairs and Insular Policy (National / not stated), 2026-12-18. Value €1.5m excluding VAT. Contractor: ΑΝΩΝΥΜΗ ΝΑΥΤΙΛΙΑΚΗ ΕΤΑΙΡΕΙΑ ΚΑΛΥΜΝΟΥ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020579503 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "other",
-    "National / not stated"
-   ],
-   "_radar": {
-    "value_eur": 1491890.4,
-    "kind": "contract",
-    "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ",
-    "region": null,
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "not_stated"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020491779",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020491779",
-   "title": "€1.4m contract: ΣΥΜΒΑΣΗ 95408 - ΑΣΦΑΛΙΣΗ ΟΧΗΜΑΤΩΝ ΟΣΥ ΜΑΕ",
-   "content_text": "O.SY. S.A. - Road Transport S.A. (National / not stated), 2026-12-18. Value €1.4m excluding VAT. Contractor: ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ ΓΕΝΙΚΩΝ ΑΣΦΑΛΙΣΕΩΝ ΑΣΦΑΛΕΙΑΙ Γ. ΣΙΔΕΡΗΣ Α.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020491779 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "other",
-    "National / not stated"
-   ],
-   "_radar": {
-    "value_eur": 1357698.84,
-    "kind": "contract",
-    "buyer": "Ο.ΣΥ. Α.Ε. - ΟΔΙΚΕΣ ΣΥΓΚΟΙΝΩΝΙΕΣ Α.Ε.",
-    "region": null,
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020498137",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020498137",
-   "title": "€1.4m contract: Σύμβαση παροχής υπηρεσιών εκμετάλλευσης του Φοιτητικού Εστιατορίου για τη σίτιση των φοιτητών του Πολυτεχνείου Κρήτης.",
-   "content_text": "ΠΟΛΥΤΕΧΝΕΙΟ ΚΡΗΤΗΣ (Crete), 2026-12-18. Value €1.4m excluding VAT. Contractor: ΓΕΥΣΗΝΟΥΣ Ε.Π.Ε.. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020498137 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "other",
-    "Crete"
-   ],
-   "_radar": {
-    "value_eur": 1356796.44,
-    "kind": "contract",
-    "buyer": "ΠΟΛΥΤΕΧΝΕΙΟ ΚΡΗΤΗΣ",
-    "region": "EL43",
-    "municipality": null,
-    "sector": "other",
-    "funding": [
-     "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26SYMV020483593",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020483593",
-   "title": "€1.2m contract: Προμήθεια υγρών καυσίμων (πετρέλαιο κίνησης-πετρέλαιο θέρμανσης-βενζίνης) & λιπαντικών για τις ανάγκες του Δήμου Κιλκίς ετών 2026-2027 Ομάδα",
-   "content_text": "Municipality of Kilkis (Central Macedonia), 2026-12-18. Value €1.2m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020483593 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "other",
-    "Central Macedonia"
-   ],
-   "_radar": {
-    "value_eur": 1155650.0,
-    "kind": "contract",
-    "buyer": "ΔΗΜΟΣ ΚΙΛΚΙΣ",
-    "region": "EL52",
-    "municipality": "Κιλκίς",
-    "sector": "other",
-    "funding": [
-     "regular_budget"
     ]
    }
   }

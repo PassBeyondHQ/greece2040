@@ -7,6 +7,29 @@
  "description": "Greek public contracts and awards of €1m or more, from KIMDIS and TED (CC BY 4.0).",
  "items": [
   {
+   "id": "kimdis:27AWRD020581526",
+   "url": "https://greece2040.com/radar/alerts/",
+   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/27AWRD020581526",
+   "title": "€7.0m award: Contracts - Tenders [Invitation to submit a sworn statement of supervening changes for the 9th Executive Contract under Framework Agreement ",
+   "content_text": "Ministry of National Defence (National / not stated), 2027-10-29. Value €7.0m excluding VAT. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/27AWRD020581526 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "date_published": "2027-10-29T12:00:00Z",
+   "tags": [
+    "other",
+    "National / not stated"
+   ],
+   "_radar": {
+    "value_eur": 7000000.0,
+    "kind": "award",
+    "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
+    "region": null,
+    "municipality": null,
+    "sector": "other",
+    "funding": [
+     "not_stated"
+    ]
+   }
+  },
+  {
    "id": "kimdis:26SYMV020575740",
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020575740",
@@ -563,7 +586,7 @@
    "url": "https://greece2040.com/radar/alerts/",
    "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020553050",
    "title": "€82.2m contract: Contract 120/2026 for renewal and upgrade of private cloud database services and continuous database backup infrastructure",
-   "content_text": "Ministry of Digital Governance (Attica), 2026-12-24. Value €82.2m excluding VAT. Contractor: ΟΡΓΑΝΙΣΜΟΣ ΤΗΛΕΠΙΚΟΙΝΩΝΙΩΝ ΤΗΣ ΕΛΛΑΔΟΣ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020553050 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
+   "content_text": "Ministry of Digital Governance (Attica), 2026-12-24. Value €82.2m excluding VAT. Contractor: Uni Systems συστήματα πληροφορικής μονοπρόσωπη ανώνυμη εμπορική εταιρεία. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract/attachment/26SYMV020553050 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
    "date_published": "2026-12-24T12:00:00Z",
    "tags": [
     "tech",
@@ -1360,29 +1383,6 @@
     "sector": "other",
     "funding": [
      "regular_budget"
-    ]
-   }
-  },
-  {
-   "id": "kimdis:26AWRD020514432",
-   "url": "https://greece2040.com/radar/alerts/",
-   "external_url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020514432",
-   "title": "€2.2m award: ΤΡΟΠΟΠΟΙΗΣΗ ΣΥΜΒΑΣΗΣ ΚΑΘΑΡΙΟΤΗΤΑΣ",
-   "content_text": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΜΥΤΙΛΗΝΗΣ 'ΒΟΣΤΑΝΕΙΟ' (North Aegean), 2026-12-21. Value €2.2m excluding VAT. Contractor: ΑΝΟΔΙΚΗ SERVICES Ε.Π.Ε. Official record: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/auction/attachment/26AWRD020514432 . Source: KIMDIS/TED via Greece 2040 Investment Radar (CC BY 4.0).",
-   "date_published": "2026-12-21T12:00:00Z",
-   "tags": [
-    "water_waste",
-    "North Aegean"
-   ],
-   "_radar": {
-    "value_eur": 2219841.72,
-    "kind": "award",
-    "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΜΥΤΙΛΗΝΗΣ 'ΒΟΣΤΑΝΕΙΟ'",
-    "region": "EL41",
-    "municipality": null,
-    "sector": "water_waste",
-    "funding": [
-     "not_stated"
     ]
    }
   }
